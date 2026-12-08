@@ -14,10 +14,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.CloudDone
-import androidx.compose.material.icons.outlined.CloudDownload
-import androidx.compose.material.icons.outlined.CloudUpload
-import androidx.compose.material.icons.outlined.Logout
+import androidx.compose.material.icons.outlined.Close
+import androidx.compose.material.icons.outlined.Done
+import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -94,7 +93,7 @@ internal fun AfraCloudBackupCard(
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Icon(
-                    imageVector = Icons.Outlined.CloudDone,
+                    imageVector = Icons.Outlined.Done,
                     contentDescription = null,
                     tint = colors.primary,
                     modifier = Modifier.size(24.dp),
@@ -127,7 +126,7 @@ internal fun AfraCloudBackupCard(
                         },
                     ) {
                         Icon(
-                            imageVector = Icons.Outlined.Logout,
+                            imageVector = Icons.Outlined.Close,
                             contentDescription = "Sign out",
                         )
                     }
@@ -194,7 +193,7 @@ internal fun AfraCloudBackupCard(
                         if (busy) {
                             CircularProgressIndicator(modifier = Modifier.size(16.dp), strokeWidth = 2.dp)
                         } else {
-                            Icon(Icons.Outlined.CloudUpload, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Icon(Icons.Outlined.Done, contentDescription = null, modifier = Modifier.size(18.dp))
                         }
                         Spacer(Modifier.width(6.dp))
                         Text("Backup Now")
@@ -216,7 +215,7 @@ internal fun AfraCloudBackupCard(
                         },
                         modifier = Modifier.weight(1f),
                     ) {
-                        Icon(Icons.Outlined.CloudDownload, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Icon(Icons.Outlined.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
                         Text("Restore")
                     }

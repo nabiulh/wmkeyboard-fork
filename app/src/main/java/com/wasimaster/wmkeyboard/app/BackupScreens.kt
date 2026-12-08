@@ -3,8 +3,7 @@ package com.wasimaster.wmkeyboard.app
 import android.content.Context
 import com.wasimaster.wmkeyboard.app.cloud.AfraCloudBackupCard
 import android.app.Activity
-import android.content.Context
-import com.wasimaster.wmkeyboard.app.cloud.AfraCloudBackupCardWrapper
+import android.content.ContextWrapper
 import android.content.Intent
 import android.text.format.DateUtils
 import android.net.Uri
