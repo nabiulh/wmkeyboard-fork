@@ -5124,7 +5124,7 @@ data class KeyboardSettings(
      * transfer. Off by default, and honoured by the app's backup agent rather
      * than by the manifest; see [CloudBackup].
      */
-    val cloudBackup: Boolean = false,
+    val cloudBackup: Boolean = true,
     /** Decimal places on currency conversion results. */
     val currencyDecimals: Int = 2,
     /**
@@ -5764,6 +5764,7 @@ data class AutoBackupSettings(
         val DEFAULT_SECTIONS: Set<String> = setOf(
             ConfigBackup.Section.SETTINGS.id,
             ConfigBackup.Section.THEMES.id,
+            ConfigBackup.Section.CLIPBOARD.id,
             ConfigBackup.Section.SNIPPETS.id,
             ConfigBackup.Section.WORDLISTS.id,
             ConfigBackup.Section.ADDONS.id,
@@ -5820,6 +5821,7 @@ data class FrequentBackup(
         val DEFAULT_SECTIONS: Set<String> = setOf(
             ConfigBackup.Section.SETTINGS.id,
             ConfigBackup.Section.THEMES.id,
+            ConfigBackup.Section.CLIPBOARD.id,
             ConfigBackup.Section.SNIPPETS.id,
         )
     }
@@ -5925,6 +5927,7 @@ data class SyncSettings(
         val DEFAULT_SECTIONS: Set<String> = setOf(
             ConfigBackup.Section.SETTINGS.id,
             ConfigBackup.Section.THEMES.id,
+            ConfigBackup.Section.CLIPBOARD.id,
             ConfigBackup.Section.SNIPPETS.id,
             // A notebook on two phones is the obvious wish. Notes merge one
             // by one through their ids; the tag list merges as one value.

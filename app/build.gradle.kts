@@ -150,7 +150,7 @@ val githubChannel = updaterSourceDir == "src/github/java"
 // reports the destination unavailable. The only thing behind it is getting an
 // OAuth token; the Drive REST calls themselves are ordinary HTTP in
 // :core:settings and compile everywhere.
-val gmsChannel = flag("wmkb.enableGms", "WMKB_ENABLE_GMS")
+val gmsChannel = !fdroidChannel
 val gmsSourceDir = if (gmsChannel) "src/gms/java" else "src/nogms/java"
 
 // Whether Google's SDKs (ML Kit, LiteRT, LiteRT-LM) are in the build: in
