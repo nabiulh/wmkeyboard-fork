@@ -573,32 +573,15 @@ object BuiltInLayouts {
      * add the language tail at runtime, and both feed `findLayout`.
      */
     val all: List<LayoutSpec> = listOf(
-        QWERTY, AZERTY, DVORAK, COLEMAK, WORKMAN, HALMAK, AVRO, BORNO, KHIPRO, KHIPRO_DARK, PROBHAT, JATIYA, BSTI,
-        FRENCH, GERMAN, SPANISH, KOREAN, RUSSIAN, ARABIC, GREEK, HEBREW, HINDI, HINDI_PHONETIC,
-        URDU_PHONETIC, MARATHI_PHONETIC, GUJARATI_PHONETIC, PUNJABI_PHONETIC, ODIA_PHONETIC,
-        ASSAMESE_PHONETIC, TAMIL_PHONETIC, TELUGU_PHONETIC, KANNADA_PHONETIC, MALAYALAM_PHONETIC,
-        NEPALI_PHONETIC, SANSKRIT_PHONETIC, PERSIAN_PHONETIC, ARABIC_PHONETIC, GREEK_PHONETIC, TIBETAN_WYLIE, T9, COMPACT,
+        QWERTY, AZERTY, DVORAK, COLEMAK, WORKMAN, HALMAK,
+        AVRO, BORNO, KHIPRO, KHIPRO_DARK, PROBHAT, JATIYA, BSTI,
+        ARABIC, ARABIC_PHONETIC,
+        T9, COMPACT,
     ) + schemes
 
     /** The shipped jquery.ime schemes ([scheme]), in language order. */
     val schemes: List<LayoutSpec>
-        get() = listOf(
-            AS_TRANSLITERATION,
-            GU_TRANSLITERATION,
-            HI_TRANSLITERATION,
-            KN_TRANSLITERATION,
-            ML_TRANSLITERATION,
-            ML_SWANALEKHA,
-            MR_TRANSLITERATION,
-            NE_TRANSLITERATION,
-            OR_TRANSLITERATION,
-            OR_LEKHANI,
-            PA_TRANSLITERATION,
-            SA_TRANSLITERATION,
-            SI_SINGLISH,
-            TA_TRANSLITERATION,
-            TE_TRANSLITERATION,
-        )
+        get() = emptyList()
 
     fun byId(id: String): LayoutSpec? = all.firstOrNull { it.id == id }
 

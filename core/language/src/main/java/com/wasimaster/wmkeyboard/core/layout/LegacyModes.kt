@@ -22,9 +22,9 @@ internal val LEGACY_MODE_LANG: Map<String, String> = mapOf(
     "AVRO" to "bn",
     "PROBHAT" to "bn",
     "JATIYA" to "bn",
-    "FRENCH" to "fr",
-    "GERMAN" to "de",
-    "SPANISH" to "es",
+    "FRENCH" to "en",
+    "GERMAN" to "en",
+    "SPANISH" to "en",
 )
 
 internal val LEGACY_MODE_LAYOUT: Map<String, String> = mapOf(
@@ -34,7 +34,7 @@ internal val LEGACY_MODE_LAYOUT: Map<String, String> = mapOf(
     "AVRO" to BuiltInLayouts.AVRO_ID,
     "PROBHAT" to BuiltInLayouts.PROBHAT_ID,
     "JATIYA" to BuiltInLayouts.JATIYA_ID,
-    "FRENCH" to BuiltInLayouts.FRENCH_ID,
-    "GERMAN" to BuiltInLayouts.GERMAN_ID,
-    "SPANISH" to BuiltInLayouts.SPANISH_ID,
+    "FRENCH" to BuiltInLayouts.QWERTY_ID,
+    "GERMAN" to BuiltInLayouts.QWERTY_ID,
+    "SPANISH" to BuiltInLayouts.QWERTY_ID,
 )
