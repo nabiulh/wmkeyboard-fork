@@ -161,7 +161,7 @@ playFeatureDelivery = "2.1.0"
 # Play's rating card. Play-channel builds only, same rule as app-update, and
 # review-ktx is left out for the same reason as app-update-ktx.
 playReview = "2.0.2"
-playServicesAuth = "22.0.0"
+playServicesAuth = "21.2.0"
 firebaseBom = "33.5.1"
 googleServices = "4.4.2"
 # Play Billing, for the Supporters screen's tips. Play-channel builds only, same

@@ -92,6 +92,12 @@ licensee {
         allowUrl("https://developer.android.com/guide/playcore/license") {
             because("Play Core (in-app updates, feature delivery), Play builds only")
         }
+        allowUrl("https://developer.android.com/google/play/integrity/overview#tos") {
+            because("Play Integrity (transitive under Firebase Auth) outside F-Droid")
+        }
+        allowUrl("https://spdx.org/licenses/MIT.txt") {
+            because("MIT license for animal-sniffer-annotations (transitive under Firestore)")
+        }
     }
 }
 
