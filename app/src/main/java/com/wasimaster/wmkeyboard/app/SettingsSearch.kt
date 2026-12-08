@@ -3074,7 +3074,7 @@ private fun SearchStrings.otherRows(): List<SettingsSearchEntry> {
     )
     fun access(@StringRes title: Int, @StringRes subtitle: Int = 0) =
         entry(title, subtitle, R.string.home_accessibility_title, "accessibility")
-    fun about(@StringRes title: Int, @StringRes subtitle: Int = 0): SearchEntry? = null
+    fun about(@StringRes title: Int, @StringRes subtitle: Int = 0): Nothing? = null
     fun debug(@StringRes title: Int, @StringRes subtitle: Int) = entry(
         title, subtitle, R.string.home_screen_debug_log_title, "debug_log",
         screenParent = R.string.home_about_title,
