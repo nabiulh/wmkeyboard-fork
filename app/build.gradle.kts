@@ -411,6 +411,15 @@ android {
     }
 
     signingConfigs {
+        getByName("debug") {
+            val fixed = file("afra-debug.keystore")
+            if (fixed.exists()) {
+                storeFile = fixed
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
+        }
         create("release") {
             val storeFilePath = apiKey("RELEASE_STORE_FILE", "RELEASE_STORE_FILE")
             if (storeFilePath.isNotEmpty()) {
