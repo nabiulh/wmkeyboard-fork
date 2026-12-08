@@ -3226,7 +3226,7 @@ data class ClipEdit(
          * keystroke re-lay-out a book. A longer clip opens whole, and can be
          * made shorter but not longer ([CaptureLimits]).
          */
-        const val MAX_LENGTH = 20_000
+        const val MAX_LENGTH = Int.MAX_VALUE
     }
 }
 

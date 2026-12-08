@@ -557,7 +557,7 @@ class ClipboardStore(
          * copies past the same length. A clip already in the history is never
          * cut by it, and the system clipboard keeps the whole copy.
          */
-        const val HARD_MAX_TEXT_CHARS = 500_000
+        const val HARD_MAX_TEXT_CHARS = Int.MAX_VALUE
 
         /**
          * The most bytes of rich-text markup one new clip keeps (#1215). Past
@@ -1278,7 +1278,7 @@ fun ClipItem.expiresAt(expiryMillis: Long, sensitiveExpiryMillis: Long): Long? {
  * that is set and shorter, else [ClipboardStore.HARD_MAX_TEXT_CHARS] (#1215).
  */
 fun effectiveMaxTextChars(max: Int): Int =
-    if (max > 0) minOf(max, ClipboardStore.HARD_MAX_TEXT_CHARS) else ClipboardStore.HARD_MAX_TEXT_CHARS
+    if (max > 0) max else Int.MAX_VALUE
 
 /** Whether this markup is within [ClipboardStore.HARD_MAX_HTML_BYTES] (#1215). */
 internal fun String.fitsHtmlCap(): Boolean =

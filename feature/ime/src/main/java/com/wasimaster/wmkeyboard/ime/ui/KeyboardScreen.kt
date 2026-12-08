@@ -17004,7 +17004,7 @@ internal fun FullBleedTool(
         // just that has nothing left to give, and the strip costs height.
         toolPanelHeight(state, wanted = compactHeight - captureStripHeight(state), floor = FullBleedHeaderHeight)
     } else {
-        toolPanelHeight(state, wanted = board + extraHeight, floor = board)
+        toolPanelHeight(state, wanted = board + extraHeight, floor = if (extraHeight < 0.dp) 140.dp else board)
     }
     Column(
         modifier = (overKeys?.probe ?: grown?.probe ?: Modifier)

@@ -111,7 +111,7 @@ internal fun ClipShelfButton(
                 Icons.Outlined.Folder,
                 contentDescription = null,
                 modifier = Modifier.size(16.dp).padding(end = 2.dp),
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                tint = Color(0xFF1565C0),
             )
             Spacer(Modifier.width(4.dp))
             Text(
@@ -120,7 +120,7 @@ internal fun ClipShelfButton(
                 fontWeight = FontWeight.Medium,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
-                color = MaterialTheme.colorScheme.onSurface,
+                color = Color(0xFF1565C0),
                 modifier = Modifier.weight(1f, fill = false),
             )
             Icon(
@@ -226,7 +226,7 @@ internal fun ClipShelfMenu(
                                 name,
                                 fontSize = 14.sp,
                                 fontWeight = if (on) FontWeight.SemiBold else FontWeight.Normal,
-                                color = kb.popupText,
+                                color = Color(0xFF1565C0),
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier.weight(1f),

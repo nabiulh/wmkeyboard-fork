@@ -2359,7 +2359,7 @@ private fun ClipFolderRow(folders: List<ClipFolder>, onOpen: (ClipFolder) -> Uni
             ) {
                 Icon(Icons.Outlined.Folder, contentDescription = null, modifier = Modifier.size(16.dp), tint = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.width(6.dp))
-                Text(folder.name, fontSize = 12.sp, lineHeight = 14.sp, maxLines = 1, color = MaterialTheme.colorScheme.onSurface)
+                Text(folder.name, fontSize = 12.sp, lineHeight = 14.sp, maxLines = 1, color = Color(0xFF1565C0))
                 Spacer(Modifier.width(6.dp))
                 Text(
                     folder.count.toString(),
@@ -3874,7 +3874,7 @@ private fun ClipFullTextPopup(
                             }
                         }
                     }
-                    ClipNameText(item, Modifier.padding(start = 14.dp, end = 14.dp, top = 2.dp), kb.popupText, maxLines = 2)
+                    ClipNameText(item, Modifier.padding(start = 14.dp, end = 14.dp, top = 2.dp), Color(0xFFC62828), maxLines = 2)
                     // The clip's tags (#612), on a line that scrolls sideways.
                     if (item.tags.isNotEmpty()) {
                         ClipTagsLine(item, null, null, Modifier.padding(start = 14.dp, end = 14.dp, top = 2.dp))
@@ -4712,7 +4712,7 @@ private fun ClipNamedBody(item: ClipItem, lines: Int, hold: ClipHold, gap: Dp) {
     val body = remember(item, face) { item.copy(text = face.body) }
     Column(modifier = Modifier.semantics(mergeDescendants = true) {}) {
         if (face.title.isNotEmpty()) {
-            ClipTitleText(face.title, Modifier.padding(bottom = gap), MaterialTheme.colorScheme.onSurface, maxLines = 1)
+            ClipTitleText(face.title, Modifier.padding(bottom = gap), Color(0xFFC62828), maxLines = 1)
         }
         ClipBody(body, maxLines = clipShownLines(item, lines), hold = hold)
     }
@@ -4727,7 +4727,7 @@ private fun ClipNamedBody(item: ClipItem, lines: Int, hold: ClipHold, gap: Dp) {
 private fun ClipNameText(
     item: ClipItem,
     modifier: Modifier = Modifier,
-    color: Color = MaterialTheme.colorScheme.onSurface,
+    color: Color = Color(0xFFC62828),
     maxLines: Int = 1,
 ) {
     val name = item.shownName

@@ -2,12 +2,19 @@ package com.wasimaster.wmkeyboard.ime.ui
 
 import com.wasimaster.wmkeyboard.core.settings.PanelHeightKind
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Text
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.Immutable
@@ -205,12 +212,37 @@ internal fun ClipPanelHeightBar(
             },
         contentAlignment = Alignment.Center,
     ) {
-        Box(
-            modifier = Modifier
-                .size(width = 36.dp, height = 4.dp)
-                .clip(CircleShape)
-                .background(kb.secondaryText.copy(alpha = 0.5f)),
-        )
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(18.dp),
+        ) {
+            Text(
+                text = "−",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold,
+                color = kb.secondaryText.copy(alpha = 0.75f),
+                modifier = Modifier
+                    .clip(CircleShape)
+                    .clickable { commit((current - ClipPanelHeightStepDp).coerceAtLeast(min).roundToInt()) }
+                    .padding(horizontal = 8.dp),
+            )
+            Box(
+                modifier = Modifier
+                    .size(width = 36.dp, height = 4.dp)
+                    .clip(CircleShape)
+                    .background(kb.secondaryText.copy(alpha = 0.5f)),
+            )
+            Text(
+                text = "+",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold,
+                color = kb.secondaryText.copy(alpha = 0.75f),
+                modifier = Modifier
+                    .clip(CircleShape)
+                    .clickable { commit((current + ClipPanelHeightStepDp).coerceAtMost(max).roundToInt()) }
+                    .padding(horizontal = 8.dp),
+            )
+        }
     }
 }
 

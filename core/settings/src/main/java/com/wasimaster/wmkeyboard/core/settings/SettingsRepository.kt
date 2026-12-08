@@ -9672,7 +9672,7 @@ val ClipExpiryMinuteSteps: List<Int> =
  * (#414). The panel is fitted to the screen on top of this, so the top of the
  * range is only reached on a tall one.
  */
-val ClipPanelExtraHeightRange = 0..600
+val ClipPanelExtraHeightRange = -140..600
 
 /**
  * Clipboard-tool settings — history capture, the panel, and the paste chip on

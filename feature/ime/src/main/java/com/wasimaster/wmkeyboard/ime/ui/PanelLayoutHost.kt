@@ -563,15 +563,16 @@ private fun ClipboardHistoryPage(
     val clipExtra = panelExtraHeight(state, PanelHeightKind.CLIPBOARD, clipboard.panelExtraHeightDp)
     val resize = rememberClipPanelResize(clipExtra)
     val base = if (clipboard.fullBleed) keyRowsHeight(state) + fullBleedHiddenRows(state, macroRowAtPanelOpen(state)) else keyRowsHeight(state)
+    val minExtra = (-140).dp.coerceAtLeast(140.dp - base)
     val maxPanel = toolPanelHeight(state, wanted = base + ClipPanelExtraHeightRange.last.dp, floor = base)
     val maxExtra = (maxPanel - base).coerceAtLeast(0.dp)
-    val extra = resize.shownDp(clipExtra).dp.coerceIn(0.dp, maxExtra)
+    val extra = resize.shownDp(clipExtra).dp.coerceIn(minExtra, maxExtra)
     val maxPanelPx = with(LocalDensity.current) { maxPanel.roundToPx() }
     SideEffect { resize.maxPanelPx = maxPanelPx }
     val probe = remember(resize) { Modifier.clipPanelHeightProbe(resize) }
     // No bar where the screen leaves no room to grow: it would drag nothing.
-    val bar: (@Composable () -> Unit)? = if (maxExtra < 1.dp) null else {
-        { ClipPanelHeightBar(resize, extra, maxExtra, callbacks.clipboard.actions.onPanelHeight) }
+    val bar: (@Composable () -> Unit)? = if (maxExtra < 1.dp && minExtra >= 0.dp) null else {
+        { ClipPanelHeightBar(resize, extra, maxExtra, callbacks.clipboard.actions.onPanelHeight, minExtra = minExtra) }
     }
     if (clipboard.fullBleed) {
         // Full-bleed: the toolbar row becomes the back header and the
@@ -652,7 +653,7 @@ private fun ClipboardHistoryPage(
         Column(
             modifier = probe
                 .fillMaxWidth()
-                .height(toolPanelHeight(state, wanted = base + extra, floor = base)),
+                .height(toolPanelHeight(state, wanted = base + extra, floor = if (extra < 0.dp) 140.dp else base)),
         ) {
             bar?.invoke()
             Box(modifier = Modifier.fillMaxWidth().weight(1f)) {

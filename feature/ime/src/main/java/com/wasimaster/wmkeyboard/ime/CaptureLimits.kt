@@ -1,6 +1,5 @@
 package com.wasimaster.wmkeyboard.ime
 
-import com.wasimaster.wmkeyboard.core.clipboard.effectiveMaxTextChars
 import com.wasimaster.wmkeyboard.ime.vault.VaultController
 import com.wasimaster.wmkeyboard.ime.vault.VaultTextField
 
@@ -30,12 +29,12 @@ object CaptureLimits {
      */
     internal fun of(state: KeyboardUiState, target: CaptureTarget, maxClipChars: Int): Int? = when (target) {
         CaptureTarget.NOTE_BODY -> NoteEdit.EDITOR_MAX_LENGTH
-        CaptureTarget.CLIP_WRITE -> ClipEdit.MAX_LENGTH
+        CaptureTarget.CLIP_WRITE -> null
         // The clip's text and its tags; its name is cut by its own setter.
         CaptureTarget.CLIP_EDIT -> when {
             state.clipEdit?.name == true -> null
             state.clipEdit?.text == true -> clipRoom(maxClipChars)
-            else -> ClipEdit.MAX_LENGTH
+            else -> null
         }
         // The prefix and the template share this target, and have their own limit.
         CaptureTarget.CLIP_BASE ->
@@ -45,5 +44,6 @@ object CaptureLimits {
         else -> null
     }
 
-    private fun clipRoom(maxClipChars: Int): Int = minOf(ClipEdit.MAX_LENGTH, effectiveMaxTextChars(maxClipChars))
+    private fun clipRoom(maxClipChars: Int): Int? =
+        if (maxClipChars > 0) maxClipChars else null
 }
