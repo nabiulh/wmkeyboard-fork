@@ -264,7 +264,7 @@
     <string name="ime_ai_tool_name_translate">ترجمة</string>
     <string name="ime_ai_tool_name_weather">الطقس</string>
     <string name="ime_ai_tool_name_wikipedia">ويكيبيديا</string>
-    <string name="ime_ai_tool_name_wm_docs">مستندات لوحة مفاتيح WM</string>
+    <string name="ime_ai_tool_name_wm_docs">مستندات Afra Keyboard</string>
     <string name="ime_ai_tool_open_app_done">تم فتح %1$s</string>
     <string name="ime_ai_tool_open_app_running">جارٍ فتح %1$s…</string>
     <string name="ime_ai_tool_read_image_text_done">تمت قراءة النص في الصورة %1$s</string>
@@ -297,8 +297,8 @@
     <string name="ime_ai_tool_weather_running">جاري التحقق من الطقس في %1$s...</string>
     <string name="ime_ai_tool_wikipedia_done">تم البحث عن \"%1$s\" على ويكيبيديا</string>
     <string name="ime_ai_tool_wikipedia_running">جاري البحث عن \"%1$s\" على ويكيبيديا...</string>
-    <string name="ime_ai_tool_wm_docs_done">تم البحث في مستندات لوحة مفاتيح WM عن “%1$s”</string>
-    <string name="ime_ai_tool_wm_docs_running">جاري البحث في مستندات لوحة مفاتيح WM عن \"%1$s\"...</string>
+    <string name="ime_ai_tool_wm_docs_done">تم البحث في مستندات Afra Keyboard عن “%1$s”</string>
+    <string name="ime_ai_tool_wm_docs_running">جاري البحث في مستندات Afra Keyboard عن \"%1$s\"...</string>
     <string name="ime_ai_truncated_notice">توقف النموذج مبكراً. قم بزيادة \"الحد الأقصى لطول الاستجابة\" في إعدادات الأداة.</string>
     <string name="ime_ai_view_changes">التغييرات</string>
     <string name="ime_ai_view_result">النتيجة</string>
@@ -2165,7 +2165,7 @@
     <string name="ime_location_map_action">فتح في الخرائط</string>
     <string name="ime_location_no_computer_toast">لا يوجد حاسوب متصل عبر KDE Connect</string>
     <string name="ime_location_no_maps_toast">لا يوجد تطبيق على هذا الهاتف يمكنه فتح الخرائط</string>
-    <string name="ime_location_no_permission_build">لا يمكن لإصدار لوحة مفاتيح WM هذا قراءة موقعك. ستظل أماكنك المحفوظة تعمل.</string>
+    <string name="ime_location_no_permission_build">لا يمكن لإصدار Afra Keyboard هذا قراءة موقعك. ستظل أماكنك المحفوظة تعمل.</string>
     <string name="ime_location_no_permission_build_toast">هذا الإصدار لا يمكنه قراءة موقعك</string>
     <string name="ime_location_photo_desc">التقط صورة للمكان</string>
     <string name="ime_location_place_default_name">المكان %1$d</string>
@@ -2204,7 +2204,7 @@
     <string name="ime_media_attribution">من %1$s</string>
     <string name="ime_media_category_trending_label">شائع</string>
     <string name="ime_media_control_access_action">السماح بالوصول</string>
-    <string name="ime_media_control_access_body">تحتاج لوحة مفاتيح WM إلى الوصول إلى الإشعارات لعرض الوسائط والتحكم فيها. لا يقرأ التطبيق أي إشعارات. إنه يقرأ فقط جلسة الوسائط.</string>
+    <string name="ime_media_control_access_body">تحتاج Afra Keyboard إلى الوصول إلى الإشعارات لعرض الوسائط والتحكم فيها. لا يقرأ التطبيق أي إشعارات. إنه يقرأ فقط جلسة الوسائط.</string>
     <string name="ime_media_control_empty_body">ابدأ تشغيل أغنية أو فيديو أو بودكاست في أي تطبيق. ستظهر عناصر التحكم هنا.</string>
     <string name="ime_media_control_empty_title">لا يوجد شيء قيد التشغيل الآن</string>
     <string name="ime_media_control_next_desc">التالي</string>
@@ -2252,7 +2252,7 @@
     <string name="ime_moon_phase_at">%1$s: %2$s</string>
     <string name="ime_morse_sos_egg_info">تم استلام ··· −−− ···. المساعدة ليست في الطريق.</string>
     <string name="ime_music_allow_mic">السماح بالميكروفون</string>
-    <string name="ime_music_card_footer">لوحة مفاتيح WM</string>
+    <string name="ime_music_card_footer">Afra Keyboard</string>
     <string name="ime_music_copied">تم النسخ</string>
     <string name="ime_music_copy">نسخ</string>
     <string name="ime_music_failed_generic">لم يستجب المُعرِّف</string>
@@ -2570,15 +2570,15 @@
     <string name="ime_reply_merge">دمج</string>
     <string name="ime_reply_notice_no_clip">لم يتم نسخ أي شيء بعد. انسخ رسالتهم أولاً.</string>
     <string name="ime_reply_notice_no_context">أضف رسالتهم أولاً.</string>
-    <string name="ime_reply_notice_no_images_permission">تحتاج لوحة مفاتيح WM إلى إذن لقراءة صورك قبل أن تتمكن من عرض لقطات الشاشة.</string>
+    <string name="ime_reply_notice_no_images_permission">تحتاج Afra Keyboard إلى إذن لقراءة صورك قبل أن تتمكن من عرض لقطات الشاشة.</string>
     <string name="ime_reply_notice_no_selection">حدد رسالتهم أولاً.</string>
     <string name="ime_reply_notice_no_shots">لا توجد لقطات شاشة على هذا الجهاز بعد.</string>
     <string name="ime_reply_notice_no_vision">لا يمكن لمزود الذكاء الاصطناعي هذا قراءة الصور. اختر مزوداً آخر، أو اضبط لقطات الشاشة ليتم قراءتها على الجهاز.</string>
     <string name="ime_reply_notice_nothing_read">لم يتم العثور على أي نص في لقطة الشاشة تلك.</string>
     <string name="ime_reply_notice_reading_instead">لا يمكن لهذا النموذج رؤية الصور، لذا تمت قراءة لقطة الشاشة على هاتفك بدلاً من ذلك.</string>
-    <string name="ime_reply_notice_shot_kept">تمت الإزالة من لوحة مفاتيح WM. لا تزال لقطة الشاشة موجودة في معرض الصور الخاص بك.</string>
+    <string name="ime_reply_notice_shot_kept">تمت الإزالة من Afra Keyboard. لا تزال لقطة الشاشة موجودة في معرض الصور الخاص بك.</string>
     <string name="ime_reply_pick_shot_title">لقطات الشاشة الأخيرة</string>
-    <string name="ime_reply_pick_tone_body">اختر نبرة أدناه وستقوم لوحة مفاتيح WM بصياغة بعض الردود. لن يتم إرسال أي شيء حتى تضغط على أحدها.</string>
+    <string name="ime_reply_pick_tone_body">اختر نبرة أدناه وستقوم Afra Keyboard بصياغة بعض الردود. لن يتم إرسال أي شيء حتى تضغط على أحدها.</string>
     <string name="ime_reply_reading">قراءة لقطة الشاشة...</string>
     <string name="ime_reply_remove_unclear">إزالة غير الواضح (%1$d)</string>
     <string name="ime_reply_save">حفظ</string>
@@ -2833,7 +2833,7 @@
     <string name="ime_send_mode_nearby">بالقرب</string>
     <string name="ime_send_nearby_accept">قبول</string>
     <string name="ime_send_nearby_connected">متصل</string>
-    <string name="ime_send_nearby_empty_body">تظهر هنا الهواتف وأجهزة الكمبيوتر التي تستخدم WM Keyboard أو KDE Connect على شبكة Wi-Fi هذه.</string>
+    <string name="ime_send_nearby_empty_body">تظهر هنا الهواتف وأجهزة الكمبيوتر التي تستخدم Afra Keyboard أو KDE Connect على شبكة Wi-Fi هذه.</string>
     <string name="ime_send_nearby_pair">اقتران</string>
     <string name="ime_send_nearby_pairing">الاقتران: %1$s</string>
     <string name="ime_send_nearby_refresh">تحديث</string>
@@ -2869,7 +2869,7 @@
     <string name="ime_send_notify_done_title">%1$s جاهز للمشاركة</string>
     <string name="ime_send_notify_failed_body">افتح لوحة المفاتيح للمحاولة مرة أخرى.</string>
     <string name="ime_send_notify_failed_title">فشل تحميل %1$s</string>
-    <string name="ime_send_notify_received_body">في التنزيلات، داخل مجلد WM Keyboard. اضغط للفتح.</string>
+    <string name="ime_send_notify_received_body">في التنزيلات، داخل مجلد Afra Keyboard. اضغط للفتح.</string>
     <plurals name="ime_send_notify_received_many">
         <item quantity="one">تم حفظ %1$d ملف</item>
         <item quantity="other">تم حفظ %1$d ملفات</item>
@@ -2909,7 +2909,7 @@
     <string name="ime_send_remove">إزالة</string>
     <string name="ime_send_retry">حاول مجدداً</string>
     <string name="ime_send_saved_title">تم الحفظ في التنزيلات</string>
-    <string name="ime_send_saved_where">في مجلد لوحة مفاتيح WM</string>
+    <string name="ime_send_saved_where">في مجلد Afra Keyboard</string>
     <string name="ime_send_sending_note_device">مباشرة إلى %1$s عبر شبكة Wi-Fi هذه</string>
     <string name="ime_send_sending_note_link">تشفير على هذا الهاتف · يحمل الرابط مفتاحاً</string>
     <string name="ime_send_sending_to">جارٍ الإرسال إلى %1$s</string>
@@ -3770,7 +3770,7 @@
     <string name="ime_wmpass_no_vault">لا يحتوي WM Pass على خزنة بعد. أنشئ واحدة هناك أولاً.</string>
     <string name="ime_wmpass_not_released">WM Pass لم يتم إصداره بعد. ستبدأ هذه الأداة في العمل بمجرد إصدارها وتثبيتها.</string>
     <string name="ime_wmpass_not_set">غير مُعيّن</string>
-    <string name="ime_wmpass_off">لاستخدام هذا، قم بتشغيل السماح للوحة مفاتيح WM بملء كلمات مرور WM، ضمن الإعدادات، الأمان.</string>
+    <string name="ime_wmpass_off">لاستخدام هذا، قم بتشغيل السماح لAfra Keyboard بملء كلمات مرور WM، ضمن الإعدادات، الأمان.</string>
     <string name="ime_wmpass_open">فتح WM Pass</string>
     <string name="ime_wmpass_open_item">فتح في WM Pass</string>
     <string name="ime_wmpass_password">كلمة المرور</string>
@@ -3881,5 +3881,5 @@
     <string name="launch_emulated_close">إغلاق</string>
     <string name="launch_emulated_expand">فتح بملء الشاشة</string>
     <string name="launch_probe_message">جارٍ التحقق من كيفية فتح هذا الهاتف للتطبيقات...</string>
-    <string name="subtype_app_label">لوحة مفاتيح WM · %s</string>
+    <string name="subtype_app_label">Afra Keyboard · %s</string>
 </resources>

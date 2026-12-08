@@ -21,7 +21,7 @@
     <string name="about_app_language_system">সিস্টেম ডিফল্ট (%1$s)</string>
     <string name="about_app_language_title">অ্যাপের ভাষা</string>
     <string name="about_app_title">অ্যাপ</string>
-    <string name="about_bug_report_email_subject">WM কিবোর্ড বাগ রিপোর্ট</string>
+    <string name="about_bug_report_email_subject">Afra Keyboard বাগ রিপোর্ট</string>
     <string name="about_bundled_androidx_used">ইউজার ইন্টারফেস টুলকিট, নেভিগেশন, ডেটাস্টোর, ক্যামেরাএক্স এবং অটোফিল</string>
     <string name="about_bundled_apng_used">অ্যানিমেটেড পিএনজি (PNG) স্টিকার পড়ে</string>
     <string name="about_bundled_asr4all_used">অফলাইন Asr4All স্পিচ রিকগনিশন মডেল, যা অনুরোধ সাপেক্ষে ডাউনলোড করা হয়। এগুলি নজরদারি বা প্রোফাইলিংয়ের জন্য ব্যবহার করা যাবে না; তবে ডিকটেশন করার অনুমতি রয়েছে</string>
@@ -120,10 +120,10 @@
     <string name="about_feedback_body">একটি সমস্যা রিপোর্ট করা প্রথম ভালো পছন্দ। অন্য কারোও একই সমস্যা থাকতে পারে। আপনার রিপোর্ট ব্যক্তিগত হলে ইমেল করাও ভালো। উভয় ক্ষেত্রেই, আপনার রিপোর্টের সাথে উপরের ডায়াগনস্টিকস টেক্সটটি পাঠান। এটি কোন বিল্ড এবং কোন ডিভাইস তা জানায়, এবং এতে আপনার টাইপ করা কোনো টেক্সট থাকে না।</string>
     <string name="about_feedback_title">ফিডব্যাক</string>
     <string name="about_follow_subtitle">টিপস, নতুন ফিচার এবং ছোট ভিডিও</string>
-    <string name="about_follow_title">WM কীবোর্ড অনুসরণ করুন</string>
-    <string name="about_free_software_body">WM কীবোর্ড একটি ফ্রি সফটওয়্যার। আপনি এটি ব্যবহার করতে পারেন, পরিবর্তন করতে পারেন এবং অন্যদের দিতে পারেন। আপনাকে অবশ্যই এর সাথে কপিরাইট নোটিশ এবং লাইসেন্স টেক্সট রাখতে হবে।</string>
+    <string name="about_follow_title">Afra Keyboard অনুসরণ করুন</string>
+    <string name="about_free_software_body">Afra Keyboard একটি ফ্রি সফটওয়্যার। আপনি এটি ব্যবহার করতে পারেন, পরিবর্তন করতে পারেন এবং অন্যদের দিতে পারেন। আপনাকে অবশ্যই এর সাথে কপিরাইট নোটিশ এবং লাইসেন্স টেক্সট রাখতে হবে।</string>
     <string name="about_launcher_name_info">এটি শুধুমাত্র আপনার অ্যাপ ড্রয়ার এবং হোম স্ক্রিনে আইকনের নিচের নাম পরিবর্তন করে। অন্য সব জায়গায়, যেমন অ্যান্ড্রয়েড অ্যাপ সেটিংস, কিবোর্ড তালিকা এবং অ্যাপ স্টোরগুলোতে, অ্যাপটি তার পুরো নামই বজায় রাখে। আপনি যদি আইকন থেকে অ্যাপটি খোলেন, তবে নাম পরিবর্তন করলে এই স্ক্রিনটি আবার খুলবে। নতুন নাম দেখাতে আপনার লঞ্চারের কয়েক সেকেন্ড সময় লাগতে পারে। যদি হোম স্ক্রিন থেকে আইকনটি চলে যায়, তবে অ্যাপ ড্রয়ার থেকে এটি আবার যোগ করুন।</string>
-    <string name="about_launcher_name_subtitle">\"WM Keyboard\" নয়, অ্যাপ আইকনের নিচে \"WMK\" দেখান</string>
+    <string name="about_launcher_name_subtitle">\"Afra Keyboard\" নয়, অ্যাপ আইকনের নিচে \"WMK\" দেখান</string>
     <string name="about_launcher_name_title">সংক্ষিপ্ত অ্যাপের নাম</string>
     <string name="about_launcher_shown_info">আইকনটি সরাতে এটি বন্ধ করুন। কিবোর্ড কাজ করতে থাকবে এবং এই সেটিংসগুলো এখনও এক ট্যাপ দূরেই থাকবে: কিবোর্ডের সেটিংস কি, অ্যান্ড্রয়েডের কিবোর্ড সেটিংসে কিবোর্ডের এন্ট্রি, অথবা একটি সেটিংস লিঙ্ক। আইকনের লং-প্রেস শর্টকাটগুলোও এর সাথে চলে যাবে। অ্যান্ড্রয়েড ১০ এবং তার পরবর্তী ভার্সনে, অ্যান্ড্রয়েড হয়তো এর পরিবর্তে অ্যাপ ইনফো পেজ খোলার একটি আইকন ফিরিয়ে আনতে পারে, কারণ এটি নিজস্ব আইকন ছাড়া প্রতিটি ইনস্টল করা অ্যাপের জন্য এমনটিই করে। শুধুমাত্র ফোনের সাথে আসা অ্যাপগুলোই এর থেকে রেহাই পায়। প্রতিটি অ্যাপের জন্য এটি বন্ধ করতে, কম্পিউটার থেকে adb shell settings put global show_hidden_icon_apps_enabled 0 রান করুন।</string>
     <string name="about_launcher_shown_subtitle">আপনার অ্যাপ ড্রয়ার এবং হোম স্ক্রিনে থাকা অ্যাপ আইকন</string>
@@ -218,12 +218,12 @@
     <string name="about_setting_links_subtitle">একটি ওয়েব লিঙ্ক কপি করুন যা একটি সেটিংস খোলে</string>
     <string name="about_setting_links_title">সেটিং লিঙ্ক</string>
     <string name="about_settings_app_title">সেটিংস অ্যাপ</string>
-    <string name="about_share_blurb">WM কিবোর্ড ব্যবহার করে দেখুন, এটি একটি খুব ভালো কিবোর্ড অ্যাপ!</string>
-    <string name="about_share_chooser_title">WM কিবোর্ড শেয়ার করুন</string>
+    <string name="about_share_blurb">Afra Keyboard ব্যবহার করে দেখুন, এটি একটি খুব ভালো কিবোর্ড অ্যাপ!</string>
+    <string name="about_share_chooser_title">Afra Keyboard শেয়ার করুন</string>
     <string name="about_share_fdroid_link">F-Droid লিঙ্কটি শেয়ার করুন</string>
     <string name="about_share_github_link">গিটহাব লিঙ্ক শেয়ার করুন</string>
     <string name="about_share_play_link">প্লে স্টোর লিঙ্ক শেয়ার করুন</string>
-    <string name="about_social_cd">%1$s, %2$s-এ WM কীবোর্ড</string>
+    <string name="about_social_cd">%1$s, %2$s-এ Afra Keyboard</string>
     <string name="about_source_title">সোর্স কোড</string>
     <string name="about_storage_subtitle">অ্যাপটি আপনার ডিভাইসে কী রাখে তা দেখুন এবং মুছে ফেলুন</string>
     <string name="about_storage_title">স্টোরেজ</string>
@@ -823,7 +823,7 @@
     <string name="backup_android_nothing_to_import_body">অ্যান্ড্রয়েডের অভিধানের প্রতিটি শব্দ ইতিমধ্যেই আপনার ব্যক্তিগত অভিধানে রয়েছে।</string>
     <string name="backup_android_select_all_action">সব নির্বাচন করুন</string>
     <string name="backup_android_select_none_action">কোনোটিই নির্বাচন করবেন না</string>
-    <string name="backup_android_unavailable_body">অ্যান্ড্রয়েড শুধুমাত্র ব্যবহৃত কিবোর্ডের সাথেই তার ব্যক্তিগত ডিকশনারি শেয়ার করে। WM কিবোর্ডকে আপনার বর্তমান কিবোর্ড হিসেবে সেট করুন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="backup_android_unavailable_body">অ্যান্ড্রয়েড শুধুমাত্র ব্যবহৃত কিবোর্ডের সাথেই তার ব্যক্তিগত ডিকশনারি শেয়ার করে। Afra Keyboardকে আপনার বর্তমান কিবোর্ড হিসেবে সেট করুন, তারপর আবার চেষ্টা করুন।</string>
     <string name="backup_android_unavailable_title">অ্যান্ড্রয়েডের ডিকশনারি উপলব্ধ নেই</string>
     <string name="backup_auto_charging_info">অ্যাপটি সবসময় এটিই করত। যদি আপনি খুব কমই আপনার ডিভাইস দীর্ঘ সময়ের জন্য চার্জে রাখেন তবে এটি বন্ধ করুন, কারণ যে ব্যাকআপ কখনো চার্জার খুঁজে পায় না তা কখনো চলে না এবং এটি যে হয়নি তা আপনাকে কেউ জানায় না। কাজটি মূলত কয়েক সেকেন্ডের কপি করার বিষয়, তাই এটি খুব কম ব্যাটারি খরচ করে।</string>
     <string name="backup_auto_charging_subtitle">আপনার ডিভাইস চার্জে না দেওয়া পর্যন্ত অপেক্ষা করুন</string>
@@ -845,13 +845,13 @@
     <string name="backup_auto_dest_imap_desc">আপনার ইমেইল অ্যাকাউন্টের একটি ফোল্ডার। এর জন্য IMAP সার্ভার এবং একটি পাসওয়ার্ড প্রয়োজন</string>
     <string name="backup_auto_dest_mega_desc">আপনার MEGA-র একটি ফোল্ডার, যা এই ফোনে এনক্রিপ্ট করা আছে। আপনার ইমেল এবং পাসওয়ার্ড দিয়ে সাইন ইন করুন</string>
     <string name="backup_auto_dest_nearby">কাছাকাছি ডিভাইস</string>
-    <string name="backup_auto_dest_nearby_desc">একই নেটওয়ার্কে KDE Connect-এর মাধ্যমে WM কীবোর্ডযুক্ত একটি কম্পিউটার। পেয়ার করার সময় এটি তৈরি করা হয়</string>
+    <string name="backup_auto_dest_nearby_desc">একই নেটওয়ার্কে KDE Connect-এর মাধ্যমে Afra Keyboardযুক্ত একটি কম্পিউটার। পেয়ার করার সময় এটি তৈরি করা হয়</string>
     <string name="backup_auto_dest_nfs_desc">আপনার নেটওয়ার্কে একটি এনএফএস এক্সপোর্টের একটি ফোল্ডার। সার্ভার এবং এক্সপোর্ট পাথ প্রয়োজন</string>
     <string name="backup_auto_dest_onedrive">ওয়ানড্রাইভ (OneDrive)</string>
     <string name="backup_auto_dest_onedrive_desc">আপনার মাইক্রোসফট অ্যাকাউন্ট, অ্যাপ ফোল্ডারের ভেতরে</string>
     <string name="backup_auto_dest_pcloud_desc">আপনার pCloud-এ একটি ফোল্ডার। আপনার ইমেল এবং পাসওয়ার্ড দিয়ে সাইন ইন করুন</string>
     <string name="backup_auto_dest_profile">অন্যান্য প্রোফাইল</string>
-    <string name="backup_auto_dest_profile_desc">এই ফোনের আপনার ব্যক্তিগত স্থানে বা কাজের প্রোফাইলে WM কিবোর্ড। শুধুমাত্র সিঙ্কের জন্য</string>
+    <string name="backup_auto_dest_profile_desc">এই ফোনের আপনার ব্যক্তিগত স্থানে বা কাজের প্রোফাইলে Afra Keyboard। শুধুমাত্র সিঙ্কের জন্য</string>
     <string name="backup_auto_dest_proton_desc">আপনার প্রোটন ড্রাইভের একটি ফোল্ডার, এই ফোনে এনক্রিপ্ট করা। আপনার প্রোটন অ্যাকাউন্ট দিয়ে সাইন ইন করুন</string>
     <string name="backup_auto_dest_qnap_desc">আপনার QNAP NAS-এ একটি শেয়ার করা ফোল্ডার। এর ঠিকানা এবং আপনার QTS অ্যাকাউন্ট প্রয়োজন</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1286,7 +1286,7 @@
     <string name="backup_location_testing">পরীক্ষা করা হচ্ছে…</string>
     <string name="backup_location_type_subtitle">ব্যাকআপ কোথায় রাখা উচিত?</string>
     <string name="backup_location_type_title">একটি লোকেশন যোগ করুন</string>
-    <string name="backup_locations_info">প্রতিটি স্বয়ংক্রিয় ব্যাকআপ সেই লোকেশনগুলোতে যায় যা আপনি স্বয়ংক্রিয় ব্যাকআপে টিক দিয়েছেন। সিঙ্ক সেই লোকেশনগুলো ব্যবহার করে যা আপনি সিঙ্ক ডিভাইসে টিক দিয়েছেন। কোনো কিছুই WM কিবোর্ড সার্ভারে যায় না।</string>
+    <string name="backup_locations_info">প্রতিটি স্বয়ংক্রিয় ব্যাকআপ সেই লোকেশনগুলোতে যায় যা আপনি স্বয়ংক্রিয় ব্যাকআপে টিক দিয়েছেন। সিঙ্ক সেই লোকেশনগুলো ব্যবহার করে যা আপনি সিঙ্ক ডিভাইসে টিক দিয়েছেন। কোনো কিছুই Afra Keyboard সার্ভারে যায় না।</string>
     <string name="backup_locations_title">অবস্থানসমূহ</string>
     <string name="backup_mega_info">MEGA অ্যাপ যেমন করে, তেমনই MEGA আপলোড করার আগে এই ফোনের প্রতিটি ফাইল এনক্রিপ্ট করে। অ্যাপটি আপনার পাসওয়ার্ড নয়, সাইন-ইন সেশন সংরক্ষণ করে। এটি শেষ করতে, MEGA সুরক্ষা সেটিংসে সেশনটি বন্ধ করুন।</string>
     <string name="backup_nas_cert_forget">সার্টিফিকেটটি ভুলে যান</string>
@@ -1296,8 +1296,8 @@
     <string name="backup_nas_cleartext">ঠিকানাটি https:// দিয়ে শুরু হতে হবে, কারণ সাইন-ইন আপনার পাসওয়ার্ড পাঠায়। আপনার টেলস্কেল নেটওয়ার্কের একটি ঠিকানা http:// ব্যবহার করতে পারে।</string>
     <string name="backup_nas_own_cert_subtitle">হোম নেটওয়ার্কের বেশিরভাগ এনএএস (NAS) বক্স তাদের নিজেদের তৈরি করা সার্টিফিকেট ব্যবহার করে। অ্যাপটি প্রথম সংযোগের সার্টিফিকেট মনে রাখে এবং পরবর্তীতে অন্য কোনো সার্টিফিকেট প্রত্যাখ্যান করে।</string>
     <string name="backup_nas_own_cert_title">NAS-এর শংসাপত্র গ্রহণ করুন</string>
-    <string name="backup_nas_path_hint_qnap">NAS-এর উপর থেকে, একটি শেয়ার করা ফোল্ডার দিয়ে শুরু করে, যেমন /Public/WM Keyboard। অ্যাপটি শেয়ারের নিচে ফোল্ডার তৈরি করে।</string>
-    <string name="backup_nas_path_hint_synology">এনএএস (NAS) এর শুরু থেকে। /home/Drive হলো আপনার সিনোলজি ড্রাইভ, তাই /home/Drive/WM Keyboard সেখানে ব্যাকআপ রাখে। শেষ ফোল্ডারগুলি না থাকলে অ্যাপটি তা তৈরি করে।</string>
+    <string name="backup_nas_path_hint_qnap">NAS-এর উপর থেকে, একটি শেয়ার করা ফোল্ডার দিয়ে শুরু করে, যেমন /Public/Afra Keyboard। অ্যাপটি শেয়ারের নিচে ফোল্ডার তৈরি করে।</string>
+    <string name="backup_nas_path_hint_synology">এনএএস (NAS) এর শুরু থেকে। /home/Drive হলো আপনার সিনোলজি ড্রাইভ, তাই /home/Drive/Afra Keyboard সেখানে ব্যাকআপ রাখে। শেষ ফোল্ডারগুলি না থাকলে অ্যাপটি তা তৈরি করে।</string>
     <string name="backup_nas_server_hint_qnap">উদাহরণস্বরূপ, nas.local বা 192.168.1.20। আপনি কোনো পোর্ট টাইপ না করলে অ্যাপটি পোর্ট 443-এ HTTPS ব্যবহার করে। myQNAPcloud লিঙ্ক কাজ করে না।</string>
     <string name="backup_nas_server_hint_synology">উদাহরণস্বরূপ, nas.local বা 192.168.1.20:5001। আপনি কোনো পোর্ট টাইপ না করলে অ্যাপটি পোর্ট 5001-এ HTTPS ব্যবহার করে। QuickConnect ঠিকানা কাজ করে না।</string>
     <string name="backup_nas_server_label">ঠিকানা</string>
@@ -1314,7 +1314,7 @@
     <string name="backup_nfs_port_label">এনএফএস পোর্ট</string>
     <string name="backup_nfs_ports_hint">0 সার্ভারকে জিজ্ঞাসা করে। সার্ভারের কোনো পোর্টম্যাপার না থাকলেই কেবল এটি পরিবর্তন করুন।</string>
     <string name="backup_nfs_uid_label">ব্যবহারকারী আইডি</string>
-    <string name="backup_not_a_backup">ফাইলটি কোনো WM কিবোর্ড ব্যাকআপ নয়।</string>
+    <string name="backup_not_a_backup">ফাইলটি কোনো Afra Keyboard ব্যাকআপ নয়।</string>
     <string name="backup_not_a_settings_backup">ফাইলটি ডব্লিউএম (WM) কীবোর্ড সেটিংসের ব্যাকআপ নয়।</string>
     <string name="backup_pause_day">১ দিন</string>
     <string name="backup_pause_dialog_title">কতক্ষণের জন্য বিরতি দেবেন?</string>
@@ -1344,7 +1344,7 @@
     <string name="backup_profile_code_label">পেয়ারিং কোড</string>
     <string name="backup_profile_copy">কোডটি অনুলিপি করুন</string>
     <string name="backup_profile_copy_command">কমান্ডটি অনুলিপি করুন</string>
-    <string name="backup_profile_intro">আপনার ব্যক্তিগত স্থানে বা কাজের প্রোফাইলেও WM কীবোর্ডে অন্যান্য প্রোফাইল যোগ করুন এবং দুটিতেই একই কোড দিন। উভয়টি চালু থাকাকালীন, তারা এই ফোনে একে অপরকে তাদের সিঙ্ক ফাইল দেয়। ফোন থেকে বাইরে কিছু যায় না।</string>
+    <string name="backup_profile_intro">আপনার ব্যক্তিগত স্থানে বা কাজের প্রোফাইলেও Afra Keyboardে অন্যান্য প্রোফাইল যোগ করুন এবং দুটিতেই একই কোড দিন। উভয়টি চালু থাকাকালীন, তারা এই ফোনে একে অপরকে তাদের সিঙ্ক ফাইল দেয়। ফোন থেকে বাইরে কিছু যায় না।</string>
     <string name="backup_profile_linked">এখন অন্য প্রোফাইলের সাথে যুক্ত করা হয়েছে।</string>
     <string name="backup_profile_not_linked">এখন লিঙ্ক করা হয়নি। অন্য প্রোফাইলটি লক করা আছে, অথবা সেখানে ডব্লিউএম কীবোর্ড অন্য প্রোফাইলের মাধ্যমে সিঙ্ক হয় না।</string>
     <string name="backup_profile_paste">একটি কোড পেস্ট করুন</string>
@@ -1570,7 +1570,7 @@
     <string name="backup_sync_nav_subtitle">আপনার সব ডিভাইসে কীবোর্ড একই রাখুন</string>
     <string name="backup_sync_needs_target">Sync through-এ একটি লোকেশন টিক করুন।</string>
     <string name="backup_sync_paired_info">একটি পেয়ার করা কম্পিউটার এখানে একটি লোকেশন, নিয়ারবাই ডিভাইস হিসেবে যুক্ত হয় এবং টিক চিহ্ন দেওয়া থাকে। এর সাথে সিঙ্ক দিস ডিভাইস চালু থাকে। উভয় ডিভাইস একই নেটওয়ার্কে থাকলে এবং কীবোর্ড খোলা থাকলে তারা একে অপরকে তাদের সিঙ্ক ফাইল পাঠায়।</string>
-    <string name="backup_sync_paired_subtitle">KDE Connect-এর মাধ্যমে পেয়ার করা WM কিবোর্ডযুক্ত একটি কম্পিউটার এই ফোনের সাথে সিঙ্ক হয়</string>
+    <string name="backup_sync_paired_subtitle">KDE Connect-এর মাধ্যমে পেয়ার করা Afra Keyboardযুক্ত একটি কম্পিউটার এই ফোনের সাথে সিঙ্ক হয়</string>
     <string name="backup_sync_paired_title">পেয়ার করা ডিভাইসের সাথে সিঙ্ক করুন</string>
     <string name="backup_sync_screen_subtitle">আপনার ডিভাইসগুলিকে একই রাখুন</string>
     <string name="backup_sync_secrets_subtitle">একটি পাসফ্রেজ সেগুলোকে সুরক্ষিত রাখে</string>
@@ -1636,7 +1636,7 @@
     <string name="clink_community_kind_theme">থিম</string>
     <string name="clink_community_loading">Clink-এর কমিউনিটি পেজে আইটেমটি খোঁজা হচ্ছে…</string>
     <string name="clink_community_not_found">এই আইটেমটি আর Clink-এর কমিউনিটি পেজে নেই, অথবা এটি তালিকা থেকে খুঁজে পাওয়ার জন্য অনেক নিচে রয়েছে।</string>
-    <string name="clink_community_not_importable">WM Keyboard Clink থিম এবং লেআউট ইম্পোর্ট করে। এই ধরনের আইটেমের এখানে কোনো প্রতিরূপ নেই, তাই এর ফাইলটি ইম্পোর্ট হবে না।</string>
+    <string name="clink_community_not_importable">Afra Keyboard Clink থিম এবং লেআউট ইম্পোর্ট করে। এই ধরনের আইটেমের এখানে কোনো প্রতিরূপ নেই, তাই এর ফাইলটি ইম্পোর্ট হবে না।</string>
     <string name="clink_community_open_page">Clink-এর কমিউনিটি পেজ খুলুন</string>
     <string name="clink_community_title">Clink থেকে</string>
     <string name="clink_community_unknown_author">কেউ একজন</string>
@@ -2513,7 +2513,7 @@
     <string name="expander_source_espanso_body">একটি .yml ম্যাচ ফাইল অথবা Espanso হাব থেকে একটি প্যাকেজ .zip ফাইল।</string>
     <string name="expander_source_gboard">জি-বোর্ডের ডিকশনারি</string>
     <string name="expander_source_gboard_body">জিবোর্ড যে PersonalDictionary.zip ফাইলটি এক্সপোর্ট করে। এর শর্টকাটগুলি স্নিপেট হিসেবে ব্যবহৃত হয়।</string>
-    <string name="expander_source_native">একটি WM কিবোর্ড ফাইল</string>
+    <string name="expander_source_native">একটি Afra Keyboard ফাইল</string>
     <string name="expander_source_native_body">এই অ্যাপ থেকে এক্সপোর্ট করা একটি .wmsnippets.json ফাইল।</string>
     <string name="expander_source_text">একটি টেক্সট ফাইল</string>
     <string name="expander_source_text_body">=== ট্রিগার === ব্লকগুলির একটি .txt ফাইল, যেমন টেক্সট হিসেবে সম্পাদনা করা হয়।</string>
@@ -2523,7 +2523,7 @@
     <string name="expander_target_community_body">যে কেউ ইন্সটল করার জন্য সেগুলির একটি ফোল্ডার GitHub-এর কমিউনিটি অ্যাডঅন রিপোজিটরিতে পাঠান।</string>
     <string name="expander_target_espanso">একটি Espanso ম্যাচ ফাইল</string>
     <string name="expander_target_espanso_body">কম্পিউটারে Espanso-এর ম্যাচ ফোল্ডারে রাখার জন্য একটি .yml ফাইল।</string>
-    <string name="expander_target_native">একটি WM কিবোর্ড ফাইল</string>
+    <string name="expander_target_native">একটি Afra Keyboard ফাইল</string>
     <string name="expander_target_native_body">ফোল্ডার এবং কোন স্নিপেটগুলো আগে জিজ্ঞাসা করবে তা সহ সবকিছু রাখে।</string>
     <string name="expander_target_package">একটি এসপ্যানসো প্যাকেজ</string>
     <string name="expander_target_package_body">একটি .zip ফাইল যা আপনি কম্পিউটারে ইনস্টল করতে পারেন বা অন্যদের সাথে শেয়ার করতে পারেন।</string>
@@ -2554,7 +2554,7 @@
     <string name="expander_text_export">.txt হিসেবে এক্সপোর্ট করুন</string>
     <string name="expander_text_exported">এক্সপোর্ট করা হয়েছে</string>
     <string name="expander_text_go_to_first">প্রথমে যান</string>
-    <string name="expander_text_header_1">WM কীবোর্ড স্নিপেট। প্রতিটি === omw === এর মতো একটি লাইন দিয়ে শুরু হয়, তারপর যেকোনো @settings এবং তারপরে এর টেক্সট।</string>
+    <string name="expander_text_header_1">Afra Keyboard স্নিপেট। প্রতিটি === omw === এর মতো একটি লাইন দিয়ে শুরু হয়, তারপর যেকোনো @settings এবং তারপরে এর টেক্সট।</string>
     <string name="expander_text_header_2">--- এর একটি লাইন একই স্নিপেটের আরেকটি সম্প্রসারণ শুরু করে। এখানে উপরে # দিয়ে শুরু হওয়া লাইনগুলি বাদ দেওয়া হয়।</string>
     <string name="expander_text_import">একটি .txt ফাইল খুলুন</string>
     <plurals name="expander_text_import_title">
@@ -2710,7 +2710,7 @@
     <string name="feedback_screenshot_desc">প্রতিবেদনটি যে স্ক্রিন সম্পর্কে</string>
     <string name="feedback_screenshot_needs_14">অ্যান্ড্রয়েড ১৪ বা তার পরবর্তী সংস্করণ প্রয়োজন, যা কোনো অ্যাপকে স্ক্রিনশটের মধ্যে থাকলে তা জানিয়ে দেয়</string>
     <string name="feedback_screenshot_not_saved">এই অ্যান্ড্রয়েড সংস্করণে স্ক্রিনশট সংরক্ষণ করা যায়নি। নিজে সংযুক্ত করতে একটি স্ক্রিনশট নিন।</string>
-    <string name="feedback_screenshot_saved">স্ক্রিনশটটি আপনার গ্যালারিতে Pictures › WM Keyboard ফোল্ডারে সংরক্ষিত হয়েছে। সেখান থেকে এটি সমস্যায় যুক্ত করুন।</string>
+    <string name="feedback_screenshot_saved">স্ক্রিনশটটি আপনার গ্যালারিতে Pictures › Afra Keyboard ফোল্ডারে সংরক্ষিত হয়েছে। সেখান থেকে এটি সমস্যায় যুক্ত করুন।</string>
     <string name="feedback_screenshot_subtitle">এই অ্যাপটির একটি স্ক্রিনশট নিলে সেই স্ক্রিন সহ ফিডব্যাক ফর্মটি ওপেন হবে</string>
     <string name="feedback_screenshot_title">মতামত পাঠাতে স্ক্রিনশট</string>
     <string name="feedback_send_email">ইমেল</string>
@@ -2729,7 +2729,7 @@
     <string name="feedback_text_label">আপনি আমাদের কী বলতে চান?</string>
     <string name="feedback_title">মতামত পাঠান</string>
     <string name="feedback_topic_copied">আপনার রিপোর্টটি কপি করা হয়েছে। যে টপিকটি খুলবে তাতে এটি পেস্ট করুন।</string>
-    <string name="feedback_topic_copied_with_picture">আপনার প্রতিবেদনটি অনুলিপি করা হয়েছে এবং স্ক্রিনটি Pictures › WM Keyboard-এ রয়েছে। খোলা টপিকে লেখাটি পেস্ট করুন এবং ছবি যুক্ত করুন।</string>
+    <string name="feedback_topic_copied_with_picture">আপনার প্রতিবেদনটি অনুলিপি করা হয়েছে এবং স্ক্রিনটি Pictures › Afra Keyboard-এ রয়েছে। খোলা টপিকে লেখাটি পেস্ট করুন এবং ছবি যুক্ত করুন।</string>
     <string name="field_name_clipboard_entities">কপি করা অংশগুলো</string>
     <string name="field_name_clipboard_list">ক্লিপবোর্ড হিস্ট্রি</string>
     <string name="field_name_clipboard_search">ক্লিপবোর্ড অনুসন্ধান</string>
@@ -3235,7 +3235,7 @@
     <string name="gallery_tap_title">একটি ছবিতে ট্যাপ করুন</string>
     <string name="gh_change_button">হোম পরিবর্তন করুন</string>
     <string name="gh_choose_button">একটি হোম বেছে নিন</string>
-    <string name="gh_revoke_note">Google-এর দিক থেকে অ্যাক্সেস ফিরিয়ে নিতে, আপনার Google অ্যাকাউন্টের তৃতীয় পক্ষের অ্যাপ বা Google Home অ্যাপের লিঙ্ক করা অ্যাপের অধীনে WM কীবোর্ড সরিয়ে ফেলুন।</string>
+    <string name="gh_revoke_note">Google-এর দিক থেকে অ্যাক্সেস ফিরিয়ে নিতে, আপনার Google অ্যাকাউন্টের তৃতীয় পক্ষের অ্যাপ বা Google Home অ্যাপের লিঙ্ক করা অ্যাপের অধীনে Afra Keyboard সরিয়ে ফেলুন।</string>
     <string name="gh_unavailable">Google Home API-গুলি এই বিল্ডে নেই, অথবা এই ফোনে প্লে সার্ভিসগুলি অনুপস্থিত।</string>
     <string name="grammar_module_title">গ্রামার চেকার</string>
     <string name="ha_ai_tools_subtitle">চ্যাটের টুলগুলোর মধ্যে আপনার হোম অন্তর্ভুক্ত; প্রতিটি কাজ করার আগে অনুমতি চায়</string>
@@ -3486,9 +3486,9 @@
     <string name="home_screen_themes_title">কীবোর্ড থিম</string>
     <string name="home_search_desc">সেটিংস অনুসন্ধান করুন</string>
     <string name="home_setup_active_body">ডব্লিউএম কীবোর্ড আপনার সক্রিয় কীবোর্ড।</string>
-    <string name="home_setup_disabled_body">সিস্টেম সেটিংসে WM কিবোর্ড চালু করুন। তারপর এটিকে আপনার কিবোর্ড হিসেবে নির্বাচন করুন।</string>
+    <string name="home_setup_disabled_body">সিস্টেম সেটিংসে Afra Keyboard চালু করুন। তারপর এটিকে আপনার কিবোর্ড হিসেবে নির্বাচন করুন।</string>
     <string name="home_setup_enable_action">কিবোর্ড চালু করুন</string>
-    <string name="home_setup_enabled_body">WM কীবোর্ড চালু আছে। এটিতে স্যুইচ করতে নিচের বোতামটি চাপুন।</string>
+    <string name="home_setup_enabled_body">Afra Keyboard চালু আছে। এটিতে স্যুইচ করতে নিচের বোতামটি চাপুন।</string>
     <string name="home_setup_switch_action">কীবোর্ড পরিবর্তন করুন</string>
     <string name="home_setup_title">সেটআপ</string>
     <string name="home_shortcut_add_action">যোগ করুন</string>
@@ -3497,7 +3497,7 @@
     <string name="home_shortcut_clock_label">ঘড়ি</string>
     <string name="home_shortcut_notes_label">নোট</string>
     <string name="home_shortcut_picker_pages">সেটিংস পেজসমূহ</string>
-    <string name="home_shortcut_picker_title">WM কীবোর্ড টুল</string>
+    <string name="home_shortcut_picker_title">Afra Keyboard টুল</string>
     <string name="home_shortcut_todo_label">করণীয় তালিকা</string>
     <string name="home_shortcut_tool_subtitle">আপনার হোম স্ক্রিনে %1$s রাখুন। এটি তার নিজস্ব একটি টেক্সট বক্সের উপরে টুলসহ কিবোর্ডটি খোলে</string>
     <string name="home_shortcut_unsupported">আপনার লঞ্চার শর্টকাট সমর্থন করে না</string>
@@ -3524,7 +3524,7 @@
     <string name="home_voice_subtitle">রিকগনিশন ইঞ্জিন, মাইক্রোফোন ভিউ, কথ্য বিরামচিহ্ন</string>
     <string name="home_voice_title">ভয়েস টাইপিং</string>
     <string name="home_welcome_body">এখানে খোলার জন্য বাম দিকের একটি বিভাগ নির্বাচন করুন।</string>
-    <string name="home_welcome_title">WM কীবোর্ড সেটিংস</string>
+    <string name="home_welcome_title">Afra Keyboard সেটিংস</string>
     <string name="hue_find_searching">এই নেটওয়ার্কে একটি Hue ব্রিজ খুঁজছি… অথবা এর ঠিকানা টাইপ করুন।</string>
     <string name="hue_find_title">এই নেটওয়ার্কে ব্রিজগুলো</string>
     <string name="hue_pair_again_button">আবার পেয়ার করুন</string>
@@ -3574,13 +3574,13 @@
     <string name="import_encrypted_body">একটি পাসফ্রেজ এই ব্যাকআপটিকে সুরক্ষিত করে। আপনি এটি না খোলা পর্যন্ত অ্যাপটি আপনাকে দেখাতে পারবে না এর ভেতরে কী আছে। এটি খোলার পর, কোনো কিছু পরিবর্তন করার আগে অ্যাপটি আপনাকে আবার জিজ্ঞাসা করবে।</string>
     <string name="import_encrypted_failed">অ্যাপটি ব্যাকআপ খুলতে পারেনি। পাসফ্রেজটি ভুল, অথবা ফাইলটি ক্ষতিগ্রস্ত। আপনার ডিভাইসে কোনো কিছু পরিবর্তিত হয়নি।</string>
     <string name="import_encrypted_label">পাসফ্রেজ</string>
-    <string name="import_encrypted_newer">এই ব্যাকআপটি WM কীবোর্ডের একটি নতুন সংস্করণ দ্বারা তৈরি করা হয়েছে, যা এটিকে এমনভাবে সিল করে যা এই সংস্করণটি খুলতে পারে না। অ্যাপটি আপডেট করুন, তারপর এটি আবার আমদানি করুন। আপনার ডিভাইসে কিছু পরিবর্তন হয়নি।</string>
+    <string name="import_encrypted_newer">এই ব্যাকআপটি Afra Keyboardের একটি নতুন সংস্করণ দ্বারা তৈরি করা হয়েছে, যা এটিকে এমনভাবে সিল করে যা এই সংস্করণটি খুলতে পারে না। অ্যাপটি আপডেট করুন, তারপর এটি আবার আমদানি করুন। আপনার ডিভাইসে কিছু পরিবর্তন হয়নি।</string>
     <string name="import_encrypted_title">ব্যাকআপ খুলবেন?</string>
     <string name="import_espanso_body">এটি একটি Espanso ফাইল। অ্যাপটি তার স্নিপেটগুলো আপনার স্নিপেটগুলোর সাথে %1$s নামে একটি ফোল্ডারে যোগ করে, যাতে আপনি সবগুলো একসাথে বন্ধ করতে পারেন।</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">এটি একটি Espanso ফাইল, কিন্তু অ্যাপটি এটি থেকে কোনো স্নিপেট পড়তে পারেনি।</string>
     <string name="import_espanso_title">ইম্পোর্ট করার মতো কিছু নেই</string>
-    <string name="import_file_label">WM কিবোর্ডে ইমপোর্ট করুন</string>
+    <string name="import_file_label">Afra Keyboardে ইমপোর্ট করুন</string>
     <string name="import_file_unreadable">অ্যাপটি ফাইলটি পড়তে পারছে না।</string>
     <string name="import_flex_language_body">এই FlorisBoard ল্যাঙ্গুয়েজ প্যাকে এই টেবিলগুলো আছে: %1$s। অ্যাপটি প্রথম যেটিতে টাইপ করা যায় (Cangjie, Quick বা stroke) সেটি ইনস্টল করে।</string>
     <string name="import_flex_language_title">FlorisBoard থেকে ল্যাঙ্গুয়েজ প্যাক</string>
@@ -3733,23 +3733,23 @@
     <string name="import_language_model_done">%1$s এর জন্য কন্টেন্ট মডেল আমদানি করা হয়েছে</string>
     <string name="import_language_model_error">কীবোর্ড এই মডেলটি পড়তে পারছে না। এটি কীবোর্ডের নতুন কোনো সংস্করণের হতে পারে, অথবা ক্ষতিগ্রস্থ হতে পারে।</string>
     <string name="import_layout_body">অ্যাপটি আপনার লেআউটগুলিতে লেআউটটি যোগ করে। লেআউটটি বন্ধ থাকে। এটি দিয়ে টাইপ করতে, ভাষা (Languages) সেকশনে গিয়ে এটি চালু করুন।</string>
-    <string name="import_link_archive_body">এই লিঙ্কটি একটি আর্কাইভ যাতে একাধিক ফাইল আছে যা WM কিবোর্ড ইমপোর্ট করতে পারে।</string>
+    <string name="import_link_archive_body">এই লিঙ্কটি একটি আর্কাইভ যাতে একাধিক ফাইল আছে যা Afra Keyboard ইমপোর্ট করতে পারে।</string>
     <string name="import_link_archive_title">আর্কাইভ থেকে একটি ফাইল বেছে নিন</string>
     <string name="import_link_confirm_artifact">এই লিঙ্কটি একটি বিল্ড আর্টিফ্যাক্ট।</string>
-    <string name="import_link_confirm_artifact_nightly">গিটহাব (GitHub) কোনো অ্যাকাউন্ট ছাড়া অ্যাপকে আর্টিফ্যাক্ট ডাউনলোড করতে দেয় না, তাই এটি %1$s এর মাধ্যমে হয়, যা WM কীবোর্ড পরিচালনা করে না। সরাসরি গিটহাব ব্যবহার করতে, অ্যাড-অন স্ক্রিনে একটি টোকেন যোগ করুন।</string>
-    <string name="import_link_confirm_artifact_token">WM কিবোর্ড এটি পাওয়ার জন্য আপনার গিটহাব টোকেন ব্যবহার করবে।</string>
-    <string name="import_link_confirm_file">WM কীবোর্ড %2$s থেকে %1$s ডাউনলোড করবে।</string>
-    <string name="import_link_confirm_lookup">WM কিবোর্ড %1$s-কে জিজ্ঞাসা করবে যে এই লিঙ্কে কী আছে। আপনি নিশ্চিত না করা পর্যন্ত কিছুই ইম্পোর্ট করা হবে না।</string>
+    <string name="import_link_confirm_artifact_nightly">গিটহাব (GitHub) কোনো অ্যাকাউন্ট ছাড়া অ্যাপকে আর্টিফ্যাক্ট ডাউনলোড করতে দেয় না, তাই এটি %1$s এর মাধ্যমে হয়, যা Afra Keyboard পরিচালনা করে না। সরাসরি গিটহাব ব্যবহার করতে, অ্যাড-অন স্ক্রিনে একটি টোকেন যোগ করুন।</string>
+    <string name="import_link_confirm_artifact_token">Afra Keyboard এটি পাওয়ার জন্য আপনার গিটহাব টোকেন ব্যবহার করবে।</string>
+    <string name="import_link_confirm_file">Afra Keyboard %2$s থেকে %1$s ডাউনলোড করবে।</string>
+    <string name="import_link_confirm_lookup">Afra Keyboard %1$s-কে জিজ্ঞাসা করবে যে এই লিঙ্কে কী আছে। আপনি নিশ্চিত না করা পর্যন্ত কিছুই ইম্পোর্ট করা হবে না।</string>
     <string name="import_link_confirm_signal">এই লিঙ্কটি একটি সিগন্যাল স্টিকার প্যাক। ডাব্লিউএম কীবোর্ড %1$s থেকে প্যাকটি পাবে এবং আপনাকে দেখাবে। আপনি নিশ্চিত না করা পর্যন্ত কিছুই যোগ করা হবে না।</string>
-    <string name="import_link_confirm_telegram">এই লিঙ্কটি একটি টেলিগ্রাম স্টিকার সেট। WM কিবোর্ড আপনার বট টোকেন ব্যবহার করে %1$s থেকে সেটটি নিয়ে আপনাকে দেখাবে। আপনি নিশ্চিত না করা পর্যন্ত কিছুই যোগ করা হবে না।</string>
+    <string name="import_link_confirm_telegram">এই লিঙ্কটি একটি টেলিগ্রাম স্টিকার সেট। Afra Keyboard আপনার বট টোকেন ব্যবহার করে %1$s থেকে সেটটি নিয়ে আপনাকে দেখাবে। আপনি নিশ্চিত না করা পর্যন্ত কিছুই যোগ করা হবে না।</string>
     <string name="import_link_error_download">ডাউনলোড শেষ হয়নি।</string>
-    <string name="import_link_error_insecure">WM কিবোর্ড শুধুমাত্র https ঠিকানা থেকে ইমপোর্ট করে।</string>
-    <string name="import_link_error_network">WM কিবোর্ড এই লিঙ্কে পৌঁছাতে পারছে না।</string>
+    <string name="import_link_error_insecure">Afra Keyboard শুধুমাত্র https ঠিকানা থেকে ইমপোর্ট করে।</string>
+    <string name="import_link_error_network">Afra Keyboard এই লিঙ্কে পৌঁছাতে পারছে না।</string>
     <string name="import_link_error_not_a_link">আপনি যা শেয়ার করেছেন তাতে কোনো ওয়েব ঠিকানা নেই।</string>
-    <string name="import_link_error_nothing">এই লিঙ্কে এমন কিছু নেই যা WM কিবোর্ড ইমপোর্ট করতে পারে।</string>
+    <string name="import_link_error_nothing">এই লিঙ্কে এমন কিছু নেই যা Afra Keyboard ইমপোর্ট করতে পারে।</string>
     <string name="import_link_field_label">লিঙ্ক</string>
     <string name="import_link_label">লিঙ্ক থেকে ইমপোর্ট করুন</string>
-    <string name="import_link_pick_other_body">এগুলোর কোনটিই WM কীবোর্ডের নিজস্ব ফরম্যাট নয়। আপনি তবুও একটি বেছে নিতে পারেন, এবং WM কীবোর্ড এটি কী তা দেখার জন্য পড়বে।</string>
+    <string name="import_link_pick_other_body">এগুলোর কোনটিই Afra Keyboardের নিজস্ব ফরম্যাট নয়। আপনি তবুও একটি বেছে নিতে পারেন, এবং Afra Keyboard এটি কী তা দেখার জন্য পড়বে।</string>
     <string name="import_link_pick_title">একটি ফাইল বেছে নিন</string>
     <string name="import_link_progress_bytes">%2$s এর মধ্যে %1$s</string>
     <string name="import_link_progress_title">ফাইলটি পাওয়া যাচ্ছে</string>
@@ -3785,9 +3785,9 @@
     <string name="import_name_label">নাম</string>
     <string name="import_name_title">%1$s ইমপোর্ট করবেন?</string>
     <string name="import_not_a_backup">ফাইলটি ডব্লিউএম (WM) কিবোর্ডের ব্যাকআপ নয়।</string>
-    <string name="import_not_a_plugin">ফাইলটি কোনো WM কিবোর্ড প্লাগইন নয়।</string>
-    <string name="import_not_a_settings_backup">ফাইলটি WM কীবোর্ড সেটিংস ব্যাকআপ নয়।</string>
-    <string name="import_not_a_sticker_pack">ফাইলটি কোনো WM কিবোর্ড স্টিকার প্যাক নয়।</string>
+    <string name="import_not_a_plugin">ফাইলটি কোনো Afra Keyboard প্লাগইন নয়।</string>
+    <string name="import_not_a_settings_backup">ফাইলটি Afra Keyboard সেটিংস ব্যাকআপ নয়।</string>
+    <string name="import_not_a_sticker_pack">ফাইলটি কোনো Afra Keyboard স্টিকার প্যাক নয়।</string>
     <string name="import_offline_app_language_body">%1$s অ্যাপের টেক্সট অন্য ভাষায় ধারণ করে। ইমপোর্ট করলে এটি ইনস্টল হয়, যাতে অ্যাপটি সেই ভাষা দেখাতে পারে।</string>
     <string name="import_offline_app_language_title">একটি ইন্টারফেস ভাষা ইনস্টল করবেন?</string>
     <string name="import_offline_body">%1$s সেই ফাইলগুলো ধরে রাখে যা কিবোর্ড সাধারণত ডাউনলোড করে, যেমন শব্দের তালিকা, শব্দের জোড়া বা ইমোজির নাম। ইমপোর্ট করলে সেগুলো ইনস্টল হয়।</string>
@@ -3857,7 +3857,7 @@
     <string name="import_signal_adding">%2$d এর মধ্যে %1$d যোগ করা হচ্ছে</string>
     <string name="import_signal_author">%1$s দ্বারা</string>
     <string name="import_signal_caption">Signal-এ কোনো স্টিকার শপ নেই। কেউ একজন লিঙ্ক হিসেবে প্যাক শেয়ার করে এবং লিঙ্কটিতে সেই কি থাকে যা স্টিকারগুলো খোলে। অ্যাপটি Signal-এর স্টিকার স্টোরেজ থেকে প্যাকটি সংগ্রহ করে। অ্যাপটি কোনো Signal অ্যাকাউন্ট ব্যবহার করে না এবং Signal আপনার পরিচয় জানে না। আপনি যে প্যাকটি যোগ করেন তা আপনার নিজস্ব প্যাক হয়ে যায়। স্টিকারগুলো যিনি তৈরি করেছেন তার কাজ হিসেবেই থাকে, তাই শুধুমাত্র সেই প্যাকগুলোই যোগ করুন যা আপনি ব্যবহার করতে পারেন।</string>
-    <string name="import_signal_chooser_label">WM কীবোর্ডে স্টিকার যোগ করুন</string>
+    <string name="import_signal_chooser_label">Afra Keyboardে স্টিকার যোগ করুন</string>
     <string name="import_signal_downloading">%2$d এর মধ্যে %1$d ডাউনলোড হচ্ছে</string>
     <string name="import_signal_error_bad_key">এই লিঙ্কের কি (key) প্যাকটি ওপেন করতে পারছে না। লিঙ্কটি আবার চেয়ে নিন।</string>
     <string name="import_signal_error_not_found">সিগন্যালে এই লিঙ্কের কোনো প্যাক নেই। প্যাকটি সরানো হয়েছে, অথবা লিঙ্কটি সম্পূর্ণ নয়।</string>
@@ -4069,7 +4069,7 @@
     <string name="import_telegram_bot_section_title">আপনার বট</string>
     <string name="import_telegram_botfather_subtitle">টেলিগ্রাম বা আপনার ব্রাউজারে @BotFather খোলে</string>
     <string name="import_telegram_botfather_title">\@BotFather দিয়ে একটি বট তৈরি করুন</string>
-    <string name="import_telegram_caption">টেলিগ্রাম শুধুমাত্র একটি বটের মাধ্যমে অন্য অ্যাপে তাদের স্টিকার সেট দেয়। বট হলো প্রোগ্রামের জন্য একটি ফ্রি টেলিগ্রাম অ্যাকাউন্ট, যা আপনি এক মিনিটে তৈরি করতে পারেন। ডব্লিউএম কিবোর্ড (WM Keyboard) একটি সেট পেতে আপনার বট ব্যবহার করে। এটি আপনার নিজস্ব টেলিগ্রাম অ্যাকাউন্ট ব্যবহার করে না এবং বটের সাথে অন্য কিছু করে না। অ্যানিমেটেড এবং ভিডিও স্টিকারগুলো অ্যানিমেটেড স্টিকারে পরিণত হয় যা আপনি যেকোনো অ্যাপে পাঠাতে পারেন। আপনি যে সেটটি যোগ করেন তা আপনার নিজস্ব প্যাকের একটি হয়ে যায়। স্টিকারগুলো যিনি তৈরি করেছেন তার কাজের অংশ হিসেবেই থাকে, তাই শুধুমাত্র সেই সেটগুলোই যোগ করুন যা আপনি ব্যবহার করতে পারেন।</string>
+    <string name="import_telegram_caption">টেলিগ্রাম শুধুমাত্র একটি বটের মাধ্যমে অন্য অ্যাপে তাদের স্টিকার সেট দেয়। বট হলো প্রোগ্রামের জন্য একটি ফ্রি টেলিগ্রাম অ্যাকাউন্ট, যা আপনি এক মিনিটে তৈরি করতে পারেন। ডব্লিউএম কিবোর্ড (Afra Keyboard) একটি সেট পেতে আপনার বট ব্যবহার করে। এটি আপনার নিজস্ব টেলিগ্রাম অ্যাকাউন্ট ব্যবহার করে না এবং বটের সাথে অন্য কিছু করে না। অ্যানিমেটেড এবং ভিডিও স্টিকারগুলো অ্যানিমেটেড স্টিকারে পরিণত হয় যা আপনি যেকোনো অ্যাপে পাঠাতে পারেন। আপনি যে সেটটি যোগ করেন তা আপনার নিজস্ব প্যাকের একটি হয়ে যায়। স্টিকারগুলো যিনি তৈরি করেছেন তার কাজের অংশ হিসেবেই থাকে, তাই শুধুমাত্র সেই সেটগুলোই যোগ করুন যা আপনি ব্যবহার করতে পারেন।</string>
     <string name="import_telegram_chooser_label">ডব্লিউএম (WM) কীবোর্ডে স্টিকার যোগ করুন</string>
     <string name="import_telegram_downloading">%2$d এর মধ্যে %1$d ডাউনলোড হচ্ছে</string>
     <string name="import_telegram_error_bad_token">টেলিগ্রাম আপনার বট টোকেন গ্রহণ করছে না। @BotFather থেকে এটি আবার কপি করুন।</string>
@@ -4100,7 +4100,7 @@
     <string name="import_unreadable_body">ফাইলটি উপলব্ধ নেই। কোনো কিছু এটিকে সরিয়ে বা মুছে ফেলেছে, অথবা যে অ্যাপটি এটি শেয়ার করেছিল তা অ্যাক্সেস বন্ধ করে দিয়েছে।</string>
     <string name="import_unreadable_title">অ্যাপটি সেই ফাইলটি খুলতে পারছে না</string>
     <string name="import_unrecognized_body">কিবোর্ড এই ফাইলটি পড়তে পারছে না। এটি কোনো থিম, লেআউট, স্নিপেট প্যাক, স্টিকার প্যাক, আইকন প্যাক, প্লাগইন বা ব্যাকআপ নয়।</string>
-    <string name="import_unrecognized_title">এটি একটি WM কীবোর্ড ফাইল নয়</string>
+    <string name="import_unrecognized_title">এটি একটি Afra Keyboard ফাইল নয়</string>
     <string name="import_vocab_body">“%1$s” আপনার ভোকাবুলারি প্যাকে যোগ করা হয়েছে। এর শব্দগুলো কার্ড, নাজ এবং ফ্ল্যাশকার্ড পাবে।</string>
     <plurals name="import_vocab_done">
         <item quantity="one">%d টি শব্দ ইম্পোর্ট করা হয়েছে।</item>
@@ -4240,7 +4240,7 @@
     <string name="kdeconnect_devices_nearby">কাছাকাছি</string>
     <string name="kdeconnect_devices_nearby_empty">খোঁজা হচ্ছে… কম্পিউটারে KDE Connect খুলুন</string>
     <string name="kdeconnect_devices_off">কম্পিউটার খুঁজতে KDE Connect চালু করুন</string>
-    <string name="kdeconnect_devices_pair_code_info">WMK ডেস্কটপ সহ একটি কম্পিউটার ব্যাকআপ এবং রিস্টোর › ডিভাইস সিঙ্ক করুন › একটি ফোন পেয়ার করুন-এর অধীনে একটি পেয়ারিং কোড দেখায়। এই ফোনের ক্যামেরাটি সেটির দিকে ধরুন এবং লিঙ্কটি খুলুন: WM কিবোর্ড এখানে খোলে এবং পেয়ার হয়, তুলনা করার জন্য কোনো কোড ছাড়াই।</string>
+    <string name="kdeconnect_devices_pair_code_info">WMK ডেস্কটপ সহ একটি কম্পিউটার ব্যাকআপ এবং রিস্টোর › ডিভাইস সিঙ্ক করুন › একটি ফোন পেয়ার করুন-এর অধীনে একটি পেয়ারিং কোড দেখায়। এই ফোনের ক্যামেরাটি সেটির দিকে ধরুন এবং লিঙ্কটি খুলুন: Afra Keyboard এখানে খোলে এবং পেয়ার হয়, তুলনা করার জন্য কোনো কোড ছাড়াই।</string>
     <string name="kdeconnect_devices_paired">পেয়ার করা হয়েছে</string>
     <string name="kdeconnect_devices_screen_subtitle">পেয়ার করা কম্পিউটার এবং কাছাকাছি থাকা ডিভাইসগুলো</string>
     <string name="kdeconnect_devices_subtitle">%1$d টি পেয়ার করা হয়েছে</string>
@@ -4709,7 +4709,7 @@
     <string name="langemoji_emoji_grid_size_info">ইমোজি প্যানেল তার প্রস্থ অনুযায়ী যতগুলো কলাম ধরে ততগুলো দেখায় এবং প্রতিটি সেলের প্রস্থ অন্তত এতটুকু হয়। ছোট সাইজ এক স্ক্রিনে বেশি ইমোজি ধরে। বড় সাইজ সেগুলোকে ছড়িয়ে দেয়, ফলে প্রতিটি ইমোজি চাপতে সুবিধা হয়। নিচের ইমোজি সাইজের জন্য যখন এর চেয়ে বেশি জায়গার প্রয়োজন হয়, তখন সেলগুলো বড় হয়ে যায়।</string>
     <string name="langemoji_emoji_grid_size_subtitle">ইমোজি গ্রিডের প্রতিটি সেল অন্তত কতটা চওড়া হবে। ছোট সাইজে বেশি কলাম ধরে</string>
     <string name="langemoji_emoji_grid_size_title">গ্রিডের আকার</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">পুরানো ডিভাইস এবং কিছু ব্র্যান্ডের ইমোজি ফন্ট নতুন ইমোজির চেয়ে পুরানো হয়। সেই ইমোজিগুলো তখন খালি \"tofu\" বক্স হিসেবে দেখায়। এই সেটিংটি এমন প্রতিটি ইমোজি লুকিয়ে রাখে যা আপনার ডিভাইসের ইমোজি ফন্ট আঁকতে পারে না। সব দেখতে, উপরের ইমোজি ফন্টটি \"Google\" (Noto Color Emoji)-তে সেট করুন। আপনি অ্যাডঅন থেকে সম্পূর্ণ ইমোজি ফন্টও ইনস্টল করতে পারেন, যেমন Twemoji বা OpenMoji। WM কিবোর্ডের নিজস্ব কোনো ইমোজি ফন্ট নেই। এটি আপনার এখানে সিলেক্ট করা ফন্ট ব্যবহার করে।</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">পুরানো ডিভাইস এবং কিছু ব্র্যান্ডের ইমোজি ফন্ট নতুন ইমোজির চেয়ে পুরানো হয়। সেই ইমোজিগুলো তখন খালি \"tofu\" বক্স হিসেবে দেখায়। এই সেটিংটি এমন প্রতিটি ইমোজি লুকিয়ে রাখে যা আপনার ডিভাইসের ইমোজি ফন্ট আঁকতে পারে না। সব দেখতে, উপরের ইমোজি ফন্টটি \"Google\" (Noto Color Emoji)-তে সেট করুন। আপনি অ্যাডঅন থেকে সম্পূর্ণ ইমোজি ফন্টও ইনস্টল করতে পারেন, যেমন Twemoji বা OpenMoji। Afra Keyboardের নিজস্ব কোনো ইমোজি ফন্ট নেই। এটি আপনার এখানে সিলেক্ট করা ফন্ট ব্যবহার করে।</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">আপনি উপরে যে ফন্টটি নির্বাচন করেছেন তা শুধুমাত্র সেই ইমোজিগুলো কভার করে যা দিয়ে এটি তৈরি করা হয়েছে। সাধারণত শুধুমাত্র নতুন রিলিজে নতুন ইমোজি থাকে। কীবোর্ড সেই ইমোজিগুলো লুকায় না। এটি আপনার ডিভাইসের ইমোজি ফন্টে প্রতিটি ইমোজি আঁকে, তাই আপনি এখনও এটি দেখতে পান, তবে অন্য স্টাইলে।</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">প্যানেল, অনুসন্ধান এবং পরামর্শে যে ইমোজিগুলো খালি বাক্স হিসেবে দেখায় সেগুলো এড়িয়ে চলুন</string>
     <string name="langemoji_emoji_hide_unrenderable_title">আপনার ডিভাইস দেখাতে পারে না এমন ইমোজি লুকান</string>
@@ -4887,7 +4887,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">ভাষা যোগ করুন</string>
     <string name="langemoji_lang_app_name_first_info">এটি সুইচারের লেবেলে ভাষার সামনে অ্যাপের নাম রাখে। অ্যান্ড্রয়েড সিদ্ধান্ত নেয় যে এটি লেবেল এবং অ্যাপের নামকে কীভাবে স্টাইল করবে, যেমন কোনটি বোল্ড বা ধূসর হবে। এই সেটিংটি শুধুমাত্র লেবেলের টেক্সট পরিবর্তন করে, সেই স্টাইলিং নয়।</string>
-    <string name="langemoji_lang_app_name_first_subtitle">লেবেলটিতে লেখা আছে \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">লেবেলটিতে লেখা আছে \"Afra Keyboard · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">প্রথমে অ্যাপের নাম দেখান</string>
     <string name="langemoji_lang_app_rule_add">একটি অ্যাপের জন্য ভাষা নির্ধারণ করুন</string>
     <string name="langemoji_lang_app_rule_info">একটি অ্যাপ বেছে নিন এবং এটি খোলার জন্য ভাষা নির্ধারণ করুন অথবা শেষ ভাষা মনে রাখুন। নির্দিষ্ট অ্যাপের ভাষার চেয়ে এই নিয়মটি বেশি প্রাধান্য পাবে। আপনি সেখানে টাইপ করার সময় ভাষা পরিবর্তন করতে পারেন এবং অন্য অ্যাপ থেকে ফিরে আসার পর নিয়মটি আবার প্রয়োগ হবে।</string>
@@ -5303,7 +5303,7 @@
     <string name="languages_phonetic_english_switch_title">সাজেশন স্ট্রিপে সুইচ করুন</string>
     <string name="languages_phonetic_english_title">ইংরেজি শব্দগুলো ইংরেজি হিসেবে টাইপ করুন</string>
     <string name="languages_phonetic_guide_action">গাইড খুলুন</string>
-    <string name="languages_phonetic_guide_subtitle">WM কিবোর্ড ওয়েবসাইটে উদাহরণসহ প্রতিটি নিয়ম দেওয়া আছে</string>
+    <string name="languages_phonetic_guide_subtitle">Afra Keyboard ওয়েবসাইটে উদাহরণসহ প্রতিটি নিয়ম দেওয়া আছে</string>
     <string name="languages_phonetic_guide_title">সম্পূর্ণ নির্দেশিকা</string>
     <string name="languages_phonetic_siblings_info">রোমানাইজড টাইপিং শিথিল, তাই যখন আপনি স্পেস টিপবেন, তখন কীবোর্ড আপনার টাইপ করা শব্দটিকে একই রকম শব্দযুক্ত ডিকশনারি শব্দ দিয়ে প্রতিস্থাপন করতে পারে। \'asi\' হয়ে যায় \'আছি\', যে শব্দটি সাধারণত লোকেরা বোঝাতে চায়। অটোকরেক্ট বন্ধ থাকলেও এটি ঘটে, কারণ এটি %1$s টাইপ করার পদ্ধতির অংশ। টাইপিংয়ের নিয়ম অনুযায়ী যা লিখেছেন ঠিক সেটাই পাওয়ার জন্য এটি বন্ধ করুন। ডিকশনারি শব্দগুলো সাজেশনের স্ট্রিপে সবসময় দেখা যাবে, তাই আপনি চাইলে সেখান থেকে একটি বেছে নিতে পারেন। পরিচিত বানানের জন্য উপরের নিজস্ব সেটিং রয়েছে।</string>
     <string name="languages_phonetic_siblings_row_subtitle">আসি-এর পরিবর্তে আছি পেতে asi টাইপ করুন</string>
@@ -5488,7 +5488,7 @@
     <string name="languages_zawgyi_allowed_subtitle">বার্মিজ লেআউটে একটি জাওগি (Zawgyi) বোতাম জাওগি ফন্টের জন্য টেক্সট লেখে</string>
     <string name="languages_zawgyi_allowed_title">Zawgyi আউটপুট অনুমোদন করুন</string>
     <string name="languages_zawgyi_group">জাওগি</string>
-    <string name="languages_zawgyi_key_font_info">Zawgyi-এর জন্য সেট করা ফোনে মিয়ানমার ফন্টের জায়গায় Zawgyi ফন্ট থাকে এবং সেই ফন্টটি ইউনিকোড অক্ষরগুলোকে ভুল ক্রমে দেখায়। কীবোর্ডের কি এবং পরামর্শগুলো ইউনিকোড, তাই এমন ফোনে সেগুলো ভাঙা দেখাতে পারে। এটি চালু থাকলে, কীবোর্ড বার্মিজ ভাষাকে তার নিজস্ব Noto Sans Myanmar ফন্টে (একটি ইউনিকোড ফন্ট) দেখাবে, ফোন যে ফন্টই ব্যবহার করুক না কেন। কিগুলোর জন্য প্রথমবার প্রয়োজন হলে WM কীবোর্ডের ডেটা রিপোজিটরি থেকে ফন্টটি একবার ডাউনলোড করা হয় (১৯৫ কেবি)। অ্যাপিয়ারেন্সের অধীনে আপনার বেছে নেওয়া মিয়ানমার ফন্টটিই আগে থাকবে।</string>
+    <string name="languages_zawgyi_key_font_info">Zawgyi-এর জন্য সেট করা ফোনে মিয়ানমার ফন্টের জায়গায় Zawgyi ফন্ট থাকে এবং সেই ফন্টটি ইউনিকোড অক্ষরগুলোকে ভুল ক্রমে দেখায়। কীবোর্ডের কি এবং পরামর্শগুলো ইউনিকোড, তাই এমন ফোনে সেগুলো ভাঙা দেখাতে পারে। এটি চালু থাকলে, কীবোর্ড বার্মিজ ভাষাকে তার নিজস্ব Noto Sans Myanmar ফন্টে (একটি ইউনিকোড ফন্ট) দেখাবে, ফোন যে ফন্টই ব্যবহার করুক না কেন। কিগুলোর জন্য প্রথমবার প্রয়োজন হলে Afra Keyboardের ডেটা রিপোজিটরি থেকে ফন্টটি একবার ডাউনলোড করা হয় (১৯৫ কেবি)। অ্যাপিয়ারেন্সের অধীনে আপনার বেছে নেওয়া মিয়ানমার ফন্টটিই আগে থাকবে।</string>
     <string name="languages_zawgyi_key_font_subtitle">যেসব ফোনের নিজস্ব ফন্ট Zawgyi, তাদের জন্য Noto Sans Myanmar-এ বার্মিজ কিগুলো দেখান</string>
     <string name="languages_zawgyi_key_font_title">ইউনিকোড কী ফন্ট</string>
     <string name="launcherappicons_caption">যেকোনো ইনস্টল করা প্যাক থেকে এর জন্য অন্য কোনো আইকন বেছে নিতে একটি অ্যাপে ট্যাপ করুন। প্যাকটি নিজেই অ্যাপটিকে যে আইকনগুলো দেয় তা প্রথমে আসে।</string>
@@ -5926,7 +5926,7 @@
     <string name="layout_editor_import_done_on_message">অ্যাপটি %1$s ইম্পোর্ট করেছে এবং এটি চালু করেছে। স্পেসবার সোয়াইপ করুন অথবা গ্লোব কি চেপে ধরে এটিতে পরিবর্তন করুন।</string>
     <string name="layout_editor_import_subtitle">কারো শেয়ার করা একটি .wmlayout.json ফাইল খোলে</string>
     <string name="layout_editor_import_title">একটি লেআউট ইমপোর্ট করুন</string>
-    <string name="layout_editor_import_wrong_file_error">ফাইলটি কোনো WM কিবোর্ড লেআউট নয়।</string>
+    <string name="layout_editor_import_wrong_file_error">ফাইলটি কোনো Afra Keyboard লেআউট নয়।</string>
     <string name="layout_editor_inherited_layer_caption">এটি %1$s লেয়ারের জন্য বিল্ট-ইন গ্রিড। আপনি যদি এখানে কিছু পরিবর্তন করেন, তবে এই লেআউটটি তার নিজস্ব একটি কপি তৈরি করবে।</string>
     <string name="layout_editor_insert_key_action">পরে কী যোগ করুন</string>
     <string name="layout_editor_json_applied_title">প্রয়োগ করা হয়েছে, পরিবর্তনসহ</string>
@@ -6375,8 +6375,8 @@
     <string name="link_update_available_versioned">%2$s-এ %1$s সংস্করণটি রয়েছে। আপডেট করুন, তারপর লিঙ্কটি আবার খুলুন।</string>
     <string name="link_update_check_failed">নতুন সংস্করণের জন্য চেক ব্যর্থ হয়েছে।</string>
     <string name="link_update_checking">নতুন সংস্করণের খোঁজ করা হচ্ছে…</string>
-    <string name="link_update_lead_row">এই লিঙ্কটি এমন একটি সেটিংস খোলে যা WM কিবোর্ড %1$s-এ নেই।</string>
-    <string name="link_update_lead_screen">এই লিঙ্কটি এমন একটি স্ক্রিন খোলে যা WM Keyboard %1$s-এর নেই।</string>
+    <string name="link_update_lead_row">এই লিঙ্কটি এমন একটি সেটিংস খোলে যা Afra Keyboard %1$s-এ নেই।</string>
+    <string name="link_update_lead_screen">এই লিঙ্কটি এমন একটি স্ক্রিন খোলে যা Afra Keyboard %1$s-এর নেই।</string>
     <string name="link_update_missing_body">লিঙ্কটি বলছে যে সংস্করণ %1$s-এ এটি আছে, তাই আপডেট কোনো কাজে আসবে না। লিঙ্কে ভুল থাকতে পারে, অথবা সেটিংটি সরানো হয়েছে বা মুছে ফেলা হয়েছে।</string>
     <string name="link_update_no_updater">অ্যাপের এই সংস্করণটি আপডেটের জন্য পরীক্ষা করতে পারে না। আপনি যেখানে থেকে অ্যাপটি পেয়েছেন, সেখানে বা GitHub-এর রিলিজে নতুন কোনো সংস্করণ আছে কি না দেখুন।</string>
     <string name="link_update_no_updater_versioned">অ্যাপের এই কপিটি আপডেটের জন্য চেক করতে পারে না। আপনি যেখান থেকে অ্যাপটি পেয়েছেন সেখান থেকে অথবা গিটহাব (GitHub) রিলিজ থেকে %1$s বা তার নতুন সংস্করণটি নিন।</string>
@@ -6411,7 +6411,7 @@
     <string name="location_lookup_address_info">কীবোর্ড আপনার বেছে নেওয়া নির্ভুলতা অনুযায়ী পয়েন্টটি প্রতিটি শেয়ারের জন্য একবার অ্যাড্রেস সার্ভারে পাঠায়। ডিফল্ট সার্ভারটি হলো ওপেনস্ট্রিটম্যাপের নোমিনেটিম। বন্ধ থাকলে, আপনি নিজে টেক্সট না পাঠানো পর্যন্ত আপনার অবস্থান সম্পর্কে কোনো তথ্য ফোন থেকে বাইরে যায় না।</string>
     <string name="location_lookup_address_subtitle">শুধুমাত্র সংখ্যা নয়, রাস্তা এবং শহরের নাম দেখান</string>
     <string name="location_lookup_address_title">ঠিকানাটি খুঁজুন</string>
-    <string name="location_map_link_card">প্রতিটি ম্যাপের জন্য একটি বোতাম সহ একটি WM কীবোর্ড পৃষ্ঠা</string>
+    <string name="location_map_link_card">প্রতিটি ম্যাপের জন্য একটি বোতাম সহ একটি Afra Keyboard পৃষ্ঠা</string>
     <string name="location_map_link_geo">geo: লিঙ্ক, পাঠকের নিজস্ব ম্যাপ অ্যাপ খোলে</string>
     <string name="location_map_link_subtitle">শেয়ার করা লিঙ্কটি যে ম্যাপটি খোলে</string>
     <string name="location_map_link_title">ম্যাপ লিঙ্ক</string>
@@ -6489,7 +6489,7 @@
     <string name="lookup_settings_tap_title">স্ক্রিনে একটি শব্দে ট্যাপ করুন</string>
     <string name="lookup_translations">অনুবাদ</string>
     <string name="lookup_voice_forvo">ফরভো: %1$s</string>
-    <string name="media_listener_label">WM কিবোর্ড মিডিয়া কন্ট্রোল</string>
+    <string name="media_listener_label">Afra Keyboard মিডিয়া কন্ট্রোল</string>
     <string name="models_cancel_download_desc">ডাউনলোড বাতিল করুন</string>
     <string name="models_catalog_hide_desc">মডেলের তালিকা লুকান</string>
     <string name="models_catalog_show_desc">মডেলের তালিকা দেখান</string>
@@ -7432,7 +7432,7 @@
     <string name="onboarding_persona_title">আপনার মতো করে সাজান</string>
     <string name="onboarding_recommended_badge">প্রস্তাবিত</string>
     <string name="onboarding_restore_action">একটি ব্যাকআপ রিস্টোর করুন</string>
-    <string name="onboarding_restore_info">অন্য ফোন বা কিবোর্ড থেকে আসছেন? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys বা AnySoftKeyboard থেকে নেওয়া ব্যাকআপ সবকিছু সেট আপ করে দেয় এবং অ্যাপটি প্রশ্নগুলো এড়িয়ে যায়।</string>
+    <string name="onboarding_restore_info">অন্য ফোন বা কিবোর্ড থেকে আসছেন? Afra Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys বা AnySoftKeyboard থেকে নেওয়া ব্যাকআপ সবকিছু সেট আপ করে দেয় এবং অ্যাপটি প্রশ্নগুলো এড়িয়ে যায়।</string>
     <string name="onboarding_restored_info">আপনার ব্যাকআপ পুনরুদ্ধার করা হয়েছে। উপরের কীবোর্ডটি চালু করুন, তারপর শেষ করুন চাপুন।</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">দ্রুত সোয়াইপ করলে কার্সার নড়াচড়া করে। ভাষা পরিবর্তন করতে টিপে ধরে রাখুন, তারপর সোয়াইপ করুন</string>
     <string name="onboarding_spacebar_cursor_language_title">কার্সার এবং ভাষা</string>
@@ -7467,9 +7467,9 @@
     <string name="onboarding_try_title">আপনার কীবোর্ড ব্যবহার করে দেখুন</string>
     <string name="onboarding_weather_fahrenheit_subtitle">সেলসিয়াসে তাপমাত্রা দেখতে এটি বন্ধ করুন</string>
     <string name="onboarding_weather_fahrenheit_title">ফারেনহাইট</string>
-    <string name="onboarding_welcome_required">WM কীবোর্ড চালু করুন এবং চালিয়ে যেতে এটি নির্বাচন করুন। পরে সেট আপ করতে স্ক্রিনের উপরের \'এড়িয়ে যান\' (Skip) বোতাম টিপুন।</string>
+    <string name="onboarding_welcome_required">Afra Keyboard চালু করুন এবং চালিয়ে যেতে এটি নির্বাচন করুন। পরে সেট আপ করতে স্ক্রিনের উপরের \'এড়িয়ে যান\' (Skip) বোতাম টিপুন।</string>
     <string name="onboarding_welcome_subtitle">দুটি ধাপ এবং আপনি টাইপ করা শুরু করতে পারবেন।</string>
-    <string name="onboarding_welcome_title">WM কীবোর্ডে স্বাগতম</string>
+    <string name="onboarding_welcome_title">Afra Keyboardে স্বাগতম</string>
     <string name="onnx_module_title">ONNX রানটাইম</string>
     <string name="opus_module_title">ভয়েস আপলোড কম্প্রেশন</string>
     <string name="panel_layout_editor_caption">পরিবর্তন করতে একটি সেলে চাপ দিন। কম্পোনেন্ট সেলগুলো প্যানেলের লাইভ অংশগুলো ধরে রাখে। যে সারিতে কম্পোনেন্ট আছে, সেগুলো কী-সারিগুলোর অবশিষ্ট উচ্চতা ভাগ করে নেয়।</string>
@@ -7544,7 +7544,7 @@
     <string name="paperless_url_title">সার্ভার ঠিকানা</string>
     <string name="paperless_wifi_only_subtitle">স্ক্যানগুলি মিটার করা নেই এমন একটি নেটওয়ার্কের জন্য অপেক্ষা করে</string>
     <string name="paperless_wifi_only_title">শুধুমাত্র ওয়াই-ফাই-এ আপলোড করুন</string>
-    <string name="passthrough_service_label">WM কিবোর্ড জেসচার</string>
+    <string name="passthrough_service_label">Afra Keyboard জেসচার</string>
     <string name="phoneformats_add_action">একটি ফরম্যাট যোগ করুন</string>
     <string name="phoneformats_add_body">একটি ফোন নম্বর টাইপ করুন যা আপনি প্রায়শই কপি করেন। কীবোর্ডটি এটি থেকে একটি ফরম্যাট তৈরি করে। আপনি নিজেও একটি ফরম্যাট লিখতে পারেন: X হলো যেকোনো সংখ্যা, এবং আপনার টাইপ করা একটি সংখ্যা অবশ্যই মিলতে হবে।</string>
     <string name="phoneformats_add_title">একটি ফরম্যাট যোগ করুন</string>
@@ -7966,7 +7966,7 @@
     <string name="plugins_icons_pack_active_desc">সক্রিয়</string>
     <string name="plugins_icons_pack_author_suffix">, %1$s দ্বারা</string>
     <string name="plugins_icons_pack_builtin_name">বিল্ট-ইন আইকন</string>
-    <string name="plugins_icons_pack_builtin_supporting">মেটেরিয়াল সিম্বলস (আউটলাইনড), যা WM কিবোর্ডের সাথে আসে</string>
+    <string name="plugins_icons_pack_builtin_supporting">মেটেরিয়াল সিম্বলস (আউটলাইনড), যা Afra Keyboardের সাথে আসে</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">অ্যাপটি আপনার ডিভাইস থেকে এর %1$d আইকন মুছে ফেলবে।</item>
         <item quantity="other">অ্যাপটি আপনার ডিভাইস থেকে এর %1$d আইকন মুছে ফেলবে।</item>
@@ -8008,7 +8008,7 @@
     <string name="plugins_icons_yours_empty">আপনার যোগ করা ছবিগুলি এখানেই থাকে। আপনি একটি ট্যাপ দিয়ে যেকোনো আইকনে সেগুলি আবার রাখতে পারেন।</string>
     <string name="plugins_install_actions_intro">এটি আপনার সিলেক্ট করা পাঠ্যের ওপরের বারে এগুলো যোগ করে:</string>
     <string name="plugins_install_confirm_title">“%1$s” ইনস্টল করবেন?</string>
-    <string name="plugins_install_default_description">একটি WM কীবোর্ড প্লাগইন।</string>
+    <string name="plugins_install_default_description">একটি Afra Keyboard প্লাগইন।</string>
     <string name="plugins_install_done_message">অ্যাপটি %1$s ইনস্টল করেছে।</string>
     <string name="plugins_install_failed_error">অ্যাপটি সেই প্লাগইনটি ইনস্টল করতে পারেনি।</string>
     <string name="plugins_install_file_subtitle">একটি .wmplugin ফাইল নির্বাচন করুন</string>
@@ -8025,7 +8025,7 @@
     <string name="plugins_log_title">লগ</string>
     <string name="plugins_module_title">প্লাগইন</string>
     <string name="plugins_new_since_update">শেষ আপডেটে যোগ করা হয়েছে: %1$s। আপনি চালু না করা পর্যন্ত এগুলো বন্ধ থাকবে।</string>
-    <string name="plugins_not_a_plugin_error">ফাইলটি কোনো WM কিবোর্ড প্লাগইন নয়।</string>
+    <string name="plugins_not_a_plugin_error">ফাইলটি কোনো Afra Keyboard প্লাগইন নয়।</string>
     <string name="plugins_parked_delete">%1$s এর সংরক্ষিত ডেটা মুছুন</string>
     <string name="plugins_parked_delete_confirm_body">এটি পূর্বাবස්ථায় ফেরানো যাবে না। প্লাগইনটি আবার ইনস্টল করলে এটি খালি অবস্থায় শুরু হবে।</string>
     <string name="plugins_parked_delete_confirm_title">%1$s দ্বারা সংরক্ষিত ডেটা মুছে ফেলা হবে?</string>
@@ -8200,7 +8200,7 @@
     <string name="privacy_lock_use_pin">পিন ব্যবহার করুন</string>
     <string name="privacy_native_downloads_confirm_action">চালু করুন</string>
     <string name="privacy_native_downloads_confirm_title">এফ-ড্রয়েড যাচাই করেনি এমন ফাইল ডাউনলোড করবেন?</string>
-    <string name="privacy_native_downloads_info">এই F-Droid বিল্ডটিতে কিছু ফিচারের নেটিভ লাইব্রেরি বাদ দেওয়া হয়েছে, যেমন অফলাইন ভয়েস টাইপিং এবং গ্রামার চেকিং। এই সেটিংটি চালু থাকলে, কিবোর্ডটি প্রথমবার যখন কোনো ফিচারের প্রয়োজন হয়, তখন GitHub-এর WM কিবোর্ড ডেটা রিপোজিটরি থেকে একটি লাইব্রেরি ডাউনলোড করে। এটি চালু করার মাধ্যমে, আপনি F-Droid-এর চেকগুলো এড়িয়ে যাওয়ার সিদ্ধান্ত নিচ্ছেন: F-Droid এই ফাইলগুলো তৈরি বা পর্যালোচনা করেনি। কিবোর্ড কোনো ফাইল ব্যবহার করার আগে, এটি ফাইলটিকে এই অ্যাপে বিল্ট-ইন থাকা একটি চেকসামের সাথে তুলনা করে। আপনি সেটিংস › সম্পর্কে › স্টোরেজ থেকে ফাইলগুলো নিজেও ইমপোর্ট করতে পারেন।</string>
+    <string name="privacy_native_downloads_info">এই F-Droid বিল্ডটিতে কিছু ফিচারের নেটিভ লাইব্রেরি বাদ দেওয়া হয়েছে, যেমন অফলাইন ভয়েস টাইপিং এবং গ্রামার চেকিং। এই সেটিংটি চালু থাকলে, কিবোর্ডটি প্রথমবার যখন কোনো ফিচারের প্রয়োজন হয়, তখন GitHub-এর Afra Keyboard ডেটা রিপোজিটরি থেকে একটি লাইব্রেরি ডাউনলোড করে। এটি চালু করার মাধ্যমে, আপনি F-Droid-এর চেকগুলো এড়িয়ে যাওয়ার সিদ্ধান্ত নিচ্ছেন: F-Droid এই ফাইলগুলো তৈরি বা পর্যালোচনা করেনি। কিবোর্ড কোনো ফাইল ব্যবহার করার আগে, এটি ফাইলটিকে এই অ্যাপে বিল্ট-ইন থাকা একটি চেকসামের সাথে তুলনা করে। আপনি সেটিংস › সম্পর্কে › স্টোরেজ থেকে ফাইলগুলো নিজেও ইমপোর্ট করতে পারেন।</string>
     <string name="privacy_native_downloads_title">ডাউনলোড ফিচারের লাইব্রেরিগুলো</string>
     <string name="privacy_other_apps_group_title">অন্যান্য অ্যাপ</string>
     <string name="privacy_permissions_accessibility_subtitle">টকব্যাক চালু থাকা অবস্থায় কিবোর্ড জেসচারগুলো বজায় রাখুন</string>
@@ -8266,7 +8266,7 @@
     <string name="privacy_permissions_vibrate_subtitle">কী চাপলে হ্যাপটিক ফিডব্যাক পাওয়া যাবে</string>
     <string name="privacy_permissions_vibrate_title">ভাইব্রেশন</string>
     <string name="privacy_qualcomm_licence_accept">গ্রহণ করুন এবং ডাউনলোড করুন</string>
-    <string name="privacy_qualcomm_licence_dialog_body">NPU-তে AI চালানোর জন্য, কীবোর্ডের আপনার ফোনের চিপের জন্য Qualcomm-এর QNN রানটাইম প্রয়োজন (প্রায় %1$s)। কীবোর্ড এটি Maven Central-এ Qualcomm-এর নিজস্ব প্যাকেজ থেকে ডাউনলোড করে, তাই Qualcomm আপনাকে এই ফাইলগুলো WM Keyboard-এর অধীনে নয়, বরং তাদের AI স্ট্যাক লাইসেন্সের অধীনে দেয়। লাইসেন্স অনুযায়ী আপনার বয়স অবশ্যই ১৮ বা তার বেশি হতে হবে এবং আপনাকে এর শর্তাবলী মেনে নিতে হবে।</string>
+    <string name="privacy_qualcomm_licence_dialog_body">NPU-তে AI চালানোর জন্য, কীবোর্ডের আপনার ফোনের চিপের জন্য Qualcomm-এর QNN রানটাইম প্রয়োজন (প্রায় %1$s)। কীবোর্ড এটি Maven Central-এ Qualcomm-এর নিজস্ব প্যাকেজ থেকে ডাউনলোড করে, তাই Qualcomm আপনাকে এই ফাইলগুলো Afra Keyboard-এর অধীনে নয়, বরং তাদের AI স্ট্যাক লাইসেন্সের অধীনে দেয়। লাইসেন্স অনুযায়ী আপনার বয়স অবশ্যই ১৮ বা তার বেশি হতে হবে এবং আপনাকে এর শর্তাবলী মেনে নিতে হবে।</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcomm-এর লাইসেন্স</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU রানটাইম</string>
     <string name="privacy_qualcomm_licence_view">লাইসেন্স দেখুন</string>
@@ -8510,7 +8510,7 @@
     <string name="py_diag_unknown_style">“%1$s” ui.%2$s এর কোনো স্টাইল নয়।</string>
     <string name="py_diag_unknown_ui_argument">ui.%2$s-এর কোনো “%1$s” আর্গুমেন্ট নেই।</string>
     <string name="py_diag_unreachable">এই কোডটি কখনো চলে না: এটি return, raise, break বা continue-র পরে আসে।</string>
-    <string name="py_diag_unsupported">WM কিবোর্ড প্লাগইনগুলি %1$s ব্যবহার করতে পারে না।</string>
+    <string name="py_diag_unsupported">Afra Keyboard প্লাগইনগুলি %1$s ব্যবহার করতে পারে না।</string>
     <string name="py_diag_unused_local">“%1$s” এসাইন করা হয়েছে কিন্তু কখনো পড়া হয়নি।</string>
     <string name="py_diag_unused_parameter">“%1$s” প্যারামিটারটি কখনও পঠিত হয় না।</string>
     <string name="py_diag_use_instead">“%1$s” এখানে বিদ্যমান নেই। “%2$s” ব্যবহার করুন।</string>
@@ -9435,7 +9435,7 @@
         <item quantity="one">%1$d ফাইল, %2$s</item>
         <item quantity="other">%1$d ফাইল, %2$s</item>
     </plurals>
-    <string name="send_share_label">WM কীবোর্ড দিয়ে পাঠান</string>
+    <string name="send_share_label">Afra Keyboard দিয়ে পাঠান</string>
     <string name="send_share_mode_link">লিঙ্ক</string>
     <string name="send_share_mode_nearby">কাছাকাছি</string>
     <string name="send_share_nearby_none">কোনো পেয়ার করা ডিভাইস নাগালের মধ্যে নেই। একটি পেয়ার করতে কিবোর্ডের সেন্ড ফাইল টুলটি খুলুন।</string>
@@ -9445,9 +9445,9 @@
     <string name="send_share_sending">%1$s-এ পাঠানো হচ্ছে</string>
     <string name="send_share_sent">%1$s-এ পাঠানো হয়েছে</string>
     <string name="send_share_share">শেয়ার করুন</string>
-    <string name="send_share_sheet_subtitle">WM কিবোর্ডের সাথে পাঠান, যে অ্যাপগুলোতে শেয়ার করছেন তার পাশে।</string>
+    <string name="send_share_sheet_subtitle">Afra Keyboardের সাথে পাঠান, যে অ্যাপগুলোতে শেয়ার করছেন তার পাশে।</string>
     <string name="send_share_sheet_title">অন্যান্য অ্যাপের শেয়ার শিটে দেখান</string>
-    <string name="send_share_title">WM কীবোর্ড দিয়ে পাঠান</string>
+    <string name="send_share_title">Afra Keyboard দিয়ে পাঠান</string>
     <string name="send_share_to">%1$s-এ পাঠান</string>
     <string name="send_share_unreadable">সেই ফাইলগুলো পড়া যায়নি।</string>
     <string name="send_share_upload">আপলোড</string>
@@ -10383,7 +10383,7 @@
     <string name="text_actions_save_note">নোট হিসেবে সংরক্ষণ করুন</string>
     <string name="text_actions_settings_actions_info">আপনার নির্বাচিত টেক্সট সহ অ্যাপের উপরে একটি শিট খোলে। এটি অনুবাদ করুন, এতে একটি এআই অ্যাকশন চালান, অথবা নিচের তালিকা থেকে অ্যাকশনগুলো (কেস, লাইন, কনভার্টার) ব্যবহার করে একে একে পুনরায় লিখুন। আনডু ধাপগুলো ফিরিয়ে আনে। যখন টেক্সটটি এমন একটি বক্সে থাকে যা আপনি এডিট করতে পারেন, তখন রিপ্লেস আপনার সিলেকশনের জায়গায় ফলাফলটি বসিয়ে দেয়। যখন এটি তা নয়, যেমন একটি ওয়েব পেজ, তখন কপি এটি গ্রহণ করে। এটি কীবোর্ডের নিজস্ব বার চালু বা বন্ধ থাকা অবস্থায় কাজ করে।</string>
     <string name="text_actions_settings_actions_subtitle">যেকোনো অ্যাপে নির্বাচিত টেক্সটে অনুবাদ, এআই এবং এই অ্যাকশনগুলো ব্যবহার করুন</string>
-    <string name="text_actions_settings_actions_title">সিলেকশন মেনুতে WM কীবোর্ড</string>
+    <string name="text_actions_settings_actions_title">সিলেকশন মেনুতে Afra Keyboard</string>
     <string name="text_actions_settings_group">অন্যান্য অ্যাপের সিলেকশন মেনুতে</string>
     <string name="text_actions_settings_info">যেকোনো অ্যাপে টেক্সট নির্বাচন করুন, এবং যে মেনু কপি এবং পেস্ট অফার করে সেটি কিবোর্ডের অ্যাকশনগুলোও অফার করতে পারে। আপনাকে এই কিবোর্ড দিয়ে টাইপ করতে হবে না, বা কোথাও টেক্সট কপি করতে হবে না। প্রতিটি সুইচ এখানে প্রতিটি অ্যাপের মেনুতে একটি এন্ট্রি, তাই আপনি যেগুলি ব্যবহার করেন সেগুলি চালু করুন।</string>
     <string name="text_actions_settings_show_ask_ai">শীটে এআই (AI) কে জিজ্ঞাসা করুন</string>
@@ -11175,7 +11175,7 @@
     <string name="theme_skin_remove_action">কী আর্ট সরান</string>
     <string name="theme_skin_section_body">একটি ফাইল থেকে হাত দিয়ে আঁকা কী: প্রতিটি ধরণের কী ভেক্টর শেপের লেয়ার হিসেবে আঁকা, থিমের নিজস্ব রঙ দ্বারা রঞ্জিত। ফাইলের লেআউটটি Kyng কীবোর্ডের স্কিন ডকুমেন্টের সাথে মেলে। কী আর্ট কী-এর রঙ, উপাদান এবং বর্ডার প্রতিস্থাপন করে।</string>
     <string name="theme_skin_section_title">মূল আর্ট</string>
-    <string name="theme_skin_unreadable">এই ফাইলটিতে এমন কোনো প্রধান আর্ট নেই যা WM কীবোর্ড পড়তে পারে।</string>
+    <string name="theme_skin_unreadable">এই ফাইলটিতে এমন কোনো প্রধান আর্ট নেই যা Afra Keyboard পড়তে পারে।</string>
     <string name="theme_sound_title">কী সাউন্ড</string>
     <string name="theme_strip_sheet_title">সাজেশন স্ট্রিপ</string>
     <string name="theme_suggestion_bar_body">কী-এর উপরে এবং নিচে থাকা বারগুলোর পেছনের রঙ। এটি হলো সাজেশন স্ট্রিপ, টুলবার সারি, ইমোজি সারি, প্রতীক সারি, অভিধান বার, ফ্যান্সি টেক্সট বার এবং সিলেকশন ম্যাক্রো। অটো মোডে বারগুলো বোর্ডের রঙ, বোর্ডের ছবি বা গ্রেডিয়েন্ট প্রদর্শন করে। স্ট্রিপের শব্দগুলো বোর্ডের রঙ বজায় রাখে। আপনি যদি এই রঙটিকে বোর্ডের থেকে খুব আলাদা করতে চান, তবে প্যানেল এবং সাজেশন গ্রুপে সাজেশনের টেক্সটও সেট করুন।</string>
@@ -11406,7 +11406,7 @@
     <string name="toolai_ai_builtin_wikipedia_subtitle">এনসাইক্লোপিডিয়া টুল যে উইকিপিডিয়া ভাষা ব্যবহার করে, সেই ভাষায় একটি আর্টিকেলের সারাংশ পড়ে</string>
     <string name="toolai_ai_builtin_wikipedia_title">উইকিপিডিয়া</string>
     <string name="toolai_ai_builtin_wm_docs_subtitle">কীবোর্ড সম্পর্কে প্রশ্নের উত্তর দিতে এই কীবোর্ডের ডকুমেন্টেশন অনুসন্ধান করে। শুধুমাত্র অনুসন্ধানের শব্দগুলো ডকুমেন্টেশন সাইটে পাঠায়।</string>
-    <string name="toolai_ai_builtin_wm_docs_title">WM কীবোর্ড ডক্স</string>
+    <string name="toolai_ai_builtin_wm_docs_title">Afra Keyboard ডক্স</string>
     <string name="toolai_ai_chat_delete_body">এটি %1$s মুছে ফেলবে। আপনি এটি পূর্বাবস্থায় ফেরাতে পারবেন না।</string>
     <string name="toolai_ai_chat_delete_many_body">আপনার বেছে নেওয়া চ্যাটগুলো স্থায়ীভাবে মুছে ফেলা হয়েছে। আপনি এটি পূর্বাবস্থায় ফেরাতে পারবেন না।</string>
     <plurals name="toolai_ai_chat_delete_many_title">
@@ -11553,9 +11553,9 @@
     <string name="toolai_ai_translate_to_hint">উদাহরণস্বরূপ ইংরেজি, বাংলা, জাপানি</string>
     <string name="toolai_ai_translate_to_label">অনুবাদ অ্যাকশনের জন্য লক্ষ্য ভাষা</string>
     <string name="toolai_api_key_yours_hint">অ্যাপটি আপনার কী (key) ব্যবহার করে</string>
-    <string name="toolai_assistant_info">অ্যান্ড্রয়েডের ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপগুলোর মধ্যে WM Keyboard তালিকাভুক্ত করে। সেখানে বেছে নিলে, হোম বা পাওয়ার বোতামে দীর্ঘক্ষণ চাপ দিলে, বা নিচের কোণ থেকে উপরে সোয়াইপ করলে, আপনি যে অ্যাপটিতে আছেন তার উপরে একটি ছোট মেনু খোলে: স্ক্রিন সম্পর্কে জিজ্ঞাসা করুন, এটি ব্যাখ্যা করুন, অনুবাদ করুন, ভয়েস দ্বারা জিজ্ঞাসা করুন, বা একটি চ্যাট শুরু করুন। প্রতিটি AI টুলের মডেল এবং টুলস দিয়ে AI চ্যাট খোলে, এবং আপনি পাঠানোর আগ পর্যন্ত কিছুই পাঠানো হয় না। অ্যান্ড্রয়েডের অ্যাসিস্ট্যান্ট সেটিংসে \'স্ক্রিন থেকে টেক্সট ব্যবহার করুন\' চালু থাকলেই কেবল স্ক্রিনের টেক্সট আসে। WM Keyboard অ্যাসিস্ট্যান্ট থাকাকালীন, এটি ভয়েস টাইপিং স্ক্রিনের ইঞ্জিন ব্যবহার করে ফোনের স্পীচ রিকগনিজারও বটে। এটি চালু করলে অ্যাসিস্ট্যান্ট পরিবর্তিত হয় না: নিচের সারি থেকে WM Keyboard বেছে নিন।</string>
-    <string name="toolai_assistant_pick_hint">এই পৃষ্ঠার ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপে ট্যাপ করুন এবং WM কিবোর্ড বেছে নিন</string>
-    <string name="toolai_assistant_pick_subtitle">অ্যান্ডরয়েডের সেটিংস খোলে, যেখানে WM Keyboard চোয় করা যাবে</string>
+    <string name="toolai_assistant_info">অ্যান্ড্রয়েডের ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপগুলোর মধ্যে Afra Keyboard তালিকাভুক্ত করে। সেখানে বেছে নিলে, হোম বা পাওয়ার বোতামে দীর্ঘক্ষণ চাপ দিলে, বা নিচের কোণ থেকে উপরে সোয়াইপ করলে, আপনি যে অ্যাপটিতে আছেন তার উপরে একটি ছোট মেনু খোলে: স্ক্রিন সম্পর্কে জিজ্ঞাসা করুন, এটি ব্যাখ্যা করুন, অনুবাদ করুন, ভয়েস দ্বারা জিজ্ঞাসা করুন, বা একটি চ্যাট শুরু করুন। প্রতিটি AI টুলের মডেল এবং টুলস দিয়ে AI চ্যাট খোলে, এবং আপনি পাঠানোর আগ পর্যন্ত কিছুই পাঠানো হয় না। অ্যান্ড্রয়েডের অ্যাসিস্ট্যান্ট সেটিংসে \'স্ক্রিন থেকে টেক্সট ব্যবহার করুন\' চালু থাকলেই কেবল স্ক্রিনের টেক্সট আসে। Afra Keyboard অ্যাসিস্ট্যান্ট থাকাকালীন, এটি ভয়েস টাইপিং স্ক্রিনের ইঞ্জিন ব্যবহার করে ফোনের স্পীচ রিকগনিজারও বটে। এটি চালু করলে অ্যাসিস্ট্যান্ট পরিবর্তিত হয় না: নিচের সারি থেকে Afra Keyboard বেছে নিন।</string>
+    <string name="toolai_assistant_pick_hint">এই পৃষ্ঠার ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপে ট্যাপ করুন এবং Afra Keyboard বেছে নিন</string>
+    <string name="toolai_assistant_pick_subtitle">অ্যান্ডরয়েডের সেটিংস খোলে, যেখানে Afra Keyboard চোয় করা যাবে</string>
     <string name="toolai_assistant_pick_title">ফোনের অ্যাসিস্ট্যান্ট বেছে নিন</string>
     <string name="toolai_assistant_subtitle">সহকারী অঙ্গভঙ্গি এআই চ্যাট অ্যাকশনগুলির একটি মেনু খোলে</string>
     <string name="toolai_assistant_title">ফোনের সহকারী হিসাবে ব্যবহার করুন</string>
@@ -11814,7 +11814,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">ভিউফাইন্ডারের অংশের পরিবর্তে সম্পূর্ণ ৪:৩ ছবি রাখুন</string>
     <string name="tooldetail_camera_fullframe_title">পুরো ছবি পাঠান</string>
     <string name="tooldetail_camera_gallery_info">এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে, কারণ আপনি এখানে যে ছবিগুলো তোলেন তা সাধারণত একবার পাঠানোর জন্য হয় এবং রাখার জন্য নয়। চালু থাকলে: কিবোর্ড প্রতিটি ছবি গ্যালারিতে কপি করে এবং পাঠায়।</string>
-    <string name="tooldetail_camera_gallery_subtitle">ছবিগুলো Pictures/WM Keyboard-এও রাখুন</string>
+    <string name="tooldetail_camera_gallery_subtitle">ছবিগুলো Pictures/Afra Keyboard-এও রাখুন</string>
     <string name="tooldetail_camera_gallery_title">গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_camera_haptics_title">হ্যাপটিক্স</string>
     <string name="tooldetail_camera_info">কি-বোর্ডটি ভিউফাইন্ডারে যা দেখা যায় সেই অনুযায়ী ছবি কেটে নেয়, অ্যাপের ব্যক্তিগত স্টোরেজে সেভ করে এবং চ্যাটে পাঠিয়ে দেয়। আপনার গ্যালারিতে কিছুই যায় না এবং টুলটি খোলা থাকলেই কেবল ক্যামেরা চালু থাকে। আপনি যদি ভিউফাইন্ডারের অংশের পরিবর্তে পুরো ৪:৩ ছবি চান, তবে “পুরো ছবি পাঠান” অপশনটি চালু করুন।</string>
@@ -11972,7 +11972,7 @@
     <string name="tooldetail_doc_scan_builtin_info">এটি কীবোর্ডের নিজস্ব ডকুমেন্ট স্ক্যানার খোলে। এটি ক্যামেরার ছবি বা গ্যালারির ছবি থেকে পৃষ্ঠা খুঁজে বের করে, আপনাকে এর কোণাগুলো ঠিক করার সুযোগ দেয়, সোজা করে এবং রঙিন, ধূসর বা সাদা-কালো কাগজে পরিষ্কার করতে পারে। স্ক্যান করা পৃষ্ঠাগুলো ছবি হিসেবে ফিরে আসে। কীবোর্ডটি আবার খোলার সময় ক্যামেরার ছবির মতো চ্যাটে সেগুলো যুক্ত করে। সবকিছু আপনার ডিভাইসেই চলে, গুগল প্লে সার্ভিস ছাড়াই।</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">গুগলের স্ক্যানারের পরিবর্তে কিবোর্ডের নিজস্ব স্ক্যানার দিয়ে স্ক্যান করুন</string>
     <string name="tooldetail_doc_scan_builtin_title">বিল্ট-ইন স্ক্যানার ব্যবহার করুন</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">স্ক্যান করা পৃষ্ঠাগুলো Pictures/WM Keyboard-এও রাখুন</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">স্ক্যান করা পৃষ্ঠাগুলো Pictures/Afra Keyboard-এও রাখুন</string>
     <string name="tooldetail_doc_scan_gallery_title">গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">টেক্সট স্ক্যানারের মতো অন্তর্নির্মিত স্ক্যানারটি কীগুলির পরিবর্তে খোলে। বন্ধ: সম্পূর্ণ স্ক্রিন</string>
     <string name="tooldetail_doc_scan_in_keyboard_title">কীবোর্ডে স্ক্যান করুন</string>
@@ -12047,12 +12047,12 @@
     <string name="tooldetail_grammar_giella_installed">সংস্করণ %1$s, %2$s। কিবোর্ড এই ভাষাতে থাকলেই প্রথমে চেক করে।</string>
     <string name="tooldetail_grammar_giella_module_info">গিয়েলাএলটি ব্যাকরণ পরীক্ষা করা কিবোর্ডের একটি অতিরিক্ত অংশ। আপনি যে প্রথম ব্যাকরণ চেকার ডাউনলোড করবেন তার সাথেই এটি আনা হয়।</string>
     <string name="tooldetail_grammar_giella_size">%1$s ডাউনলোড, %2$s</string>
-    <string name="tooldetail_grammar_info">ব্যাকরণ পরীক্ষা আপনার ডিভাইসে হার্পার ইঞ্জিনের মাধ্যমে চলে, যা harper-ls-এর পেছনেও কাজ করে। এটি অফলাইনে কাজ করে এবং আপনি যা টাইপ করেন তার কিছুই আপলোড করে না। এক-প্রেস সংশোধনের মাধ্যমে সমস্যাগুলি দেখতে লেখার সময় টুলটি খুলুন। প্যানেলের ডায়ালেক্ট চিপটিও ডায়ালেক্ট পরিবর্তন করে। হার্পার অ্যান্ড্রয়েডের সিস্টেম স্পেল চেকার হিসেবেও কাজ করতে পারে। অন্যান্য অ্যাপের ভেতরের আন্ডারলাইন এবং সংশোধন মেনুগুলিও এখান থেকেই আসে। উপরের বোতামটি সিস্টেম স্পেল চেকার স্ক্রিন খোলে। সেখানে WM কীবোর্ড নির্বাচন করুন। এটি আপনার উপরে নির্বাচন করা ডায়ালেক্ট অনুসরণ করে। যদি আপনার ডিভাইস সেই স্ক্রিনটি লুকিয়ে রাখে, তবে বোতামটি পরিবর্তে ইনপুট মেথড সেটিংস খোলে।</string>
+    <string name="tooldetail_grammar_info">ব্যাকরণ পরীক্ষা আপনার ডিভাইসে হার্পার ইঞ্জিনের মাধ্যমে চলে, যা harper-ls-এর পেছনেও কাজ করে। এটি অফলাইনে কাজ করে এবং আপনি যা টাইপ করেন তার কিছুই আপলোড করে না। এক-প্রেস সংশোধনের মাধ্যমে সমস্যাগুলি দেখতে লেখার সময় টুলটি খুলুন। প্যানেলের ডায়ালেক্ট চিপটিও ডায়ালেক্ট পরিবর্তন করে। হার্পার অ্যান্ড্রয়েডের সিস্টেম স্পেল চেকার হিসেবেও কাজ করতে পারে। অন্যান্য অ্যাপের ভেতরের আন্ডারলাইন এবং সংশোধন মেনুগুলিও এখান থেকেই আসে। উপরের বোতামটি সিস্টেম স্পেল চেকার স্ক্রিন খোলে। সেখানে Afra Keyboard নির্বাচন করুন। এটি আপনার উপরে নির্বাচন করা ডায়ালেক্ট অনুসরণ করে। যদি আপনার ডিভাইস সেই স্ক্রিনটি লুকিয়ে রাখে, তবে বোতামটি পরিবর্তে ইনপুট মেথড সেটিংস খোলে।</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">বানান ভুলগুলো চিহ্নিত করুন কিন্তু কোনো সংশোধন প্রস্তাব করবেন না</string>
     <string name="tooldetail_grammar_no_suggestions_title">শুধুমাত্র আন্ডারলাইন, কোনো ফিক্স পপআপ নেই</string>
     <string name="tooldetail_grammar_providers_group">চেকারস</string>
     <string name="tooldetail_grammar_system_group">সিস্টেম-ব্যাপী</string>
-    <string name="tooldetail_grammar_system_subtitle">WM কিবোর্ডকে অ্যান্ড্রয়েডের স্পেল চেকার হিসেবে সেট করুন</string>
+    <string name="tooldetail_grammar_system_subtitle">Afra Keyboardকে অ্যান্ড্রয়েডের স্পেল চেকার হিসেবে সেট করুন</string>
     <string name="tooldetail_grammar_system_title">সব জায়গায় হার্পার (Harper) ব্যবহার করুন</string>
     <string name="tooldetail_handwriting_auto_space_subtitle">পরপর লেখা শব্দগুলোর মাঝে একটি স্পেস দিন</string>
     <string name="tooldetail_handwriting_auto_space_title">স্বয়ংক্রিয় স্পেস</string>
@@ -12228,7 +12228,7 @@
     <string name="tooldetail_launcher_route_untested">পরীক্ষা করা হয়নি</string>
     <string name="tooldetail_launcher_route_vivo">ভিভো ছোট উইন্ডো</string>
     <string name="tooldetail_launcher_route_xiaomi">শাওমি ছোট উইন্ডো</string>
-    <string name="tooldetail_launcher_shizuku_allow">চলছে। WM কিবোর্ড অনুমতি দিতে ট্যাপ করুন</string>
+    <string name="tooldetail_launcher_shizuku_allow">চলছে। Afra Keyboard অনুমতি দিতে ট্যাপ করুন</string>
     <string name="tooldetail_launcher_shizuku_denied">শিজুকুকে আর জিজ্ঞাসা না করতে বলা হয়েছে। শিজুকুর অ্যাপের তালিকা থেকে WM কীওয়ার্ডের অনুমতি দিন।</string>
     <string name="tooldetail_launcher_shizuku_get">যে ফোনগুলো অনুমতি দেয় না, সেগুলোতে অ্যাপসকে ফ্লোটিং বা স্প্লিট মোডে খুলতে দেয়। শিজুকু পেতে ট্যাপ করুন</string>
     <string name="tooldetail_launcher_shizuku_on">অনুমোদিত। ভাসমান উইন্ডো এবং স্প্লিট স্ক্রিন এটি ব্যবহার করতে পারে যেখানে অন্য কিছু কাজ করে না</string>
@@ -12535,7 +12535,7 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">একটি ক্ষতিগ্রস্ত কোডের প্রায় ৭% মেরামত করতে পারে। সবচেয়ে বেশি টেক্সট ধারণ করে</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">প্রায় ১৫% মেরামত করে। স্ক্রিনের কোডের জন্য ভালো</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">প্রায় ২৫% মেরামত করে। প্রিন্ট করা কোডের জন্য ভালো</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">এছাড়াও তৈরি করা কোডগুলো Pictures/WM Keyboard-এ রাখুন</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">এছাড়াও তৈরি করা কোডগুলো Pictures/Afra Keyboard-এ রাখুন</string>
     <string name="tooldetail_qr_gen_gallery_title">গ্যালারিতে সংরক্ষণ করুন</string>
     <string name="tooldetail_qr_gen_send_image_desc">সর্বদা একটি সাধারণ ছবি, যা প্রতিটি অ্যাপ গ্রহণ করে</string>
     <string name="tooldetail_qr_gen_send_info">কিছু চ্যাট অ্যাপ কোনো বাবল ছাড়াই সাধারণ ইনকামিং ছবি দেখায়। এটি স্টিকারের মতো মনে হতে পারে, যদিও এটি ছবি হিসেবে পাঠানো হয়েছিল। অ্যাপ সমর্থন করলে স্টিকার মোড পরিবর্তে হোয়াটসঅ্যাপ স্টিকার টাইপ অফার করে।</string>
@@ -12665,7 +12665,7 @@
     <string name="tooldetail_speed_librespeed_unavailable">তালিকাটি সংগ্রহ করা সম্ভব হয়নি। অনুগ্রহ করে সেপআপ-এর অধীনে সার্ভারের ঠিকানা টাইপ করুন।</string>
     <string name="tooldetail_speed_run_group">রান</string>
     <string name="tooldetail_speed_run_info">একটি রান সার্ভারকে দশবার পিং করে, তারপর এখানে সেট করা সময়ের জন্য ডাউনলোড করে এবং একই সময়ের জন্য আপলোড করে। শিরোনামের সংখ্যাগুলো প্রতিটি ট্রান্সফারের প্রথম এক-পঞ্চমাংশ বাদ দেয়, যখন সংযোগগুলো তখনও খোলা থাকে।</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">আপনার পাঠানো প্রতিটি কার্ডের একটি কপি Pictures/WM Keyboard-এ জমা হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বাটনটি একটি কপি সেভ করে।</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">আপনার পাঠানো প্রতিটি কার্ডের একটি কপি Pictures/Afra Keyboard-এ জমা হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বাটনটি একটি কপি সেভ করে।</string>
     <string name="tooldetail_speed_save_gallery_title">পাঠানো কার্ডগুলো গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_speed_send_mode_image">ছবি</string>
     <string name="tooldetail_speed_send_mode_sticker">স্টিকার</string>
@@ -14280,8 +14280,8 @@
     <string name="update_action_later">এখন নয়</string>
     <string name="update_action_notes">নতুন কী আছে</string>
     <string name="update_action_update">এখনই আপডেট করুন</string>
-    <string name="update_card_available_body">প্লে স্টোরে WM কিবোর্ডের একটি নতুন সংস্করণ পাওয়া যাচ্ছে। এটি ব্যাকগ্রাউন্ডে ডাউনলোড হয় এবং আপনি বেছে নিতে পারেন কখন এটি ইনস্টল করবেন।</string>
-    <string name="update_card_available_body_versioned">WM কীবোর্ড %1$s এখন %2$s-এ আছে। আপনি কখন এটি ডাউনলোড করবেন এবং কখন ইনস্টল করবেন তা বেছে নিন।</string>
+    <string name="update_card_available_body">প্লে স্টোরে Afra Keyboardের একটি নতুন সংস্করণ পাওয়া যাচ্ছে। এটি ব্যাকগ্রাউন্ডে ডাউনলোড হয় এবং আপনি বেছে নিতে পারেন কখন এটি ইনস্টল করবেন।</string>
+    <string name="update_card_available_body_versioned">Afra Keyboard %1$s এখন %2$s-এ আছে। আপনি কখন এটি ডাউনলোড করবেন এবং কখন ইনস্টল করবেন তা বেছে নিন।</string>
     <string name="update_card_available_title">আপডেট উপলব্ধ</string>
     <string name="update_card_downloading_title">আপডেট ডাউনলোড হচ্ছে</string>
     <string name="update_card_installing_body">অ্যাপটি শীঘ্রই রিস্টার্ট হবে।</string>
@@ -14432,7 +14432,7 @@
     <string name="vocab_pack_translations_collapse_desc">অনুবাদ ভাষাগুলো লুকান</string>
     <string name="vocab_pack_translations_expand_desc">অনুবাদের ভাষাগুলো দেখান</string>
     <string name="vocab_pack_translations_summary">অনুবাদ · %2$d টি ভাষার মধ্যে %1$d টি</string>
-    <string name="vocab_packs_available_info">WM কীবোর্ড ডেটা রিপোজিটরি থেকে শব্দের তালিকা, সাথে উইকশনারি এবং ওয়ার্ডনেট থেকে সংজ্ঞা, উচ্চারণ এবং উদাহরণ।</string>
+    <string name="vocab_packs_available_info">Afra Keyboard ডেটা রিপোজিটরি থেকে শব্দের তালিকা, সাথে উইকশনারি এবং ওয়ার্ডনেট থেকে সংজ্ঞা, উচ্চারণ এবং উদাহরণ।</string>
     <string name="vocab_packs_available_title">ডাউনলোড করার জন্য উপলব্ধ</string>
     <string name="vocab_packs_import_subtitle">একটি .wmvocab.json ফাইল, যেমনটি অ্যাপটি একটি তালিকা এক্সপোর্ট করে</string>
     <string name="vocab_packs_import_title">একটি প্যাক ফাইল ইম্পোর্ট করুন</string>
@@ -14708,8 +14708,8 @@
     <string name="voice_suppress_symbols_subtitle">রেকগনাইজার যে সংকেতগুলি লিখে, যেমন @ $ এবং %, গুলি বাদ দিন</string>
     <string name="voice_suppress_symbols_title">চিহ্ন বাদ দিন</string>
     <string name="voice_system_info">রিকগনিশন আপনার ডিভাইসের স্পিচ রিকগনাইজার ব্যবহার করে। অ্যান্ড্রয়েড ১২ এবং পরবর্তী সংস্করণে, ল্যাঙ্গুয়েজ মডেল ইনস্টল করা থাকলে এটি আপনার ডিভাইসেই চলে। যদি তা না থাকে, তবে আপনি কথা বলার সময় অডিও রিকগনাইজার সার্ভারে চলে যায়। ওয়াকি-টকি স্টাইলে কথা বলার জন্য মাইক্রোফোনটি চেপে ধরে রাখুন। আপনি ছেড়ে দিলে এটি বন্ধ হয়ে যাবে।</string>
-    <string name="voice_system_input_info">অ্যান্ড্রয়েডের ভয়েস ইনপুট অ্যাপগুলোর মধ্যে WM Keyboard তালিকাভুক্ত করে, যাতে ব্রাউজারের সার্চ বক্সের মাইক্রোফোন, কোনো নোট অ্যাপ বা লঞ্চার কিবোর্ড খোলা না রেখেই এই স্ক্রিনে সেট করা ইঞ্জিনগুলো ব্যবহার করতে পারে। এখানে যেমন হয়, প্রতিটি ভাষা তার নিজস্ব ইঞ্জিন ব্যবহার করে। এটি চালু করলে ফোনের ভয়েস ইনপুট পরিবর্তিত হয় না: নিচের সারি থেকে WM Keyboard বেছে নিন। ফোনের রিকগনিজার ইঞ্জিন হিসেবে থাকলে, অনুরোধগুলো সেখানে চলে যায়। এটি বন্ধ করুন এবং WM Keyboard তালিকা থেকে সরে যাবে।</string>
-    <string name="voice_system_input_pick_hint">এই পৃষ্ঠায় ভয়েস ইনপুট ট্যাপ করুন এবং WM কিবোর্ড বেছে নিন</string>
+    <string name="voice_system_input_info">অ্যান্ড্রয়েডের ভয়েস ইনপুট অ্যাপগুলোর মধ্যে Afra Keyboard তালিকাভুক্ত করে, যাতে ব্রাউজারের সার্চ বক্সের মাইক্রোফোন, কোনো নোট অ্যাপ বা লঞ্চার কিবোর্ড খোলা না রেখেই এই স্ক্রিনে সেট করা ইঞ্জিনগুলো ব্যবহার করতে পারে। এখানে যেমন হয়, প্রতিটি ভাষা তার নিজস্ব ইঞ্জিন ব্যবহার করে। এটি চালু করলে ফোনের ভয়েস ইনপুট পরিবর্তিত হয় না: নিচের সারি থেকে Afra Keyboard বেছে নিন। ফোনের রিকগনিজার ইঞ্জিন হিসেবে থাকলে, অনুরোধগুলো সেখানে চলে যায়। এটি বন্ধ করুন এবং Afra Keyboard তালিকা থেকে সরে যাবে।</string>
+    <string name="voice_system_input_pick_hint">এই পৃষ্ঠায় ভয়েস ইনপুট ট্যাপ করুন এবং Afra Keyboard বেছে নিন</string>
     <string name="voice_system_input_pick_subtitle">অ্যান্ড্রয়েডের সেটিংস খোলে, যেখান থেকে ডব্লিউএম কিবোর্ড নির্বাচন করা যেতে পারে</string>
     <string name="voice_system_input_pick_title">ফোনের ভয়েস ইনপুট বেছে নিন</string>
     <string name="voice_system_input_subtitle">ফোনের ভয়েস ইনপুট হিসাবে কীবোর্ডের ভয়েস ইঞ্জিনগুলি অফার করুন</string>

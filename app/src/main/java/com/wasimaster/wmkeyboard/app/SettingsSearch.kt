@@ -3074,8 +3074,7 @@ private fun SearchStrings.otherRows(): List<SettingsSearchEntry> {
     )
     fun access(@StringRes title: Int, @StringRes subtitle: Int = 0) =
         entry(title, subtitle, R.string.home_accessibility_title, "accessibility")
-    fun about(@StringRes title: Int, @StringRes subtitle: Int = 0) =
-        entry(title, subtitle, R.string.home_about_title, "about")
+    fun about(@StringRes title: Int, @StringRes subtitle: Int = 0): SearchEntry? = null
     fun debug(@StringRes title: Int, @StringRes subtitle: Int) = entry(
         title, subtitle, R.string.home_screen_debug_log_title, "debug_log",
         screenParent = R.string.home_about_title,
@@ -3450,10 +3449,7 @@ private fun SearchStrings.otherRows(): List<SettingsSearchEntry> {
             R.string.about_debug_info_title, R.string.about_debug_info_subtitle,
             R.string.home_about_title, "debug_info", keywords = R.string.search_kw_debug_info,
         ),
-        entry(
-            R.string.about_replay_onboarding_title, R.string.about_replay_onboarding_subtitle,
-            R.string.home_about_title, "about", keywords = R.string.search_kw_replay_onboarding,
-        ),
+        null,
         debug(R.string.shell_debug_log_share_title, R.string.shell_debug_log_share_subtitle),
         debug(R.string.shell_debug_log_copy_title, R.string.shell_debug_log_copy_subtitle),
         debug(R.string.shell_debug_log_system_title, R.string.shell_debug_log_system_subtitle),

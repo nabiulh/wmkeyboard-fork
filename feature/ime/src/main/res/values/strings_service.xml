@@ -330,7 +330,7 @@
     <!-- What a tap, and a press and hold, on one translation do, for a screen reader. -->
     <string name="ime_screen_translate_whole">Show all of it</string>
     <string name="ime_screen_translate_with_original">Show it with the original</string>
-    <string name="ime_screen_translate_unavailable">This version of WM Keyboard cannot read the screen</string>
+    <string name="ime_screen_translate_unavailable">This version of Afra Keyboard cannot read the screen</string>
     <string name="ime_floating_write_clip_label">Write a clip</string>
     <string name="ime_floating_pick_hint">Tap a word to look it up</string>
     <string name="ime_floating_pick_nothing">There is no text there to look up</string>

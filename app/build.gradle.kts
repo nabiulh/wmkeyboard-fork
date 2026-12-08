@@ -291,7 +291,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.wasimaster.wmkeyboard"
+        applicationId = "com.afra.keyboard"
         minSdk = 24
         targetSdk = 36
         // Both from gradle.properties so :core:config stamps the same numbers on
@@ -422,6 +422,8 @@ android {
             ndk {
                 if (!splitApks) abiFilters += setOf("arm64-v8a")
             }
+            signingConfig = signingConfigs.getByName("debug")
+            isDebuggable = false
             isMinifyEnabled = true
             isShrinkResources = true
             optimization {

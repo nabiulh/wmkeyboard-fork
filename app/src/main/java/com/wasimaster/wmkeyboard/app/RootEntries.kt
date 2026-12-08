@@ -160,11 +160,6 @@ internal val RootEntries: List<RootEntry> = listOf(
         R.string.search_kw_advanced, RootGroup.DATA,
         level = SettingLevel.STANDARD,
     ),
-    RootEntry(
-        "about", Icons.Outlined.Info,
-        R.string.home_about_title, R.string.home_about_subtitle,
-        R.string.search_kw_about, RootGroup.ABOUT,
-    ),
 )
 
 /**

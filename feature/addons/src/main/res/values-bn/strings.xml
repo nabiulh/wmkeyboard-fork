@@ -27,11 +27,11 @@
     <string name="faddons_install_error_keywords_too_large">সেই কিওয়ার্ড প্যাকটি ইমপোর্ট করার জন্য খুব বড়।</string>
     <string name="faddons_install_error_no_keywords">অ্যাপটি সেই ফাইল থেকে কোনো ইমোজি কিওয়ার্ড পড়তে পারেনি।</string>
     <string name="faddons_install_error_no_stickers">অ্যাপটি সেই প্যাক থেকে কোনো স্টিকার পড়তে পারেনি। %1$s</string>
-    <string name="faddons_install_error_not_a_layout">ফাইলটি কোনো WM কিবোর্ড লেআউট নয়।</string>
-    <string name="faddons_install_error_not_a_snippet_pack">ফাইলটি কোনো WM কীবোর্ড স্নিপেট প্যাক নয়।</string>
+    <string name="faddons_install_error_not_a_layout">ফাইলটি কোনো Afra Keyboard লেআউট নয়।</string>
+    <string name="faddons_install_error_not_a_snippet_pack">ফাইলটি কোনো Afra Keyboard স্নিপেট প্যাক নয়।</string>
     <string name="faddons_install_error_not_a_sound_pack">এই ফাইলটি কোনো সাউন্ড প্যাক নয়।</string>
     <string name="faddons_install_error_not_a_sticker_pack">ফাইলটি কোনো স্টিকার প্যাক নয়।</string>
-    <string name="faddons_install_error_not_a_theme">ফাইলটি কোনো WM কীবোর্ড থিম নয়।</string>
+    <string name="faddons_install_error_not_a_theme">ফাইলটি কোনো Afra Keyboard থিম নয়।</string>
     <string name="faddons_install_error_not_an_espanso_pack">ফাইলটি কোনো Espanso প্যাকেজ বা ম্যাচ ফাইল নয়।</string>
     <string name="faddons_install_error_not_an_icon_pack">ফাইলটি কোনো আইকন প্যাক নয়।</string>
     <string name="faddons_install_error_plugin_failed">অ্যাপটি সেই প্লাগইনটি ইনস্টল করতে পারেনি।</string>

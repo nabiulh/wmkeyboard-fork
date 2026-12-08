@@ -21,7 +21,7 @@
     <string name="about_app_language_system">إعدادات النظام الافتراضية (%1$s)</string>
     <string name="about_app_language_title">لغة التطبيق</string>
     <string name="about_app_title">التطبيق</string>
-    <string name="about_bug_report_email_subject">تقرير خطأ لوحة مفاتيح WM</string>
+    <string name="about_bug_report_email_subject">تقرير خطأ Afra Keyboard</string>
     <string name="about_bundled_androidx_used">مجموعة أدوات واجهة المستخدم، والتنقل، وDataStore، وCameraX، والإكمال التلقائي</string>
     <string name="about_bundled_apng_used">يقرأ ملصقات PNG المتحركة</string>
     <string name="about_bundled_asr4all_used">نماذج التعرف على الكلام Offline Asr4All، يتم تنزيلها عند الطلب. لا يجوز استخدامها للمراقبة أو التنميط؛ الإملاء مسموح به</string>
@@ -107,7 +107,7 @@
     <string name="about_bundled_zxingcpp_used">يقرأ رموز QR والباركود على الجهاز بدون خدمات Google (مكتبة أصلية)</string>
     <string name="about_community_body">مجموعة تيليجرام هي أسرع مكان لطرح سؤال، ورؤية ما صنعه الآخرون، ومعرفة أخبار الإصدارات أولاً. لا تزال الأخطاء تُرسل إلى GitHub، حيث يمكن تتبعها حتى يتم إصلاحها. المس مع الاستمرار حساباً لنسخ رابطه.</string>
     <string name="about_community_title">المجتمع</string>
-    <string name="about_data_packs_body">يقوم التطبيق بتنزيل حزم البيانات من مستودع بيانات لوحة مفاتيح WM عندما تحتاج إليها. تحتفظ كل حزمة بترخيص مصدرها، سواء قمت بتثبيتها أم لا.</string>
+    <string name="about_data_packs_body">يقوم التطبيق بتنزيل حزم البيانات من مستودع بيانات Afra Keyboard عندما تحتاج إليها. تحتفظ كل حزمة بترخيص مصدرها، سواء قمت بتثبيتها أم لا.</string>
     <string name="about_data_title">البيانات والتشخيص</string>
     <string name="about_debug_info_subtitle">ما طلبه الحقل الموجود في المقدمة من لوحة المفاتيح، للصلق في تقرير أخطاء</string>
     <string name="about_debug_info_title">معلومات تصحيح الأخطاء</string>
@@ -120,10 +120,10 @@
     <string name="about_feedback_body">الإبلاغ عن مشكلة هو الخيار الأول الأفضل. قد يواجه شخص آخر نفس المشكلة. البريد الإلكتروني جيد أيضاً إذا كان تقريرك خاصاً. في كلتا الحالتين، أرسل نص التشخيص أعلاه مع تقريرك. إنه يوضح الإصدار والجهاز المستخدم، ولا يحتوي أبداً على النص الذي كتبته.</string>
     <string name="about_feedback_title">التعليقات</string>
     <string name="about_follow_subtitle">نصائح وميزات جديدة ومقاطع فيديو قصيرة</string>
-    <string name="about_follow_title">تابع لوحة مفاتيح WM</string>
-    <string name="about_free_software_body">WM Keyboard هو برنامج حر. يمكنك استخدامه وتغييره وإعطاؤه لأشخاص آخرين. يجب عليك الاحتفاظ بإشعار حقوق الطبع والنشر ونص الترخيص معه.</string>
+    <string name="about_follow_title">تابع Afra Keyboard</string>
+    <string name="about_free_software_body">Afra Keyboard هو برنامج حر. يمكنك استخدامه وتغييره وإعطاؤه لأشخاص آخرين. يجب عليك الاحتفاظ بإشعار حقوق الطبع والنشر ونص الترخيص معه.</string>
     <string name="about_launcher_name_info">يؤدي هذا إلى تغيير الاسم الموجود أسفل الأيقونة فقط، في درج التطبيقات وعلى شاشتك الرئيسية. في أي مكان آخر، مثل إعدادات تطبيقات Android وقائمة لوحة المفاتيح ومتاجر التطبيقات، يحتفظ التطبيق باسمه الكامل. إذا قمت بفتح التطبيق من أيقونته، فستفتح هذه الشاشة مرة أخرى عند تغيير الاسم. قد يستغرق المشغل بضع ثوانٍ لإظهار الاسم الجديد. إذا اختفت الأيقونة من شاشتك الرئيسية، فأضفها مرة أخرى من درج التطبيقات.</string>
-    <string name="about_launcher_name_subtitle">إظهار \"WMK\" تحت أيقونة التطبيق، وليس \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">إظهار \"WMK\" تحت أيقونة التطبيق، وليس \"Afra Keyboard\"</string>
     <string name="about_launcher_name_title">اسم التطبيق المختصر</string>
     <string name="about_launcher_shown_info">أوقف هذا لإزالة الأيقونة. ستستمر لوحة المفاتيح في العمل، وستظل هذه الإعدادات على بعد نقرة واحدة: مفتاح الإعدادات على لوحة المفاتيح، أو إدخال لوحة المفاتيح في إعدادات لوحة مفاتيح أندرويد، أو رابط الإعدادات. ستختفي اختصارات الضغط المطول على الأيقونة معها. في أندرويد 10 والإصدارات الأحدث، قد يعيد أندرويد أيقونة تفتح صفحة معلومات التطبيق بدلاً من ذلك، لأنه يفعل ذلك لكل تطبيق مثبت ليس له أيقونة خاصة به. فقط التطبيقات التي جاءت مع الهاتف تنجو من ذلك. لإيقاف هذا لكل تطبيق، قم بتشغيل الأمر adb shell settings put global show_hidden_icon_apps_enabled 0 من جهاز كمبيوتر.</string>
     <string name="about_launcher_shown_subtitle">أيقونة التطبيق في درج التطبيقات وعلى شاشتك الرئيسية</string>
@@ -218,12 +218,12 @@
     <string name="about_setting_links_subtitle">انسخ رابط ويب يفتح إعداداً واحداً</string>
     <string name="about_setting_links_title">روابط الإعدادات</string>
     <string name="about_settings_app_title">تطبيق الإعدادات</string>
-    <string name="about_share_blurb">جرب لوحة مفاتيح WM، تطبيق لوحة مفاتيح رائع جدًا!</string>
-    <string name="about_share_chooser_title">مشاركة لوحة مفاتيح WM</string>
+    <string name="about_share_blurb">جرب Afra Keyboard، تطبيق لوحة مفاتيح رائع جدًا!</string>
+    <string name="about_share_chooser_title">مشاركة Afra Keyboard</string>
     <string name="about_share_fdroid_link">مشاركة رابط F-Droid</string>
     <string name="about_share_github_link">مشاركة رابط GitHub</string>
     <string name="about_share_play_link">مشاركة رابط متجر Play</string>
-    <string name="about_social_cd">لوحة مفاتيح WM على %1$s، %2$s</string>
+    <string name="about_social_cd">Afra Keyboard على %1$s، %2$s</string>
     <string name="about_source_title">الكود المصدري</string>
     <string name="about_storage_subtitle">اطلع على ما يحتفظ به التطبيق على جهازك، وقم بحذفه</string>
     <string name="about_storage_title">التخزين</string>
@@ -339,7 +339,7 @@
         <item quantity="one">اللغة</item>
         <item quantity="other">اللغات</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">تحتاج هذه الإضافة إلى إصدار أحدث من WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">تحتاج هذه الإضافة إلى إصدار أحدث من Afra Keyboard.</string>
     <string name="addon_detail_not_found">لا يمكن للتطبيق العثور على هذه الإضافة. ربما تغير المستودع.</string>
     <string name="addon_detail_offline_body">تعرض هذه الشاشة البيانات التي حفظها التطبيق وقت التثبيت. لا يمكن للتطبيق قراءة المستودع الآن، لذا لا يمكنه التحقق من وجود تحديثات.</string>
     <string name="addon_detail_plugins_off_body">الإضافات البرمجية متوقفة. فعّل خيار \"السماح بالإضافات\" ضمن الأدوات › الإضافات البرمجية. ثم ثبّت هذه الإضافة. أداة الإضافات البرمجية الموجودة في شريط الأدوات هي إعداد مختلف، فهي تتحكم فقط في مكان فتح اللوحة.</string>
@@ -746,7 +746,7 @@
     <string name="assist_ask_voice">اسأل بالصوت</string>
     <string name="assist_explain_draft">اشرح ما يوجد على هذه الشاشة.</string>
     <string name="assist_explain_screen">شرح هذه الشاشة</string>
-    <string name="assist_label">مساعد لوحة مفاتيح WM</string>
+    <string name="assist_label">مساعد Afra Keyboard</string>
     <string name="assist_new_chat">دردشة جديدة</string>
     <string name="assist_no_screen">تتطلب إجراءات الشاشة استخدام النص من الشاشة، في إعدادات مساعد Android</string>
     <string name="assist_no_screen_action">الإعدادات</string>
@@ -824,7 +824,7 @@
     <string name="backup_android_nothing_to_import_body">كل كلمة في قاموس أندرويد موجودة بالفعل في قاموسك الشخصي.</string>
     <string name="backup_android_select_all_action">تحديد الكل</string>
     <string name="backup_android_select_none_action">إلغاء تحديد الكل</string>
-    <string name="backup_android_unavailable_body">يشارك Android قاموسه الشخصي فقط مع لوحة المفاتيح المستخدمة حالياً. اجعل لوحة مفاتيح WM هي لوحة المفاتيح الحالية، ثم حاول مرة أخرى.</string>
+    <string name="backup_android_unavailable_body">يشارك Android قاموسه الشخصي فقط مع لوحة المفاتيح المستخدمة حالياً. اجعل Afra Keyboard هي لوحة المفاتيح الحالية، ثم حاول مرة أخرى.</string>
     <string name="backup_android_unavailable_title">قاموس Android غير متاح</string>
     <string name="backup_auto_charging_info">هذا ما كان يفعله التطبيق دائماً. قم بإيقاف تشغيله إذا كنت نادراً ما تشحن جهازك لفترة كافية، لأن النسخة الاحتياطية التي لا تجد شاحناً لا تعمل أبداً، ولا يوجد ما يخبرك بأنها لم تعمل. العملية نفسها تستغرق بضع ثوانٍ من النسخ، لذا فهي لا تستهلك الكثير من البطارية.</string>
     <string name="backup_auto_charging_subtitle">انتظر حتى يتم توصيل جهازك بالشاحن</string>
@@ -846,13 +846,13 @@
     <string name="backup_auto_dest_imap_desc">مجلد في حساب بريدك الإلكتروني. يتطلب خادم IMAP وكلمة مرور</string>
     <string name="backup_auto_dest_mega_desc">مجلد في حساب MEGA الخاص بك، مشفر على هذا الهاتف. سجل الدخول باستخدام بريدك الإلكتروني وكلمة المرور</string>
     <string name="backup_auto_dest_nearby">جهاز قريب</string>
-    <string name="backup_auto_dest_nearby_desc">جهاز كمبيوتر مثبت عليه WM Keyboard، عبر KDE Connect على نفس الشبكة. يتم إنشاؤه عند الاقتران</string>
+    <string name="backup_auto_dest_nearby_desc">جهاز كمبيوتر مثبت عليه Afra Keyboard، عبر KDE Connect على نفس الشبكة. يتم إنشاؤه عند الاقتران</string>
     <string name="backup_auto_dest_nfs_desc">مجلد في تصدير NFS على شبكتك. يتطلب الخادم مسار التصدير</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">حساب Microsoft الخاص بك، في مجلد التطبيق</string>
     <string name="backup_auto_dest_pcloud_desc">مجلد في حسابك على pCloud. سجّل الدخول باستخدام بريدك الإلكتروني وكلمة المرور</string>
     <string name="backup_auto_dest_profile">ملف تعريفي آخر</string>
-    <string name="backup_auto_dest_profile_desc">لوحة مفاتيح WM في مساحتك الخاصة أو ملف تعريف العمل، على هذا الهاتف. للمزامنة فقط</string>
+    <string name="backup_auto_dest_profile_desc">Afra Keyboard في مساحتك الخاصة أو ملف تعريف العمل، على هذا الهاتف. للمزامنة فقط</string>
     <string name="backup_auto_dest_proton_desc">مجلد في حساب Proton Drive الخاص بك، مشفر على هذا الهاتف. سجل الدخول باستخدام حساب Proton الخاص بك</string>
     <string name="backup_auto_dest_qnap_desc">مجلد مشترك على وحدة التخزين الشبكي QNAP NAS الخاصة بك. يحتاج إلى عنوانه وحساب QTS الخاص بك</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1287,7 +1287,7 @@
     <string name="backup_location_testing">جاري الاختبار...</string>
     <string name="backup_location_type_subtitle">أين يجب حفظ النسخ الاحتياطية؟</string>
     <string name="backup_location_type_title">إضافة موقع</string>
-    <string name="backup_locations_info">يذهب كل نسخ احتياطي تلقائي إلى المواقع التي تحددها في النسخ الاحتياطي التلقائي. يستخدم المزامنة المواقع التي تحددها في أجهزة المزامنة. لا يذهب أي شيء إلى خادم WM Keyboard.</string>
+    <string name="backup_locations_info">يذهب كل نسخ احتياطي تلقائي إلى المواقع التي تحددها في النسخ الاحتياطي التلقائي. يستخدم المزامنة المواقع التي تحددها في أجهزة المزامنة. لا يذهب أي شيء إلى خادم Afra Keyboard.</string>
     <string name="backup_locations_title">المواقع</string>
     <string name="backup_mega_info">يقوم MEGA بتشفير كل ملف على هذا الهاتف قبل رفعه، تماماً كما يفعل تطبيق MEGA. يحتفظ التطبيق بجلسة تسجيل الدخول وليس بكلمة المرور الخاصة بك. لإنهاء ذلك، أغلق الجلسة في إعدادات الأمان الخاصة بـ MEGA.</string>
     <string name="backup_nas_cert_forget">نسيان الشهادة</string>
@@ -1297,8 +1297,8 @@
     <string name="backup_nas_cleartext">يجب أن تبدأ العنوان بـ https://، لأن عملية تسجيل الدخول ترسل كلمة المرور الخاصة بك. العنوان الموجود على شبكة Tailscale الخاصة بك يمكنه استخدام http://.</string>
     <string name="backup_nas_own_cert_subtitle">تستخدم معظم أجهزة التخزين المرتبط بشبكة (NAS) في الشبكة المنزلية شهادة قامت بإنشائها بنفسها. يتذكر التطبيق شهادة الاتصال الأول ويرفض شهادة مختلفة لاحقًا.</string>
     <string name="backup_nas_own_cert_title">قبول شهادة NAS</string>
-    <string name="backup_nas_path_hint_qnap">من أعلى خادم التخزين المرتبط بالشبكة (NAS)، ابدأ بمجلد مشترك، مثل /Public/WM Keyboard. يقوم التطبيق بإنشاء المجلدات أسفل المجلد المشترك.</string>
-    <string name="backup_nas_path_hint_synology">من أعلى وحدة التخزين الشبكي NAS. /home/Drive هو Synology Drive الخاص بك، لذا فإن /home/Drive/WM Keyboard يضع النسخ الاحتياطية هناك. يقوم التطبيق بإنشاء المجلدات الأخيرة إذا لم تكن موجودة.</string>
+    <string name="backup_nas_path_hint_qnap">من أعلى خادم التخزين المرتبط بالشبكة (NAS)، ابدأ بمجلد مشترك، مثل /Public/Afra Keyboard. يقوم التطبيق بإنشاء المجلدات أسفل المجلد المشترك.</string>
+    <string name="backup_nas_path_hint_synology">من أعلى وحدة التخزين الشبكي NAS. /home/Drive هو Synology Drive الخاص بك، لذا فإن /home/Drive/Afra Keyboard يضع النسخ الاحتياطية هناك. يقوم التطبيق بإنشاء المجلدات الأخيرة إذا لم تكن موجودة.</string>
     <string name="backup_nas_server_hint_qnap">على سبيل المثال، nas.local أو 192.168.1.20. يستخدم التطبيق بروتوكول HTTPS على المنفذ 443 إذا لم تكتب أي منفذ. روابط myQNAPcloud لا تعمل.</string>
     <string name="backup_nas_server_hint_synology">على سبيل المثال، nas.local أو 192.168.1.20:5001. يستخدم التطبيق بروتوكول HTTPS على المنفذ 5001 إذا لم تقم بكتابة أي منفذ. عناوين QuickConnect لا تعمل.</string>
     <string name="backup_nas_server_label">العنوان</string>
@@ -1315,8 +1315,8 @@
     <string name="backup_nfs_port_label">منفذ NFS</string>
     <string name="backup_nfs_ports_hint">0 يسأل الخادم. قم بتغيير هذا فقط إذا لم يكن لدى الخادم موزع منافذ.</string>
     <string name="backup_nfs_uid_label">معرّف المستخدم</string>
-    <string name="backup_not_a_backup">هذا الملف ليس نسخة احتياطية للوحة مفاتيح WM.</string>
-    <string name="backup_not_a_settings_backup">هذا الملف ليس نسخة احتياطية لإعدادات لوحة مفاتيح WM.</string>
+    <string name="backup_not_a_backup">هذا الملف ليس نسخة احتياطية لAfra Keyboard.</string>
+    <string name="backup_not_a_settings_backup">هذا الملف ليس نسخة احتياطية لإعدادات Afra Keyboard.</string>
     <string name="backup_pause_day">يوم واحد</string>
     <string name="backup_pause_dialog_title">إيقاف مؤقت لمدة كم؟</string>
     <string name="backup_pause_hour">ساعة واحدة</string>
@@ -1345,12 +1345,12 @@
     <string name="backup_profile_code_label">رمز الاقتران</string>
     <string name="backup_profile_copy">نسخ الرمز</string>
     <string name="backup_profile_copy_command">نسخ الأمر</string>
-    <string name="backup_profile_intro">أضف ملفاً شخصياً آخر في لوحة مفاتيح WM في مساحتك الخاصة أو في ملف العمل أيضاً، وامنحهما نفس الرمز. بينما يعمل كلاهما، فإنهما يتبادلان ملفات المزامنة الخاصة بهما على هذا الهاتف. لا يخرج أي شيء من الهاتف.</string>
+    <string name="backup_profile_intro">أضف ملفاً شخصياً آخر في Afra Keyboard في مساحتك الخاصة أو في ملف العمل أيضاً، وامنحهما نفس الرمز. بينما يعمل كلاهما، فإنهما يتبادلان ملفات المزامنة الخاصة بهما على هذا الهاتف. لا يخرج أي شيء من الهاتف.</string>
     <string name="backup_profile_linked">تم الارتياط بالملف الشخصي الآخر الآن.</string>
-    <string name="backup_profile_not_linked">غير مرتبط الآن. الملف الشخصي الآخر مقفل، أو أن لوحة مفاتيح WM هناك لا تتم مزامنتها عبر الملف الشخصي الآخر.</string>
+    <string name="backup_profile_not_linked">غير مرتبط الآن. الملف الشخصي الآخر مقفل، أو أن Afra Keyboard هناك لا تتم مزامنتها عبر الملف الشخصي الآخر.</string>
     <string name="backup_profile_paste">لصق رمز</string>
     <string name="backup_profile_paste_failed">الحافظة لا تحتوي على رمز اقتران.</string>
-    <string name="backup_profile_test_failed">الملف الشخصي الآخر لم يستجب. قم بإلغاء قفله، وافتح لوحة مفاتيح WM هناك، وتأكد من مزامنته عبر الملف الشخصي الآخر بنفس الرمز.</string>
+    <string name="backup_profile_test_failed">الملف الشخصي الآخر لم يستجب. قم بإلغاء قفله، وافتح Afra Keyboard هناك، وتأكد من مزامنته عبر الملف الشخصي الآخر بنفس الرمز.</string>
     <string name="backup_profile_test_ok">إنه يعمل. أجاب الملف الشخصي الآخر.</string>
     <string name="backup_proton_captcha">تريد Proton التحقق من أنك شخص حقيقي. سجل الدخول مرة واحدة على موقع proton.me في متصفح على هذه الشبكة، ثم حاول مرة أخرى هنا.</string>
     <string name="backup_proton_info">يقوم Proton Drive بتشفير كل ملف على هذا الهاتف، تماماً كما تفعل تطبيقات Proton. ليس لدى Proton واجهة عامة للتطبيقات مثل هذا التطبيق حتى الآن، لذلك قد يقوم Proton بتغييرها، وبالتالي قد تتوقف النسخ الاحتياطية حتى يتم تحديث التطبيق. يحتفظ التطبيق بجلسة تسجيل الدخول وكلمة مرور مفتاحك في شكل محمي، وليس كلمة المرور الخاصة بك.</string>
@@ -1534,7 +1534,7 @@
     <string name="backup_sync_done_nothing">تمت المزامنة. لم يكن هناك أي شيء جديد.</string>
     <string name="backup_sync_enabled_subtitle">مشاركة التغييرات مع أجهزتك الأخرى</string>
     <string name="backup_sync_enabled_title">مزامنة هذا الجهاز</string>
-    <string name="backup_sync_error_newer">يستخدم جهاز آخر إصداراً أحدث من لوحة مفاتيح WM، وتغييراته مشفرة بطريقة لا يمكن لهذا الإصدار فتحها. حدّث التطبيق على هذا الجهاز.</string>
+    <string name="backup_sync_error_newer">يستخدم جهاز آخر إصداراً أحدث من Afra Keyboard، وتغييراته مشفرة بطريقة لا يمكن لهذا الإصدار فتحها. حدّث التطبيق على هذا الجهاز.</string>
     <string name="backup_sync_error_passphrase">يستخدم جهاز آخر عبارة مرور مختلفة. استخدم نفس عبارة المرور على كل جهاز.</string>
     <string name="backup_sync_first_note">يحتفظ كل جهاز بملف مزامنة واحد في موقع ما. يقرأ كل جهاز ملفات الأجهزة الأخرى، ويفوز أحدث تغيير لكل إعداد. في المرة الأولى التي يقوم فيها الجهاز بالمزامنة، تفوز إعدادات أجهزتك الأخرى، وينتقل أي شيء يمتلكه هذا الجهاز فقط إلى الأجهزة الأخرى.</string>
     <string name="backup_sync_group_change_note">في مجموعة جديدة، تتم مزامنة هذا الجهاز كما لو كانت المرة الأولى: تسود إعدادات المجموعة، وأي شيء يخص هذا الجهاز فقط ينتقل إلى المجموعة.</string>
@@ -1571,7 +1571,7 @@
     <string name="backup_sync_nav_subtitle">حافظ على لوحة مفاتيحك كما هي على جميع أجهزتك</string>
     <string name="backup_sync_needs_target">حدد موقعاً في المزامنة من خلال.</string>
     <string name="backup_sync_paired_info">يصبح الكمبيوتر المقترن موقعًا هنا، كجهاز قريب، ويتم تحديده. يتم تشغيل مزامنة هذا الجهاز معه. يرسل الجهازان ملفات المزامنة الخاصة بهما لبعضهما البعض بينما يكون كلاهما على نفس الشبكة ولوحة المفاتيح مفتوحة.</string>
-    <string name="backup_sync_paired_subtitle">جهاز كمبيوتر مزود بلوحة مفاتيح WM تقوم بإقرانه عبر KDE Connect يتزامن مع هذا الهاتف</string>
+    <string name="backup_sync_paired_subtitle">جهاز كمبيوتر مزود بAfra Keyboard تقوم بإقرانه عبر KDE Connect يتزامن مع هذا الهاتف</string>
     <string name="backup_sync_paired_title">المزامنة مع الأجهزة المقترنة</string>
     <string name="backup_sync_screen_subtitle">اجعل أجهزتك متزامنة دائما</string>
     <string name="backup_sync_secrets_subtitle">عبارة مرور تحميها</string>
@@ -1624,7 +1624,7 @@
     <string name="backup_word_weight_info">الوزن الأعلى يجعل لوحة المفاتيح تقترح هذه الكلمة بشكل أسرع. الكلمة التي تضيفها تبدأ بوزن 200.</string>
     <string name="backup_word_weight_label">الوزن</string>
     <string name="bergamot_module_title">محرك ترجمة Firefox</string>
-    <string name="clink_community_file_body">يسلم Clink عناصر مجتمعه فقط لتطبيق Clink، لذلك لا يمكن لـ WM Keyboard تنزيل هذا العنصر. قم بتصديره من Clink (أو اطلب الملف من الشخص الذي شاركه)، ثم استورد هذا الملف هنا.</string>
+    <string name="clink_community_file_body">يسلم Clink عناصر مجتمعه فقط لتطبيق Clink، لذلك لا يمكن لـ Afra Keyboard تنزيل هذا العنصر. قم بتصديره من Clink (أو اطلب الملف من الشخص الذي شاركه)، ثم استورد هذا الملف هنا.</string>
     <string name="clink_community_file_group">إحضاره إلى هنا</string>
     <string name="clink_community_import_subtitle">ملف .clinktheme أو .clinklayout، أو JSON الخاص بـ Clink</string>
     <string name="clink_community_import_title">استيراد ملف Clink</string>
@@ -1637,7 +1637,7 @@
     <string name="clink_community_kind_theme">مظهر</string>
     <string name="clink_community_loading">جارٍ البحث عن العنصر في صفحة مجتمع Clink…</string>
     <string name="clink_community_not_found">هذا العنصر لم يعد موجوداً على صفحة مجتمع Clink، أو أنه بعيد جداً في القائمة بحيث لا يمكن العثور عليه.</string>
-    <string name="clink_community_not_importable">تقوم لوحة مفاتيح WM بارتداء مظاهر وتخطيطات Clink. هذا النوع من العناصر ليس له نظير هنا، لذلك لن يتم استيراد ملفه.</string>
+    <string name="clink_community_not_importable">تقوم Afra Keyboard بارتداء مظاهر وتخطيطات Clink. هذا النوع من العناصر ليس له نظير هنا، لذلك لن يتم استيراد ملفه.</string>
     <string name="clink_community_open_page">فتح صفحة مجتمع Clink</string>
     <string name="clink_community_title">من Clink</string>
     <string name="clink_community_unknown_author">شخص ما</string>
@@ -2514,7 +2514,7 @@
     <string name="expander_source_espanso_body">ملف مطابقة .yml أو حزمة .zip من Espanso Hub.</string>
     <string name="expander_source_gboard">قاموس Gboard</string>
     <string name="expander_source_gboard_body">ملف PersonalDictionary.zip الذي يصدره Gboard. تصبح اختصاراته مقتطفات.</string>
-    <string name="expander_source_native">ملف لوحة مفاتيح WM</string>
+    <string name="expander_source_native">ملف Afra Keyboard</string>
     <string name="expander_source_native_body">ملف .wmsnippets.json تم تصديره من هذا التطبيق.</string>
     <string name="expander_source_text">ملف نصى</string>
     <string name="expander_source_text_body">ملف .txt مكوّن من كتل مشغِّلات ===، كما يكتبه خيار التعديل كنص.</string>
@@ -2524,7 +2524,7 @@
     <string name="expander_target_community_body">أرسل مجلداً منها إلى مستودع إضافات المجتمعات على GitHub، ليتسنى لأي شخص تثبيتها.</string>
     <string name="expander_target_espanso">ملف مطابقة Espanso</string>
     <string name="expander_target_espanso_body">ملف .yml لوضعه في مجلد المطابقة الخاص بـ Espanso على جهاز الكمبيوتر.</string>
-    <string name="expander_target_native">ملف لوحة مفاتيح WM</string>
+    <string name="expander_target_native">ملف Afra Keyboard</string>
     <string name="expander_target_native_body">يحفظ كل شيء، بما في ذلك المجلدات وأي المقتطفات التي تطلب الإذن أولاً.</string>
     <string name="expander_target_package">حزمة Espanso</string>
     <string name="expander_target_package_body">ملف .zip يمكنك تثبيته على جهاز كمبيوتر أو مشاركته مع الآخرين.</string>
@@ -2712,7 +2712,7 @@
     <string name="feedback_screenshot_desc">الشاشة التي يتعلق بها التقرير</string>
     <string name="feedback_screenshot_needs_14">يتطلب أندرويد 14 أو أحدث، والذي يخبر التطبيق عندما يكون في لقطة شاشة</string>
     <string name="feedback_screenshot_not_saved">تعذر حفظ الشاشة على إصدار أندرويد هذا. التقط لقطة شاشة لإرفاقها بنفسك.</string>
-    <string name="feedback_screenshot_saved">تم حفظ لقطة الشاشة في معرض صورك في قسم Pictures › WM Keyboard. أرفقها بالمشكلة من هناك.</string>
+    <string name="feedback_screenshot_saved">تم حفظ لقطة الشاشة في معرض صورك في قسم Pictures › Afra Keyboard. أرفقها بالمشكلة من هناك.</string>
     <string name="feedback_screenshot_subtitle">أخذ لقطة شاشة لهذا التطبيق يفتح نموذج الملاحظات مع تلك الشاشة</string>
     <string name="feedback_screenshot_title">لقطة الشاشة لإرسال التعليقات</string>
     <string name="feedback_send_email">البريد الإلكتروني</string>
@@ -2731,7 +2731,7 @@
     <string name="feedback_text_label">ماذا تريد أن تخبرنا؟</string>
     <string name="feedback_title">إرسال تعليق</string>
     <string name="feedback_topic_copied">تم نسخ تقريرك. الصقه في الموضوع الذي يفتح.</string>
-    <string name="feedback_topic_copied_with_picture">تم نسخ تقريرك، والشاشة موجودة في الصور › WM Keyboard. الصق النص في الموضوع الذي يفتح، وأرفق الصورة.</string>
+    <string name="feedback_topic_copied_with_picture">تم نسخ تقريرك، والشاشة موجودة في الصور › Afra Keyboard. الصق النص في الموضوع الذي يفتح، وأرفق الصورة.</string>
     <string name="field_name_clipboard_entities">المقتطفات المنسوخة</string>
     <string name="field_name_clipboard_list">سجل الحافظة</string>
     <string name="field_name_clipboard_search">بحث في الحافظة</string>
@@ -3237,7 +3237,7 @@
     <string name="gallery_tap_title">انقر على صورة</string>
     <string name="gh_change_button">تغيير المنزل</string>
     <string name="gh_choose_button">اختر منزلاً</string>
-    <string name="gh_revoke_note">لاستعادة الوصول من جانب Google، قم بإزالة WM Keyboard ضمن تطبيقات الطرف الثالث في حساب Google الخاص بك، أو في التطبيقات المرتبطة بتطبيق Google Home.</string>
+    <string name="gh_revoke_note">لاستعادة الوصول من جانب Google، قم بإزالة Afra Keyboard ضمن تطبيقات الطرف الثالث في حساب Google الخاص بك، أو في التطبيقات المرتبطة بتطبيق Google Home.</string>
     <string name="gh_unavailable">واجهات برمجة تطبيقات Google Home غير موجودة في هذا الإصدار، أو أن خدمات Play مفقودة على هذا الهاتف.</string>
     <string name="grammar_module_title">مدقق القواعد</string>
     <string name="ha_ai_tools_subtitle">تتضمن أدوات الدردشة منازلك؛ يطلب كل منها الإذن قبل اتخاذ أي إجراء</string>
@@ -3486,10 +3486,10 @@
     <string name="home_screen_theme_edit_title">تعديل السمة</string>
     <string name="home_screen_themes_title">سمات لوحة المفاتيح</string>
     <string name="home_search_desc">إعدادات البحث</string>
-    <string name="home_setup_active_body">لوحة مفاتيح WM هي لوحة المفاتيح النشطة لديك.</string>
-    <string name="home_setup_disabled_body">قم بتفعيل لوحة مفاتيح WM في إعدادات النظام. ثم اخترها كلوحة مفاتيحك.</string>
+    <string name="home_setup_active_body">Afra Keyboard هي لوحة المفاتيح النشطة لديك.</string>
+    <string name="home_setup_disabled_body">قم بتفعيل Afra Keyboard في إعدادات النظام. ثم اخترها كلوحة مفاتيحك.</string>
     <string name="home_setup_enable_action">تفعيل لوحة المفاتيح</string>
-    <string name="home_setup_enabled_body">تم تشغيل لوحة مفاتيح WM. اضغط على الزر أدناه للتبديل إليها.</string>
+    <string name="home_setup_enabled_body">تم تشغيل Afra Keyboard. اضغط على الزر أدناه للتبديل إليها.</string>
     <string name="home_setup_switch_action">تبديل لوحة المفاتيح</string>
     <string name="home_setup_title">الإعداد</string>
     <string name="home_shortcut_add_action">إضافة</string>
@@ -3498,7 +3498,7 @@
     <string name="home_shortcut_clock_label">ساعة</string>
     <string name="home_shortcut_notes_label">ملاحظات</string>
     <string name="home_shortcut_picker_pages">صفحات الإعدادات</string>
-    <string name="home_shortcut_picker_title">أداة لوحة مفاتيح WM</string>
+    <string name="home_shortcut_picker_title">أداة Afra Keyboard</string>
     <string name="home_shortcut_todo_label">قائمة المهام</string>
     <string name="home_shortcut_tool_subtitle">ضع %1$s على شاشتك الرئيسية. سيفتح لوحة المفاتيح مع الأداة عليها، فوق مربع نص خاص بها</string>
     <string name="home_shortcut_unsupported">المشغل الخاص بك لا يدعم الاختصارات</string>
@@ -3525,7 +3525,7 @@
     <string name="home_voice_subtitle">محرك التعرف، عرض الميكروفون، علامات الترقيم المنطوقة</string>
     <string name="home_voice_title">الكتابة الصوتية</string>
     <string name="home_welcome_body">اختر قسماً من اليسار لفتحه هنا.</string>
-    <string name="home_welcome_title">إعدادات لوحة مفاتيح WM</string>
+    <string name="home_welcome_title">إعدادات Afra Keyboard</string>
     <string name="hue_find_searching">جاري البحث عن جسر Hue على هذه الشبكة... أو اكتب عنوانه.</string>
     <string name="hue_find_title">الجسور على هذه الشبكة</string>
     <string name="hue_pair_again_button">إقران مرة أخرى</string>
@@ -3550,7 +3550,7 @@
     <string name="import_choose_another">اختر ملفاً آخر</string>
     <string name="import_clink_done">قام التطبيق بحفظ %1$s. افتح \"المواضيع\" لعرضه.</string>
     <string name="import_clink_file_body">هذا موضوع من Clink. يقوم التطبيق بحفظه كأحد مواضيعك، ولا ينتقل إليه تلقائيًا.</string>
-    <string name="import_clink_protected_body">هذا تصدير محمي لـ Clink. يقوم Clink بتشفير هذه الملفات بحيث يمكن لـ Clink وحده فتحها، ولا تقوم لوحة مفاتيح WM بكسر ذلك. السمات من مستودعات سمات Clink على GitHub هي ملفات عادية ويتم استيرادها كما هي: أضف واحدة كمستودع إضافي، أو قم بتنزيل ملف clinktheme الخاص بها.</string>
+    <string name="import_clink_protected_body">هذا تصدير محمي لـ Clink. يقوم Clink بتشفير هذه الملفات بحيث يمكن لـ Clink وحده فتحها، ولا تقوم Afra Keyboard بكسر ذلك. السمات من مستودعات سمات Clink على GitHub هي ملفات عادية ويتم استيرادها كما هي: أضف واحدة كمستودع إضافي، أو قم بتنزيل ملف clinktheme الخاص بها.</string>
     <string name="import_clink_unreadable_body">لا يمكن للتطبيق قراءة هذا كموضوع Clink. في Clink، افتح قائمة المواضيع واختر \"تصدير\"، ثم اختر ملف .clinktheme الذي يقوم بحفظه.</string>
     <string name="import_csv_body">هذا جدول مقتطفات. يضيفها التطبيق إلى مقتطفاتك، في مجلد يسمى %1$s، حتى تتمكن من إيقاف تشغيلها جميعاً دفعة واحدة.</string>
     <string name="import_csv_folder_fallback">تم الاستيراد</string>
@@ -3575,13 +3575,13 @@
     <string name="import_encrypted_body">عبارة مرور تحمي هذه النسخة الاحتياطية. لا يمكن للتطبيق عرض ما بداخلها حتى تقوم بفتحها. بعد فتحها، سيطلب منك التطبيق التأكيد مرة أخرى قبل تغيير أي شيء.</string>
     <string name="import_encrypted_failed">لم يتمكن التطبيق من فتح النسخة الاحتياطية. عبارة المرور خاطئة، أو الملف تالف. لم يتغير شيء على جهازك.</string>
     <string name="import_encrypted_label">عبارة المرور</string>
-    <string name="import_encrypted_newer">تم إنشاء نسخة الاحتياط هذه بواسطة إصدار أحدث من لوحة مفاتيح WM، والذي يقوم بتشفيرها بطريقة لا يمكن لهذا الإصدار فتحها. قم بتحديث التطبيق، ثم استوردها مرة أخرى. لم يتغير شيء على جهازك.</string>
+    <string name="import_encrypted_newer">تم إنشاء نسخة الاحتياط هذه بواسطة إصدار أحدث من Afra Keyboard، والذي يقوم بتشفيرها بطريقة لا يمكن لهذا الإصدار فتحها. قم بتحديث التطبيق، ثم استوردها مرة أخرى. لم يتغير شيء على جهازك.</string>
     <string name="import_encrypted_title">فتح النسخة الاحتياطية؟</string>
     <string name="import_espanso_body">هذا ملف Espanso. يضيف التطبيق مقتطفاته إلى مقتطفاتك، في مجلد يسمى %1$s، بحيث يمكنك إيقاف تشغيلها جميعاً في وقت واحد.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">هذا ملف Espanso، لكن التطبيق لم يتمكن من قراءة أي مقتطفات منه.</string>
     <string name="import_espanso_title">لا يوجد شيء لاستيراده</string>
-    <string name="import_file_label">استيراد إلى لوحة مفاتيح WM</string>
+    <string name="import_file_label">استيراد إلى Afra Keyboard</string>
     <string name="import_file_unreadable">لا يمكن للتطبيق قراءة هذا الملف.</string>
     <string name="import_flex_language_body">تحتوي حزمة لغة FlorisBoard هذه على الجداول التالية: %1$s. سيقوم التطبيق بتثبيت أول جدول يمكنه الكتابة به (Cangjie أو Quick أو stroke).</string>
     <string name="import_flex_language_title">حزمة لغة من FlorisBoard</string>
@@ -3734,23 +3734,23 @@
     <string name="import_language_model_done">تم استيراد نموذج السياق لـ %1$s</string>
     <string name="import_language_model_error">لا يمكن للوحة المفاتيح قراءة هذا النموذج. قد يكون من إصدار أحدث للوحة المفاتيح أو قد يكون تالفاً.</string>
     <string name="import_layout_body">يضيف التطبيق التخطيط إلى تخطيطاتك. يظل التخطيط متوقفاً. للكتابة به، قم بتفعيله في اللغات.</string>
-    <string name="import_link_archive_body">هذا الرابط عبارة عن أرشيف يحتوي على أكثر من ملف يمكن للوحة مفاتيح WM استيراده.</string>
+    <string name="import_link_archive_body">هذا الرابط عبارة عن أرشيف يحتوي على أكثر من ملف يمكن لAfra Keyboard استيراده.</string>
     <string name="import_link_archive_title">اختر ملفاً من الأرشيف</string>
     <string name="import_link_confirm_artifact">هذا الرابط هو عنصر بناء.</string>
-    <string name="import_link_confirm_artifact_nightly">لا يسمح GitHub لأي تطبيق بتنزيل عنصر بناء بدون حساب، لذا يتم ذلك عبر %1$s، وهي خدمة لا تديرها لوحة مفاتيح WM. لاستخدام GitHub مباشرة، أضف رمزاً في شاشة الإضافات.</string>
-    <string name="import_link_confirm_artifact_token">ستستخدم لوحة مفاتيح WM رمز GitHub الخاص بك للحصول عليه.</string>
-    <string name="import_link_confirm_file">ستقوم لوحة مفاتيح WM بتنزيل %1$s من %2$s.</string>
-    <string name="import_link_confirm_lookup">ستسأل لوحة مفاتيح WM %1$s عما يحتويه هذا الرابط. لن يتم استيراد أي شيء حتى تؤكد ذلك.</string>
-    <string name="import_link_confirm_signal">هذا الرابط هو حزمة ملصقات Signal. ستحصل لوحة مفاتيح WM على الحزمة من %1$s وتعرضها لك. لن يتم إضافة أي شيء حتى تؤكد ذلك.</string>
-    <string name="import_link_confirm_telegram">هذا الرابط عبارة عن مجموعة ملصقات Telegram. ستحصل لوحة مفاتيح WM على المجموعة من %1$s باستخدام رمز البوت الخاص بك وستعرضها لك. لن يتم إضافة أي شيء حتى تؤكد ذلك.</string>
+    <string name="import_link_confirm_artifact_nightly">لا يسمح GitHub لأي تطبيق بتنزيل عنصر بناء بدون حساب، لذا يتم ذلك عبر %1$s، وهي خدمة لا تديرها Afra Keyboard. لاستخدام GitHub مباشرة، أضف رمزاً في شاشة الإضافات.</string>
+    <string name="import_link_confirm_artifact_token">ستستخدم Afra Keyboard رمز GitHub الخاص بك للحصول عليه.</string>
+    <string name="import_link_confirm_file">ستقوم Afra Keyboard بتنزيل %1$s من %2$s.</string>
+    <string name="import_link_confirm_lookup">ستسأل Afra Keyboard %1$s عما يحتويه هذا الرابط. لن يتم استيراد أي شيء حتى تؤكد ذلك.</string>
+    <string name="import_link_confirm_signal">هذا الرابط هو حزمة ملصقات Signal. ستحصل Afra Keyboard على الحزمة من %1$s وتعرضها لك. لن يتم إضافة أي شيء حتى تؤكد ذلك.</string>
+    <string name="import_link_confirm_telegram">هذا الرابط عبارة عن مجموعة ملصقات Telegram. ستحصل Afra Keyboard على المجموعة من %1$s باستخدام رمز البوت الخاص بك وستعرضها لك. لن يتم إضافة أي شيء حتى تؤكد ذلك.</string>
     <string name="import_link_error_download">لم يكتمل التنزيل.</string>
-    <string name="import_link_error_insecure">تستورد لوحة مفاتيح WM من عناوين https فقط.</string>
-    <string name="import_link_error_network">لا يمكن للوحة مفاتيح WM الوصول إلى هذا الرابط.</string>
+    <string name="import_link_error_insecure">تستورد Afra Keyboard من عناوين https فقط.</string>
+    <string name="import_link_error_network">لا يمكن لAfra Keyboard الوصول إلى هذا الرابط.</string>
     <string name="import_link_error_not_a_link">لا يوجد عنوان ويب في ما شاركته.</string>
-    <string name="import_link_error_nothing">هذا الرابط لا يحتوي على أي شيء يمكن للوحة مفاتيح WM استيراده.</string>
+    <string name="import_link_error_nothing">هذا الرابط لا يحتوي على أي شيء يمكن لAfra Keyboard استيراده.</string>
     <string name="import_link_field_label">رابط</string>
     <string name="import_link_label">استيراد من رابط</string>
-    <string name="import_link_pick_other_body">لا شيء من هذه التنسيقات يخص WM Keyboard. لا يزال بإمكانك اختيار أحدها، وسيقوم WM Keyboard بقراءته لمعرفة ما هو.</string>
+    <string name="import_link_pick_other_body">لا شيء من هذه التنسيقات يخص Afra Keyboard. لا يزال بإمكانك اختيار أحدها، وسيقوم Afra Keyboard بقراءته لمعرفة ما هو.</string>
     <string name="import_link_pick_title">اختر ملفاً</string>
     <string name="import_link_progress_bytes">%1$s من %2$s</string>
     <string name="import_link_progress_title">جاري الحصول على الملف</string>
@@ -3760,7 +3760,7 @@
     <string name="import_link_row_subtitle">الصق عنوان سمة أو تخطيط أو حزمة أو مستودع</string>
     <string name="import_link_row_title">استيراد من رابط</string>
     <string name="import_link_title">استيراد من رابط؟</string>
-    <string name="import_link_token_body">الرمز اختياري. تحتاج لوحة مفاتيح WM إليه فقط لإنشاء العناصر وللملفات الموجودة في مستودع خاص. يتم إرساله إلى GitHub فقط، ولا يتم وضعه أبداً في نسخة احتياطية، ويمكنك إزالته من هنا في أي وقت.</string>
+    <string name="import_link_token_body">الرمز اختياري. تحتاج Afra Keyboard إليه فقط لإنشاء العناصر وللملفات الموجودة في مستودع خاص. يتم إرساله إلى GitHub فقط، ولا يتم وضعه أبداً في نسخة احتياطية، ويمكنك إزالته من هنا في أي وقت.</string>
     <string name="import_link_token_label">الرمز</string>
     <string name="import_link_token_set">تعيين</string>
     <string name="import_link_token_title">رمز GitHub</string>
@@ -3785,10 +3785,10 @@
     <string name="import_multiling_title">من لوحة مفاتيح Multiling O</string>
     <string name="import_name_label">الاسم</string>
     <string name="import_name_title">استيراد %1$s؟</string>
-    <string name="import_not_a_backup">هذا الملف ليس نسخة احتياطية من لوحة مفاتيح WM.</string>
-    <string name="import_not_a_plugin">هذا الملف ليس إضافة لـ WM Keyboard.</string>
-    <string name="import_not_a_settings_backup">هذا الملف ليس نسخة احتياطية لإعدادات لوحة مفاتيح WM.</string>
-    <string name="import_not_a_sticker_pack">هذا الملف ليس حزمة ملصقات لوحة مفاتيح WM.</string>
+    <string name="import_not_a_backup">هذا الملف ليس نسخة احتياطية من Afra Keyboard.</string>
+    <string name="import_not_a_plugin">هذا الملف ليس إضافة لـ Afra Keyboard.</string>
+    <string name="import_not_a_settings_backup">هذا الملف ليس نسخة احتياطية لإعدادات Afra Keyboard.</string>
+    <string name="import_not_a_sticker_pack">هذا الملف ليس حزمة ملصقات Afra Keyboard.</string>
     <string name="import_offline_app_language_body">يحتوي %1$s على نص التطبيق بلغة أخرى. يؤدي الاستيراد إلى تثبيته، حتى يتمكن التطبيق من عرض تلك اللغة.</string>
     <string name="import_offline_app_language_title">هل تريد تثبيت لغة واجهة؟</string>
     <string name="import_offline_body">يحتوي %1$s على ملفات تقوم لوحة المفاتيح بتنزيلها عادةً، مثل قوائم الكلمات أو أزواج الكلمات أو أسماء الرموز التعبيرية. يقوم الاستيراد بتثبيتها.</string>
@@ -3808,7 +3808,7 @@
     <string name="import_offline_rime_title">تثبيت مخططات RIME؟</string>
     <string name="import_offline_title">هل تريد تثبيت ملفات اللغة؟</string>
     <string name="import_open_editor_action">فتح المحرر</string>
-    <string name="import_plugin_default_description">إضافة لوحة مفاتيح WM.</string>
+    <string name="import_plugin_default_description">إضافة Afra Keyboard.</string>
     <string name="import_plugin_failed">لم يتمكن التطبيق من تثبيت تلك الإضافة.</string>
     <string name="import_plugin_install_title">تثبيت “%1$s”؟</string>
     <string name="import_plugin_installed">قام التطبيق بتثبيت %1$s. افتحه من أداة الإضافات.</string>
@@ -3858,11 +3858,11 @@
     <string name="import_signal_adding">جاري إضافة %1$d من %2$d</string>
     <string name="import_signal_author">بواسطة %1$s</string>
     <string name="import_signal_caption">لا يحتوي Signal على متجر ملصقات. يشارك شخص ما حزمة كرابط، ويحتوي الرابط على المفتاح الذي يفتح الملصقات. يحصل التطبيق على الحزمة من وحدة تخزين الملصقات في Signal. لا يستخدم التطبيق حساب Signal، ولا يعرف Signal من أنت. تصبح الحزمة التي تضيفها واحدة من حزمك الخاصة. تظل الملصقات من عمل الشخص الذي صنعها، لذا أضف فقط الحزم التي يمكنك استخدامها.</string>
-    <string name="import_signal_chooser_label">إضافة ملصقات إلى لوحة مفاتيح WM</string>
+    <string name="import_signal_chooser_label">إضافة ملصقات إلى Afra Keyboard</string>
     <string name="import_signal_downloading">جاري تنزيل %1$d من %2$d</string>
     <string name="import_signal_error_bad_key">المفتاح الموجود في هذا الرابط لا يفتح الحزمة. اطلب الرابط مرة أخرى.</string>
     <string name="import_signal_error_not_found">Signal لا يحتوي على حزمة بهذا الرابط. ربما تم إزالة الحزمة أو أن الرابط غير مكتمل.</string>
-    <string name="import_signal_gallery_subtitle">يفتح معرض المجتمع في متصفحك. اضغط على \"إضافة إلى Signal\" في الحزمة الموجودة هناك، ثم اختر لوحة مفاتيح WM.</string>
+    <string name="import_signal_gallery_subtitle">يفتح معرض المجتمع في متصفحك. اضغط على \"إضافة إلى Signal\" في الحزمة الموجودة هناك، ثم اختر Afra Keyboard.</string>
     <string name="import_signal_gallery_title">البحث عن حزم على signalstickers.org</string>
     <string name="import_signal_link_body">الصق رابط الحزمة. يبدأ رابط الحزمة بـ signal.art/addstickers. سيعرض التطبيق الحزمة قبل إضافتها.</string>
     <string name="import_signal_link_error">هذا ليس رابطاً لحزمة ملصقات Signal.</string>
@@ -4070,8 +4070,8 @@
     <string name="import_telegram_bot_section_title">البوت الخاص بك</string>
     <string name="import_telegram_botfather_subtitle">يفتح @BotFather في تليجرام أو في متصفحك</string>
     <string name="import_telegram_botfather_title">اصنع بوت باستخدام @BotFather</string>
-    <string name="import_telegram_caption">يوفر تيليجرام مجموعات الملصقات الخاصة به للتطبيقات الأخرى فقط من خلال بوت. البوت هو حساب تيليجرام مجاني للبرامج، ويمكنك إنشاؤه في دقيقة واحدة. تستخدم لوحة مفاتيح WM البوت الخاص بك للحصول على مجموعة. هي لا تستخدم حساب تيليجرام الخاص بك، ولا تقوم بأي شيء آخر مع البوت. تصبح الملصقات المتحركة وملصقات الفيديو ملصقات متحركة يمكنك إرسالها في كل تطبيق. تصبح المجموعة التي تضيفها واحدة من حزمك الخاصة. تظل الملصقات من عمل الشخص الذي صنعها، لذا أضف فقط المجموعات التي يُسمح لك باستخدامها.</string>
-    <string name="import_telegram_chooser_label">إضافة ملصقات إلى لوحة مفاتيح WM</string>
+    <string name="import_telegram_caption">يوفر تيليجرام مجموعات الملصقات الخاصة به للتطبيقات الأخرى فقط من خلال بوت. البوت هو حساب تيليجرام مجاني للبرامج، ويمكنك إنشاؤه في دقيقة واحدة. تستخدم Afra Keyboard البوت الخاص بك للحصول على مجموعة. هي لا تستخدم حساب تيليجرام الخاص بك، ولا تقوم بأي شيء آخر مع البوت. تصبح الملصقات المتحركة وملصقات الفيديو ملصقات متحركة يمكنك إرسالها في كل تطبيق. تصبح المجموعة التي تضيفها واحدة من حزمك الخاصة. تظل الملصقات من عمل الشخص الذي صنعها، لذا أضف فقط المجموعات التي يُسمح لك باستخدامها.</string>
+    <string name="import_telegram_chooser_label">إضافة ملصقات إلى Afra Keyboard</string>
     <string name="import_telegram_downloading">جاري التنزيل %1$d من %2$d</string>
     <string name="import_telegram_error_bad_token">لا يقبل Telegram رمز البوت الخاص بك. انسخه مرة أخرى من @BotFather.</string>
     <string name="import_telegram_error_no_token">أضف رمز البوت الخاص بك أولاً. تخبرك شاشة مجموعات ملصقات تيليجرام بكيفية الحصول على واحد.</string>
@@ -4101,7 +4101,7 @@
     <string name="import_unreadable_body">الملف غير متاح. ربما تم نقله أو حذفه، أو أن التطبيق الذي شاركه أوقف الوصول إليه.</string>
     <string name="import_unreadable_title">لا يمكن للتطبيق فتح هذا الملف</string>
     <string name="import_unrecognized_body">لا يمكن للوحة المفاتيح قراءة هذا الملف. إنه ليس سمة أو تخطيطاً أو حزمة مقتطفات أو حزمة ملصقات أو حزمة أيقونات أو إضافة أو نسخة احتياطية.</string>
-    <string name="import_unrecognized_title">ليس ملف لوحة مفاتيح WM</string>
+    <string name="import_unrecognized_title">ليس ملف Afra Keyboard</string>
     <string name="import_vocab_body">تمت إضافة \"%1$s\" إلى حزم المفردات الخاصة بك. ستحصل كلماتها على بطاقات وتنبيهات وبطاقات تعليمية.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">تم استيراد %d كلمة.</item>
@@ -4225,7 +4225,7 @@
     <string name="kdeconnect_clipboard_send_info">لا يتم إرسال كلمات المرور والرموز تلقائيًا أبدًا. لا يتم إرسال أي شيء من حقل كلمة المرور، أو أثناء إيقاف الحافظة مؤقتًا في وضع التصفح المتخفي. لا يزال بإمكان علامة التبويب \"إرسال\" إرسال الحافظة عندما تطلب ذلك.</string>
     <string name="kdeconnect_clipboard_send_subtitle">النص المنسوخ هنا جاهز للصق هناك</string>
     <string name="kdeconnect_clipboard_send_title">إرسال حافظة هذا الهاتف</string>
-    <string name="kdeconnect_codes_info">عند وصول رمز في إشعار، يرسل الهاتف الرمز وحده إلى الكمبيوتر المقترن، وليس الرسالة التي جاء فيها. توفر لوحة مفاتيح WM على الكمبيوتر الرمز فوق المؤشر، ويعرضه سطح مكتب KDE Connect كإشعار. يبقى كل شيء على شبكتك المحلية. يتطلب هذا تفعيل \"الرموز من الإشعارات\" ضمن \"الكتابة\"، لأن هذا هو ما يقرأ الإشعارات.</string>
+    <string name="kdeconnect_codes_info">عند وصول رمز في إشعار، يرسل الهاتف الرمز وحده إلى الكمبيوتر المقترن، وليس الرسالة التي جاء فيها. توفر Afra Keyboard على الكمبيوتر الرمز فوق المؤشر، ويعرضه سطح مكتب KDE Connect كإشعار. يبقى كل شيء على شبكتك المحلية. يتطلب هذا تفعيل \"الرموز من الإشعارات\" ضمن \"الكتابة\"، لأن هذا هو ما يقرأ الإشعارات.</string>
     <string name="kdeconnect_codes_subtitle">يتم عرض رمز التحقق الذي يصل إلى هنا على الكمبيوتر أيضًا</string>
     <string name="kdeconnect_codes_title">إرسال رموز الاستخدام لمرة واحدة</string>
     <string name="kdeconnect_device_battery">تقرير البطارية</string>
@@ -4241,7 +4241,7 @@
     <string name="kdeconnect_devices_nearby">بالقرب</string>
     <string name="kdeconnect_devices_nearby_empty">جاري البحث… افتح KDE Connect على الكمبيوتر</string>
     <string name="kdeconnect_devices_off">شغّل KDE Connect للبحث عن أجهزة الكمبيوتر</string>
-    <string name="kdeconnect_devices_pair_code_info">يعرض جهاز كمبيوتر مثبت عليه WMK Desktop رمز اقتران ضمن النسخ الاحتياطي والاستعادة › مزامنة الأجهزة › إقران هاتف. وجّه كاميرا هذا الهاتف نحو الرمز وافتح الرابط: سيتم فتح لوحة مفاتيح WM هنا والاقتران دون الحاجة إلى مقارنة أي رموز.</string>
+    <string name="kdeconnect_devices_pair_code_info">يعرض جهاز كمبيوتر مثبت عليه WMK Desktop رمز اقتران ضمن النسخ الاحتياطي والاستعادة › مزامنة الأجهزة › إقران هاتف. وجّه كاميرا هذا الهاتف نحو الرمز وافتح الرابط: سيتم فتح Afra Keyboard هنا والاقتران دون الحاجة إلى مقارنة أي رموز.</string>
     <string name="kdeconnect_devices_paired">مقترن</string>
     <string name="kdeconnect_devices_screen_subtitle">أجهزة الكمبيوتر المقترنة، والأجهزة القريبة</string>
     <string name="kdeconnect_devices_subtitle">%1$d مقترن</string>
@@ -4304,7 +4304,7 @@
     <string name="kdeconnect_pipeline_info">إيقاف: ما يرسله الكمبيوتر يُكتب تماماً كما هو. تشغيل: لوحة مفاتيح لاتينية على المكتب تكتب البنغالية عبر Avro، ويتم تطبيق الاقتراحات والتصحيح التلقائي.</string>
     <string name="kdeconnect_pipeline_subtitle">تشغيل مفاتيحها من خلال تخطيط لوحة المفاتيح هذه، مثل لوحة مفاتيح فعلية</string>
     <string name="kdeconnect_pipeline_title">استخدام لغة لوحة المفاتيح</string>
-    <string name="kdeconnect_receive_files_subtitle">تم الحفظ في التنزيلات، في لوحة مفاتيح WM، وإضافته إلى سجل الحافظة</string>
+    <string name="kdeconnect_receive_files_subtitle">تم الحفظ في التنزيلات، في Afra Keyboard، وإضافته إلى سجل الحافظة</string>
     <string name="kdeconnect_receive_files_title">استلام الملفات</string>
     <string name="kdeconnect_refresh">تحديث</string>
     <string name="kdeconnect_remote_typing_subtitle">لوحة مفاتيحه تكتب في الحقل، بينما هذه اللوحة معروضة والهاتف غير مقفل</string>
@@ -4315,7 +4315,7 @@
     <string name="kdeconnect_share_connecting">جاري البحث عن الكمبيوتر الخاص بك…</string>
     <string name="kdeconnect_share_label">إرسال إلى الكمبيوتر</string>
     <string name="kdeconnect_share_none">لا يمكن الوصول إلى أي حاسوب مقترن</string>
-    <string name="kdeconnect_share_off">KDE Connect معطل في لوحة مفاتيح WM</string>
+    <string name="kdeconnect_share_off">KDE Connect معطل في Afra Keyboard</string>
     <string name="kdeconnect_share_sending">جاري الإرسال إلى %1$s...</string>
     <string name="kdeconnect_share_sent">تم الإرسال إلى %1$s</string>
     <string name="kdeconnect_share_sheet_subtitle">يمكن للتطبيقات الأخرى المشاركة مع الكمبيوتر. يظهر فقط بمجرد إقران كمبيوتر</string>
@@ -4591,7 +4591,7 @@
     <string name="langemoji_emoji_added_import_none">لا يوجد شيء لإضافته. لوحة المفاتيح تحتوي بالفعل على كل الرموز التعبيرية الموجودة في هذا الملف.</string>
     <string name="langemoji_emoji_added_import_subtitle">إضافة كل رمز تعبيري غير موجود في لوحة المفاتيح بعد، من القائمة الموجودة في unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">استيراد emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">يضيف كل إصدار Unicode رموز تعبيرية جديدة. حتى يتضمن تحديث لوحة مفاتيح WM هذه الرموز، يمكنك إضافتها هنا. يظهر الرمز التعبيري المضاف في نهاية علامة التبويب الخاصة به في لوحة الرموز التعبيرية. يمكنك البحث عنه باسمه والكلمات الرئيسية، وجعله مفضلاً، وسيظهر في الأخيرة. عندما يتضمن التحديث الرمز التعبيري، سيشير صفه هنا إلى ذلك ويمكنك حذفه. تذهب الرموز التعبيرية المضافة إلى نسخك الاحتياطية وتتم مزامنتها مع إعداداتك.</string>
+    <string name="langemoji_emoji_added_info">يضيف كل إصدار Unicode رموز تعبيرية جديدة. حتى يتضمن تحديث Afra Keyboard هذه الرموز، يمكنك إضافتها هنا. يظهر الرمز التعبيري المضاف في نهاية علامة التبويب الخاصة به في لوحة الرموز التعبيرية. يمكنك البحث عنه باسمه والكلمات الرئيسية، وجعله مفضلاً، وسيظهر في الأخيرة. عندما يتضمن التحديث الرمز التعبيري، سيشير صفه هنا إلى ذلك ويمكنك حذفه. تذهب الرموز التعبيرية المضافة إلى نسخك الاحتياطية وتتم مزامنتها مع إعداداتك.</string>
     <string name="langemoji_emoji_added_keywords_hint">افصل بينها بفواصل. يعثر البحث على الرموز التعبيرية باسمها وبهذه الكلمات.</string>
     <string name="langemoji_emoji_added_keywords_label">الكلمات المفتاحية</string>
     <string name="langemoji_emoji_added_list_title">الرموز التعبيرية التي أضفتها</string>
@@ -4694,7 +4694,7 @@
     <string name="langemoji_emoji_grid_size_info">تتناسب لوحة الرموز التعبيرية مع عدد الأعمدة الذي يسمح به عرضها، ويكون كل خلية بهذا العرض كحد أدنى. الحجم الأصغر يضع المزيد من الرموز التعبيرية على شاشة واحدة. الحجم الأكبر يوزعها، مما يسهل الضغط على كل منها. عندما يحتاج حجم الرموز التعبيرية أدناه إلى مساحة أكبر من هذه، تتوسع الخلايا لتناسبها.</string>
     <string name="langemoji_emoji_grid_size_subtitle">الحد الأدنى لعرض كل خلية في شبكة الرموز التعبيرية. الحجم الأصغر يتسع لأعمدة أكثر</string>
     <string name="langemoji_emoji_grid_size_title">حجم الشبكة</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">تحتوي الأجهزة القديمة وبعض العلامات التجارية على خط رموز تعبيرية أقدم من أحدث الرموز التعبيرية. تظهر تلك الرموز التعبيرية بعد ذلك كمربع فارغ. يخفي هذا الإعداد كل رمز تعبيري لا يمكن لخط الرموز التعبيرية في جهازك رسمه. لرؤيتها جميعاً، اضبط خط الرموز التعبيرية أعلاه على \"Google\" (Noto Color Emoji). يمكنك أيضاً تثبيت خط رموز تعبيرية كامل من الإضافات، مثل Twemoji أو OpenMoji. لا تمتلك لوحة مفاتيح WM خط رموز تعبيرية خاص بها، بل تستخدم الخط الذي تختاره هنا.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">تحتوي الأجهزة القديمة وبعض العلامات التجارية على خط رموز تعبيرية أقدم من أحدث الرموز التعبيرية. تظهر تلك الرموز التعبيرية بعد ذلك كمربع فارغ. يخفي هذا الإعداد كل رمز تعبيري لا يمكن لخط الرموز التعبيرية في جهازك رسمه. لرؤيتها جميعاً، اضبط خط الرموز التعبيرية أعلاه على \"Google\" (Noto Color Emoji). يمكنك أيضاً تثبيت خط رموز تعبيرية كامل من الإضافات، مثل Twemoji أو OpenMoji. لا تمتلك Afra Keyboard خط رموز تعبيرية خاص بها، بل تستخدم الخط الذي تختاره هنا.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">الخط الذي اخترته أعلاه يغطي فقط الرموز التعبيرية التي تم إنشاؤه بها. عادةً ما يحتوي الإصدار الأحدث فقط على أحدث الرموز التعبيرية. لا تخفي لوحة المفاتيح تلك الرموز التعبيرية. بل ترسم كل رمز بخط الرموز التعبيرية الخاص بجهازك، لذا ستظل تراه، ولكن بنمط آخر.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">تخطي الرموز التعبيرية التي تظهر كمربع فارغ في اللوحة، والبحث، والاقتراحات</string>
     <string name="langemoji_emoji_hide_unrenderable_title">إخفاء الإيموجي الذي لا يمكن لجهازك عرضه</string>
@@ -4872,7 +4872,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">إضافة لغة</string>
     <string name="langemoji_lang_app_name_first_info">يضع هذا اسم التطبيق أمام اللغة في تسمية المُبدّل. يقرر أندرويد كيفية تنسيق التسمية واسم التطبيق، مثل أيهما يكون غامقاً أو رمادياً. يغير هذا الإعداد نص التسمية فقط، وليس ذلك التنسيق.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">التسمية تقرأ \"لوحة مفاتيح WM · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">التسمية تقرأ \"Afra Keyboard · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">إظهار اسم التطبيق أولاً</string>
     <string name="langemoji_lang_app_rule_add">تعيين لغة لتطبيق</string>
     <string name="langemoji_lang_app_rule_info">اختر تطبيقاً واللغة التي يجب أن يفتح بها، أو تذكر الأخيرة. تتفوق القاعدة على تذكر اللغة لكل تطبيق لهذا التطبيق. لا يزال بإکمانك تغيير اللغة أثناء الكتابة هناك، وتُطبق القاعدة مرة أخرى في المرة القادمة التي تعود فيها من تطبيق آخر.</string>
@@ -4901,7 +4901,7 @@
     <string name="langemoji_lang_keymaps_title">تخطيطات المفاتيح</string>
     <string name="langemoji_lang_metered_subtitle">تأكيد تنزيلات اللغة عندما لا تكون متصلاً بشبكة Wi-Fi</string>
     <string name="langemoji_lang_metered_title">اسأل قبل التنزيل عبر بيانات الهاتف</string>
-    <string name="langemoji_lang_os_switcher_info">تقوم لوحة المفاتيح بتسجيل كل تخطيط تقوم بتفعيله كنوع فرعي لطريقة إدخال Android. ثم تقوم قائمة \"اختيار طريقة الإدخال\" في النظام بإدراجها، ويمكنك التبديل بينها هناك. قم بإيقاف هذا الخيار لإبقاء تبديل اللغة داخل لوحة المفاتيح فقط، باستخدام مفتاح 🌐، أو التمرير على شريط المسافة، أو أداة الاختيار. في هذه الحالة، لا تقدم لوحة المفاتيح أي أنواع فرعية للنظام، وتظهر القائمة باسم \"WM Keyboard\" بدلاً من اسم لغة واحدة. تسجيل لغة وجعلها قابلة للتبديل هما أمران مختلفان. يعرض Android فقط اللغات التي يتم تفعيلها. حتى ذلك الحين، يختار Android اللغات بنفسه من لغات جهازك، وعادة ما يختار لغة واحدة. في Android 14 والإصدارات الأحدث، تقوم لوحة المفاتيح بتفعيلها جميعاً لك. في الإصدارات الأقدم، اخترها يدوياً في إعدادات النظام باستخدام الصف أدناه.</string>
+    <string name="langemoji_lang_os_switcher_info">تقوم لوحة المفاتيح بتسجيل كل تخطيط تقوم بتفعيله كنوع فرعي لطريقة إدخال Android. ثم تقوم قائمة \"اختيار طريقة الإدخال\" في النظام بإدراجها، ويمكنك التبديل بينها هناك. قم بإيقاف هذا الخيار لإبقاء تبديل اللغة داخل لوحة المفاتيح فقط، باستخدام مفتاح 🌐، أو التمرير على شريط المسافة، أو أداة الاختيار. في هذه الحالة، لا تقدم لوحة المفاتيح أي أنواع فرعية للنظام، وتظهر القائمة باسم \"Afra Keyboard\" بدلاً من اسم لغة واحدة. تسجيل لغة وجعلها قابلة للتبديل هما أمران مختلفان. يعرض Android فقط اللغات التي يتم تفعيلها. حتى ذلك الحين، يختار Android اللغات بنفسه من لغات جهازك، وعادة ما يختار لغة واحدة. في Android 14 والإصدارات الأحدث، تقوم لوحة المفاتيح بتفعيلها جميعاً لك. في الإصدارات الأقدم، اخترها يدوياً في إعدادات النظام باستخدام الصف أدناه.</string>
     <string name="langemoji_lang_os_switcher_subtitle">إضافة كل لغة إلى مبدل طرق الإدخال في النظام</string>
     <string name="langemoji_lang_os_switcher_title">إدراج اللغات في مبدل Android</string>
     <string name="langemoji_lang_per_app_title">لغة لكل تطبيق</string>
@@ -5287,7 +5287,7 @@
     <string name="languages_phonetic_english_switch_title">التبديل في شريط الاقتراحات</string>
     <string name="languages_phonetic_english_title">اكتب الكلمات الإنجليزية كما هي بالإنجليزية</string>
     <string name="languages_phonetic_guide_action">فتح الدليل</string>
-    <string name="languages_phonetic_guide_subtitle">كل قاعدة مع أمثلة، على موقع WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">كل قاعدة مع أمثلة، على موقع Afra Keyboard</string>
     <string name="languages_phonetic_guide_title">الدليل الكامل</string>
     <string name="languages_phonetic_siblings_info">تعتمد الكتابة بالحروف اللاتينية على التقريب الصوتي، لذا عند الضغط على مسافة قد تستبدل لوحة المفاتيح ما كتبته بكلمة من القاموس لها نفس النطق. مثلاً تصبح asi كلمة আছি، وهي الكلمة التي يقصدها المستخدم عادةً. يحدث هذا حتى مع إيقاف التصحيح التلقائي، لأنه جزء من كيفية كتابة %1$s. يمكنك إيقاف هذا الخيار للحصول دائماً على الأحرف التي تمليها قواعد الكتابة بدقة. ستظل كلمات القاموس تظهر في شريط الاقتراحات، مما يتيح لك اختيار أي منها. الإملاءات المعروفة لها إعداد خاص بها أعلاه.</string>
     <string name="languages_phonetic_siblings_row_subtitle">اكتب asi للحصول على আছি بدلاً من আসি</string>
@@ -5473,7 +5473,7 @@
     <string name="languages_zawgyi_allowed_subtitle">زر Zawgyi في تخطيطات اللغة البورمية يكتب النص لخطوط Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">السماح بمخرجات Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">الهاتف الذي تم إعداده لـ Zawgyi يحتوي على خط Zawgyi بدلاً من خط ميانمار الخاص به، وهذا الخط يعرض أحرف Unicode بترتيب خاطئ. مفاتيح لوحة المفاتيح والاقتراحات هي Unicode، لذا على مثل هذا الهاتف قد تبدو مكسورة. عند تفعيل هذا الخيار، ترسم لوحة المفاتيح اللغة البورمية بنسختها الخاصة من Noto Sans Myanmar، وهو خط Unicode، بغض النظر عن الخط الذي يستخدمه الهاتف. يتم تنزيل الخط مرة واحدة من مستودع بيانات WM Keyboard (195 كيلوبايت) في المرة الأولى التي تحتاج فيها المفاتيح إليه. سيظل خط ميانمار الذي اخترته تحت \"المظهر\" هو الأولوية.</string>
+    <string name="languages_zawgyi_key_font_info">الهاتف الذي تم إعداده لـ Zawgyi يحتوي على خط Zawgyi بدلاً من خط ميانمار الخاص به، وهذا الخط يعرض أحرف Unicode بترتيب خاطئ. مفاتيح لوحة المفاتيح والاقتراحات هي Unicode، لذا على مثل هذا الهاتف قد تبدو مكسورة. عند تفعيل هذا الخيار، ترسم لوحة المفاتيح اللغة البورمية بنسختها الخاصة من Noto Sans Myanmar، وهو خط Unicode، بغض النظر عن الخط الذي يستخدمه الهاتف. يتم تنزيل الخط مرة واحدة من مستودع بيانات Afra Keyboard (195 كيلوبايت) في المرة الأولى التي تحتاج فيها المفاتيح إليه. سيظل خط ميانمار الذي اخترته تحت \"المظهر\" هو الأولوية.</string>
     <string name="languages_zawgyi_key_font_subtitle">ارسم مفاتيح اللغة البورمية بخط Noto Sans Myanmar، للهواتف التي تستخدم خط Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">خط مفتاح Unicode</string>
     <string name="launcherappicons_caption">انقر على تطبيق لاختيار أيقونة أخرى له من أي حزمة مثبتة. تأتي أيقونات الحزمة نفسها أولاً.</string>
@@ -5912,7 +5912,7 @@
     <string name="layout_editor_import_done_on_message">تم استيراد %1$s وتفعيله. اسحب شريط المسافة أو اضغط مطولاً على مفتاح الكرة الأرضية للتبديل إليه.</string>
     <string name="layout_editor_import_subtitle">يفتح ملف .wmlayout.json قام شخص ما بمشاركته</string>
     <string name="layout_editor_import_title">استيراد تخطيط</string>
-    <string name="layout_editor_import_wrong_file_error">هذا الملف ليس تخطيط لوحة مفاتيح WM.</string>
+    <string name="layout_editor_import_wrong_file_error">هذا الملف ليس تخطيط Afra Keyboard.</string>
     <string name="layout_editor_inherited_layer_caption">هذه هي الشبكة المدمجة لطبقة %1$s. إذا قمت بتغيير أي شيء هنا، فسيحصل هذا التخطيط على نسخته الخاصة منه.</string>
     <string name="layout_editor_insert_key_action">إضافة مفتاح بعد</string>
     <string name="layout_editor_json_applied_title">تم التطبيق، مع إجراء تغييرات</string>
@@ -6361,8 +6361,8 @@
     <string name="link_update_available_versioned">الإصدار %1$s موجود على %2$s. قم بالتحديث، ثم افتح الرابط مرة أخرى.</string>
     <string name="link_update_check_failed">فشل التحقق من وجود إصدار أحدث.</string>
     <string name="link_update_checking">جاري البحث عن إصدار أحدث...</string>
-    <string name="link_update_lead_row">يفتح هذا الرابط إعداداً لا تملكه لوحة مفاتيح WM %1$s.</string>
-    <string name="link_update_lead_screen">يفتح هذا الرابط شاشة لا تتوفر في لوحة مفاتيح WM %1$s.</string>
+    <string name="link_update_lead_row">يفتح هذا الرابط إعداداً لا تملكه Afra Keyboard %1$s.</string>
+    <string name="link_update_lead_screen">يفتح هذا الرابط شاشة لا تتوفر في Afra Keyboard %1$s.</string>
     <string name="link_update_missing_body">يشير الرابط إلى أن الإصدار %1$s يحتوي عليها، لذا فإن التحديث لا يفيد. قد يحتوي الرابط على خطأ، أو ربما تم نقل الإعداد أو إزالته.</string>
     <string name="link_update_no_updater">لا يمكن لهذه النسخة من التطبيق التحقق من وجود تحديثات. ابحث عن إصدار أحدث من المكان الذي حصلت فيه على التطبيق، أو في الإصدارات على GitHub.</string>
     <string name="link_update_no_updater_versioned">لا يمكن لهذه النسخة من التطبيق التحقق من وجود تحديثات. احصل على الإصدار %1$s أو أحدث من المكان الذي حصلت فيه على التطبيق، أو من الإصدارات على GitHub.</string>
@@ -6397,7 +6397,7 @@
     <string name="location_lookup_address_info">ترسل لوحة المفاتيح النقطة، بالدقة التي اخترتها، إلى خادم العناوين مرة واحدة لكل مشاركة. الخادم الافتراضي هو Nominatim من OpenStreetMap. عند الإيقاف، لا يغادر أي شيء يتعلق بموقعك الهاتف حتى ترسل النص بنفسك.</string>
     <string name="location_lookup_address_subtitle">إظهار الشارع والمدينة، وليس الأرقام فقط</string>
     <string name="location_lookup_address_title">البحث عن العنوان</string>
-    <string name="location_map_link_card">صفحة لوحة مفاتيح WM تحتوي على زر لكل خريطة</string>
+    <string name="location_map_link_card">صفحة Afra Keyboard تحتوي على زر لكل خريطة</string>
     <string name="location_map_link_geo">رابط geo:، يفتح تطبيق الخرائط الخاص بالقارئ</string>
     <string name="location_map_link_subtitle">الخريطة التي يفتحها الرابط المشترك</string>
     <string name="location_map_link_title">رابط الخريطة</string>
@@ -6448,14 +6448,14 @@
     <string name="lookup_play_desc">قل %1$s</string>
     <string name="lookup_screen_off">قم بتشغيل قراءة الشاشة للبحث عن الكلمات على الشاشة</string>
     <string name="lookup_settings_anki_auto">تلقائي</string>
-    <string name="lookup_settings_anki_auto_desc">مباشرة إلى المجموعة عندما يسمح AnkiDroid للوحة مفاتيح WM بالإضافة إليها، وإلا فسيتم استخدام محرر AnkiDroid مع ملء البيانات</string>
+    <string name="lookup_settings_anki_auto_desc">مباشرة إلى المجموعة عندما يسمح AnkiDroid لAfra Keyboard بالإضافة إليها، وإلا فسيتم استخدام محرر AnkiDroid مع ملء البيانات</string>
     <string name="lookup_settings_anki_direct">مباشرة إلى المجموعة</string>
-    <string name="lookup_settings_anki_direct_desc">مباشرة إلى المجموعة. في المرة الأولى، تطلب لوحة مفاتيح WM إذن AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">مباشرة إلى المجموعة. في المرة الأولى، تطلب Afra Keyboard إذن AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">محرر AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">يفتح محرر الملاحظات في AnkiDroid، مملوءاً بالبيانات، وتقوم بحفظ الملاحظة هناك. لا يحتاج إلى إذن.</string>
     <string name="lookup_settings_anki_subtitle">كيفية إرسال كلمة إلى AnkiDroid</string>
     <string name="lookup_settings_anki_title">إضافة إلى Anki</string>
-    <string name="lookup_settings_deck_hint">يتم إنشاؤه عند الاستخدام الأول. يتم أيضاً إنشاء نوع ملاحظة باسم WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">يتم إنشاؤه عند الاستخدام الأول. يتم أيضاً إنشاء نوع ملاحظة باسم Afra Keyboard Look-up.</string>
     <string name="lookup_settings_deck_title">مجموعة AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">ابتائي. احصل على مفتاح من api.forvo.com لإضافة أصوات Forvo. لا يتم إدراڬه أبدًا في النسخة الاحتياطية.</string>
     <string name="lookup_settings_forvo_title">مفتاح واجهة برمجة تطبيقات Forvo</string>
@@ -6475,7 +6475,7 @@
     <string name="lookup_settings_tap_title">اضغط على كلمة على الشاشة</string>
     <string name="lookup_translations">الترجمات</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">عناصر تحكم الوسائط للوحة مفاتيح WM</string>
+    <string name="media_listener_label">عناصر تحكم الوسائط لAfra Keyboard</string>
     <string name="models_cancel_download_desc">إلغاء التنزيل</string>
     <string name="models_catalog_hide_desc">إخفاء قائمة النماذج</string>
     <string name="models_catalog_show_desc">عرض قائمة النماذج</string>
@@ -6807,7 +6807,7 @@
     <string name="musicapps_off_body">هذه العلامات لا تفعل شيئاً حتى يتم تشغيل أداة الوسائط وضبطها لتثبيت نفسها أثناء تشغيل الموسيقى.</string>
     <string name="musicapps_other_group">تطبيقات أخرى</string>
     <string name="musicapps_players_group">المشغلات</string>
-    <string name="musicapps_reset_subtitle">يعيد ضبط علامات لوحة مفاتيح WM للمشغلات عند تثبيت جديد</string>
+    <string name="musicapps_reset_subtitle">يعيد ضبط علامات Afra Keyboard للمشغلات عند تثبيت جديد</string>
     <string name="musicapps_reset_title">إعادة التعيين إلى القائمة الأصلية</string>
     <string name="musicapps_search_empty">لا يوجد تطبيق مثبت يطابق ذلك.</string>
     <string name="musicapps_search_hint">البحث في التطبيقات المثبتة</string>
@@ -7243,7 +7243,7 @@
     </plurals>
     <string name="offline_import_action">استيراد</string>
     <string name="offline_import_avro_done">قاموس Avro لسطح المكتب، لقائمة مرشحي البنغالية</string>
-    <string name="offline_import_bergamot_browser_note">تؤدي هذه الروابط إلى نسخة WM Keyboard من ملفات موزيلا على GitHub، والتي تفتح في أي متصفح.</string>
+    <string name="offline_import_bergamot_browser_note">تؤدي هذه الروابط إلى نسخة Afra Keyboard من ملفات موزيلا على GitHub، والتي تفتح في أي متصفح.</string>
     <string name="offline_import_bergamot_subtitle">ثلاثة أو أربعة ملفات اتجاه يتم جلبها على جهاز آخر، دفعة واحدة</string>
     <string name="offline_import_bergamot_waiting">تم الاحتفاظ به من أجل %1$s. ما زال بحاجة إلى ملفاته الأخرى أو مكتبة ترجمات فايرفوكس</string>
     <string name="offline_import_busy">هناك عملية تنزيل لنفس العنصر قيد التشغيل. حاول مرة أخرى بمجرد انتهائها.</string>
@@ -7418,7 +7418,7 @@
     <string name="onboarding_persona_title">اجعلها خاصة بك</string>
     <string name="onboarding_recommended_badge">موصى به</string>
     <string name="onboarding_restore_action">استعادة نسخة احتياطية</string>
-    <string name="onboarding_restore_info">هل تنتقل من هاتف أو لوحة مفاتيح أخرى؟ النسخة الاحتياطية من WM Keyboard أو HeliBoard أو LeanType أو FUTO Keyboard أو FlorisBoard أو CleverKeys أو AnySoftKeyboard تقوم بإعداد كل شيء، ويتخطى التطبيق الأسئلة.</string>
+    <string name="onboarding_restore_info">هل تنتقل من هاتف أو لوحة مفاتيح أخرى؟ النسخة الاحتياطية من Afra Keyboard أو HeliBoard أو LeanType أو FUTO Keyboard أو FlorisBoard أو CleverKeys أو AnySoftKeyboard تقوم بإعداد كل شيء، ويتخطى التطبيق الأسئلة.</string>
     <string name="onboarding_restored_info">تمت استعادة نسختك الاحتياطية. قم بتشغيل لوحة المفاتيح أعلاه، ثم اضغط على إنهاء.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">تمريرة سريعة تحرك المؤشر. اضغط مع الاستمرار، ثم مرر لتغيير اللغة</string>
     <string name="onboarding_spacebar_cursor_language_title">المؤشر واللغة</string>
@@ -7453,9 +7453,9 @@
     <string name="onboarding_try_title">جرب لوحة المفاتيح الخاصة بك</string>
     <string name="onboarding_weather_fahrenheit_subtitle">أوقف هذا الخيار لرؤية درجة الحرارة بالدرجة المئوية</string>
     <string name="onboarding_weather_fahrenheit_title">فهرنهايت</string>
-    <string name="onboarding_welcome_required">قم بتشغيل لوحة مفاتيح WM وحددها للمتابعة. اضغط على تخطي في أعلى الشاشة لإعدادها لاحقاً.</string>
+    <string name="onboarding_welcome_required">قم بتشغيل Afra Keyboard وحددها للمتابعة. اضغط على تخطي في أعلى الشاشة لإعدادها لاحقاً.</string>
     <string name="onboarding_welcome_subtitle">خطوتان وستبدأ في الكتابة.</string>
-    <string name="onboarding_welcome_title">مرحباً بك في لوحة مفاتيح WM</string>
+    <string name="onboarding_welcome_title">مرحباً بك في Afra Keyboard</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">ضغط تحميل الصوت</string>
     <string name="panel_layout_editor_caption">اضغط على خلية لتغييرها. تحتوي خلايا المكونات على الأجزاء النشطة من اللوحة. الصفوف التي تحتوي على مكون تشترك في الارتفاع الذي تتركه صفوف المفاتيح.</string>
@@ -7530,7 +7530,7 @@
     <string name="paperless_url_title">عنوان الخادم</string>
     <string name="paperless_wifi_only_subtitle">تنتظر عمليات الفحص شبكة غير محدودة السعة</string>
     <string name="paperless_wifi_only_title">التحميل عبر شبكة واي فاي فقط</string>
-    <string name="passthrough_service_label">إيماءات لوحة مفاتيح WM</string>
+    <string name="passthrough_service_label">إيماءات Afra Keyboard</string>
     <string name="phoneformats_add_action">إضافة تنسيق</string>
     <string name="phoneformats_add_body">اكتب رقم هاتف تنسخه كثيراً. تنشئ لوحة المفاتيح تنسيقاً منه. يمكنك أيضاً كتابة تنسيق بنفسك: X هو أي رقم، ويجب أن يطابق الرقم الذي تكتبه.</string>
     <string name="phoneformats_add_title">إضافة تنسيق</string>
@@ -7912,7 +7912,7 @@
         <item quantity="one">استورد التطبيق %1$s مع أيقونة واحدة %2$d.</item>
         <item quantity="other">استورد التطبيق %1$s مع %2$d أيقونة.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">هذا الملف ليس حزمة أيقونات لوحة مفاتيح WM.</string>
+    <string name="plugins_icons_import_not_a_pack_error">هذا الملف ليس حزمة أيقونات Afra Keyboard.</string>
     <string name="plugins_icons_import_read_error">لم يتمكن التطبيق من قراءة ذلك الملف.</string>
     <string name="plugins_icons_import_repairs_intro">قام التطبيق بتغيير هذا أثناء الاستيراد:</string>
     <string name="plugins_icons_import_subtitle">يفتح ملف .wmicons قام شخص ما بمشاركته</string>
@@ -7952,7 +7952,7 @@
     <string name="plugins_icons_pack_active_desc">نشط</string>
     <string name="plugins_icons_pack_author_suffix">، بواسطة %1$s</string>
     <string name="plugins_icons_pack_builtin_name">أيقونات مدمجة</string>
-    <string name="plugins_icons_pack_builtin_supporting">رموز Material (مفرغة)، المجموعة التي تأتي مع لوحة مفاتيح WM</string>
+    <string name="plugins_icons_pack_builtin_supporting">رموز Material (مفرغة)، المجموعة التي تأتي مع Afra Keyboard</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">سيقوم التطبيق بحذف أيقونته %1$d من جهازك.</item>
         <item quantity="other">سيقوم التطبيق بحذف أيقوناته %1$d من جهازك.</item>
@@ -7994,7 +7994,7 @@
     <string name="plugins_icons_yours_empty">الصور التي تضيفها تبقى هنا. يمكنك إعادتها إلى أي أيقونة بنقرة واحدة.</string>
     <string name="plugins_install_actions_intro">يضيف هذه العناصر إلى الشريط الموجود فوق النص الذي تحدده:</string>
     <string name="plugins_install_confirm_title">تثبيت \"%1$s\"؟</string>
-    <string name="plugins_install_default_description">إضافة للوحة مفاتيح WM.</string>
+    <string name="plugins_install_default_description">إضافة لAfra Keyboard.</string>
     <string name="plugins_install_done_message">قام التطبيق بتثبيت %1$s.</string>
     <string name="plugins_install_failed_error">تعذر على التطبيق تثبيت تلك الإضافة.</string>
     <string name="plugins_install_file_subtitle">اختر ملف .wmplugin</string>
@@ -8011,7 +8011,7 @@
     <string name="plugins_log_title">السجل</string>
     <string name="plugins_module_title">الإضافات</string>
     <string name="plugins_new_since_update">أضاف التحديث الأخير: %1$s. وهي معطلة حتى تقوم بتشغيلها.</string>
-    <string name="plugins_not_a_plugin_error">هذا الملف ليس إضافة للوحة مفاتيح WM.</string>
+    <string name="plugins_not_a_plugin_error">هذا الملف ليس إضافة لAfra Keyboard.</string>
     <string name="plugins_parked_delete">حذف البيانات التي احتفظ بها %1$s</string>
     <string name="plugins_parked_delete_confirm_body">لا يمكن التراجع عن هذا الإجراء. سيؤدي تثبيت البرنامج المساعد مرة أخرى إلى فتحه فارغاً.</string>
     <string name="plugins_parked_delete_confirm_title">هل تريد حذف البيانات التي احتفظ بها %1$s؟</string>
@@ -8186,7 +8186,7 @@
     <string name="privacy_lock_use_pin">استخدام رمز PIN</string>
     <string name="privacy_native_downloads_confirm_action">تشغيل</string>
     <string name="privacy_native_downloads_confirm_title">هل تريد تنزيل ملفات لم يتحقق منها F-Droid؟</string>
-    <string name="privacy_native_downloads_info">يستبعد إصدار F-Droid هذا المكتبات الأصلية التي تدعم بعض الميزات، مثل الكتابة الصوتية دون اتصال وتدقيق القواعد. مع تفعيل هذا الإعداد، تقوم لوحة المفاتيح بتنزيل مكتبة في المرة الأولى التي تحتاج فيها ميزتها إليها، من مستودع بيانات WM Keyboard على GitHub. بتفعيل هذا، أنت تختار تجاوز فحوصات F-Droid: لم يقم F-Droid ببناء أو مراجعة هذه الملفات. قبل أن تستخدم لوحة المفاتيح ملفًا، تقارن الملف بمجموع اختباري مدمج في هذا التطبيق. يمكنك أيضًا استيراد الملفات بنفسك من الإعدادات › حول › التخزين.</string>
+    <string name="privacy_native_downloads_info">يستبعد إصدار F-Droid هذا المكتبات الأصلية التي تدعم بعض الميزات، مثل الكتابة الصوتية دون اتصال وتدقيق القواعد. مع تفعيل هذا الإعداد، تقوم لوحة المفاتيح بتنزيل مكتبة في المرة الأولى التي تحتاج فيها ميزتها إليها، من مستودع بيانات Afra Keyboard على GitHub. بتفعيل هذا، أنت تختار تجاوز فحوصات F-Droid: لم يقم F-Droid ببناء أو مراجعة هذه الملفات. قبل أن تستخدم لوحة المفاتيح ملفًا، تقارن الملف بمجموع اختباري مدمج في هذا التطبيق. يمكنك أيضًا استيراد الملفات بنفسك من الإعدادات › حول › التخزين.</string>
     <string name="privacy_native_downloads_title">تنزيل مكتبات الميزات</string>
     <string name="privacy_other_apps_group_title">تطبيقات أخرى</string>
     <string name="privacy_permissions_accessibility_subtitle">الحفاظ على إيماءات لوحة المفاتيح أثناء تشغيل TalkBack</string>
@@ -8252,7 +8252,7 @@
     <string name="privacy_permissions_vibrate_subtitle">ردود فعل لمسية عند الضغط على مفتاح</string>
     <string name="privacy_permissions_vibrate_title">الاهتزاز</string>
     <string name="privacy_qualcomm_licence_accept">قبول وتنزيل</string>
-    <string name="privacy_qualcomm_licence_dialog_body">لتشغيل الذكاء الاصطناعي على وحدة المعالجة العصبية (NPU)، تحتاج لوحة المفاتيح إلى وقت تشغيل QNN من Qualcomm لشريحة هاتفك (حوالي %1$s). تقوم لوحة المفاتيح بتنزيله من حزمة Qualcomm الخاصة على Maven Central، لذا تمنحك Qualcomm هذه الملفات بموجب ترخيص AI Stack الخاص بها، وليس WM Keyboard. ينص الترخيص على أنه يجب أن يكون عمرك 18 عاماً أو أكثر وأنك توافق على شروطه.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">لتشغيل الذكاء الاصطناعي على وحدة المعالجة العصبية (NPU)، تحتاج لوحة المفاتيح إلى وقت تشغيل QNN من Qualcomm لشريحة هاتفك (حوالي %1$s). تقوم لوحة المفاتيح بتنزيله من حزمة Qualcomm الخاصة على Maven Central، لذا تمنحك Qualcomm هذه الملفات بموجب ترخيص AI Stack الخاص بها، وليس Afra Keyboard. ينص الترخيص على أنه يجب أن يكون عمرك 18 عاماً أو أكثر وأنك توافق على شروطه.</string>
     <string name="privacy_qualcomm_licence_dialog_title">ترخيص Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">وقت تشغيل Qualcomm NPU</string>
     <string name="privacy_qualcomm_licence_view">عرض الترخيص</string>
@@ -9421,7 +9421,7 @@
         <item quantity="one">%1$d ملف، %2$s</item>
         <item quantity="other">%1$d ملفات، %2$s</item>
     </plurals>
-    <string name="send_share_label">إرسال باستخدام لوحة مفاتيح WM</string>
+    <string name="send_share_label">إرسال باستخدام Afra Keyboard</string>
     <string name="send_share_mode_link">رابط</string>
     <string name="send_share_mode_nearby">بالقرب</string>
     <string name="send_share_nearby_none">لا يوجد جهاز مقترن في النطاق. افتح أداة إرسال الملفات على لوحة المفاتيح لإقران جهاز.</string>
@@ -9431,9 +9431,9 @@
     <string name="send_share_sending">جاري الإرسال إلى %1$s</string>
     <string name="send_share_sent">تم الإرسال إلى %1$s</string>
     <string name="send_share_share">مشاركة</string>
-    <string name="send_share_sheet_subtitle">أرسل باستخدام لوحة مفاتيح WM، بجانب التطبيقات التي تشارك إليها.</string>
+    <string name="send_share_sheet_subtitle">أرسل باستخدام Afra Keyboard، بجانب التطبيقات التي تشارك إليها.</string>
     <string name="send_share_sheet_title">العرض في ورقات مشاركة التطبيقات الأخرى</string>
-    <string name="send_share_title">إرسال باستخدام لوحة مفاتيح WM</string>
+    <string name="send_share_title">إرسال باستخدام Afra Keyboard</string>
     <string name="send_share_to">إلى %1$s</string>
     <string name="send_share_unreadable">تعذر قراءة تلك الملفات.</string>
     <string name="send_share_upload">رفع</string>
@@ -9636,7 +9636,7 @@
     <string name="shell_debug_log_level_info_label">معلومات</string>
     <string name="shell_debug_log_level_warn_label">تحذير</string>
     <string name="shell_debug_log_line_copied_info">قام التطبيق بنسخ ذلك السطر.</string>
-    <string name="shell_debug_log_report_subject">تشخيصات لوحة مفاتيح WM</string>
+    <string name="shell_debug_log_report_subject">تشخيصات Afra Keyboard</string>
     <string name="shell_debug_log_report_title">تقرير</string>
     <string name="shell_debug_log_share_subtitle">أرسل التقرير إلى بريد إلكتروني، أو أداة تتبع المشكلات، أو تطبيق ملاحظات</string>
     <string name="shell_debug_log_share_title">مشاركة التشخيصات</string>
@@ -9699,7 +9699,7 @@
     <string name="speech_voices_missing_languages">لا يوجد صوت دون اتصال بالإنترنت لـ %1$s. يقرأها صوت الهاتف نفسه.</string>
     <string name="speech_voices_not_in_build">هذا الإصدار لا يحتوي على ONNX Runtime، لذا فإن الأصوات غير المتصلة بالإنترنت غير متاحة. سيقوم صوت الهاتف نفسه بالقراءة بصوت عالٍ.</string>
     <string name="speech_voices_offline_build_info">لا مجال لتحميل الأصوات في هذا الإصدار عن بعد. يستخدم القراءة المستردة صوت النص-إلى-كلام الخاص بالهاتف بدلاً من ذلك.</string>
-    <string name="spell_checker_name">لوحة مفاتيح WM (هاربر)</string>
+    <string name="spell_checker_name">Afra Keyboard (هاربر)</string>
     <string name="spell_module_title">مدقق إملائي Hunspell</string>
     <string name="st_sign_in_no_client">هذا الإصدار لا يدعم تسجيل الدخول إلى SmartThings؛ يرجى لصق رمز وصول شخصي بدلاً من ذلك.</string>
     <string name="st_sign_in_subtitle">يفتح متصفحك صفحة تسجيل الدخول الخاصة بـ Samsung. يمنح SmartThings لوحة المفاتيح مفتاحاً يجدد نفسه لمدة شهر تقريباً من عدم الاستخدام.</string>
@@ -10336,7 +10336,7 @@
     </plurals>
     <string name="supporters_hero_none">كن أول من يساهم</string>
     <string name="supporters_hero_tagline">مجاني، بدون إعلانات وبدون مستوى مدفوع، بفضل أشخاص مثل هؤلاء.</string>
-    <string name="supporters_intro">لوحة مفاتيح WM مجانية، بدون إعلانات وبدون مستوى مدفوع. هؤلاء الأشخاص دعموها على أي حال. يتم عرض الاسم الذي قدمه كل شخص هنا فقط. القائمة الموجودة على الموقع الإلكتروني توضح أيضًا ما قدمه كل شخص.</string>
+    <string name="supporters_intro">Afra Keyboard مجانية، بدون إعلانات وبدون مستوى مدفوع. هؤلاء الأشخاص دعموها على أي حال. يتم عرض الاسم الذي قدمه كل شخص هنا فقط. القائمة الموجودة على الموقع الإلكتروني توضح أيضًا ما قدمه كل شخص.</string>
     <string name="supporters_just_now">الآن فقط</string>
     <string name="supporters_kind_member">عضو</string>
     <string name="supporters_kind_tip">إكرامية</string>
@@ -10360,7 +10360,7 @@
     <string name="text_actions_group_language">اللغة</string>
     <string name="text_actions_group_open">فتح في</string>
     <string name="text_actions_group_rewrite">إعادة كتابة</string>
-    <string name="text_actions_menu_label">لوحة مفاتيح WM</string>
+    <string name="text_actions_menu_label">Afra Keyboard</string>
     <string name="text_actions_metered_ask">موفر البيانات قيد التشغيل. انقر فوق الإجراء مرة أخرى لإرسال هذا عبر بيانات الجوال.</string>
     <string name="text_actions_open_translate_action">أداة الترجمة</string>
     <string name="text_actions_read_only_hint">هذا التطبيق لا يقبل تغييرات على هذا النص. قم بنسخ النتيجة بدلًا من ذلك.</string>
@@ -10368,13 +10368,13 @@
     <string name="text_actions_running">%1$s...</string>
     <string name="text_actions_save_note">حفظ كملاحظة</string>
     <string name="text_actions_settings_actions_subtitle">الترجمة، الذكاء الاصطناعي، وهذه الإجراءات على النصوص المحددة في أي تطبيق</string>
-    <string name="text_actions_settings_actions_title">لوحة مفاتيح WM في قائمة التحديد</string>
+    <string name="text_actions_settings_actions_title">Afra Keyboard في قائمة التحديد</string>
     <string name="text_actions_settings_group">في قوائم تحديد التطبيقات الأخرى</string>
     <string name="text_actions_settings_info">حدد نصاً في أي تطبيق، ويمكن للقائمة التي توفر النسخ واللصق أن توفر إجراءات لوحة المفاتيح أيضاً. لا يتعين عليك الكتابة باستخدام لوحة المفاتيح هذه، أو نسخ النص إلى أي مكان أولاً. كل مفتاح هنا هو إدخال واحد في قائمة كل تطبيق، لذا قم بتشغيل تلك التي تستخدمها.</string>
     <string name="text_actions_settings_show_ask_ai">اسأل الذكاء الاصطناعي في القائمة</string>
     <string name="text_actions_settings_show_look_up">ابحث في المستند</string>
     <string name="text_actions_settings_show_note">حفظ كملاحظة في القائمة</string>
-    <string name="text_actions_settings_show_subtitle">إظهار هذا الزر في القائمة التي تفتحها لوحة مفاتيح WM من قائمة التحديد</string>
+    <string name="text_actions_settings_show_subtitle">إظهار هذا الزر في القائمة التي تفتحها Afra Keyboard من قائمة التحديد</string>
     <string name="text_actions_settings_show_translate">ترجمة على الورقة</string>
     <string name="text_actions_settings_translate_subtitle">إدخال يفتح مباشرة على الترجمة. يحتاج إلى أداة الترجمة</string>
     <string name="text_actions_settings_translate_title">ترجمة WM في قائمة التحديد</string>
@@ -10480,7 +10480,7 @@
     <string name="theme_assets_readme_on_screen">على الشاشة: %1$d × %2$d بكسل</string>
     <string name="theme_assets_readme_screen">الشاشة: %1$s، الكثافة %2$.2f</string>
     <string name="theme_assets_readme_template">الرسم عند: %1$d × %2$d بكسل</string>
-    <string name="theme_assets_readme_title">قوالب سمات لوحة مفاتيح WM</string>
+    <string name="theme_assets_readme_title">قوالب سمات Afra Keyboard</string>
     <string name="theme_assets_save_board">حفظ صورة اللوحة</string>
     <string name="theme_assets_save_failed">تعذر حفظ القوالب</string>
     <string name="theme_assets_save_pack">حفظ جميع القوالب</string>
@@ -10865,7 +10865,7 @@
     <string name="theme_import_gboard_action">Gboard</string>
     <string name="theme_import_heli_action">HeliBoard</string>
     <string name="theme_import_multiling_action">Multiling O</string>
-    <string name="theme_import_wrong_file_error">هذا الملف ليس سمة لوحة مفاتيح WM.</string>
+    <string name="theme_import_wrong_file_error">هذا الملف ليس سمة Afra Keyboard.</string>
     <string name="theme_key_background_title">خلفية المفتاح</string>
     <string name="theme_key_border_title">حدود المفاتيح</string>
     <string name="theme_key_elevation_body">مدى ارتفاع المفاتيح عن اللوحة. بعض أشكال المفاتيح لا يمكنها رسم ظل وتبقى مسطحة، وكذلك المفتاح الذي يمكنك الرؤية من خلال لونه.</string>
@@ -11160,7 +11160,7 @@
     <string name="theme_skin_remove_action">إزالة فن المفاتيح</string>
     <string name="theme_skin_section_body">مفاتيح مرسومة يدويًا من ملف: يتم رسم كل نوع من المفاتيح كطبقات من أشكال المتجهات، وملونة بألوان السمة الخاصة. يتطابق تخطيط الملف مع مستندات المظهر الخاص بلوحة المفاتيح Kyng. يحل فن المفاتيح محل ألوان المفاتيح والمادة والحدود.</string>
     <string name="theme_skin_section_title">فن المفاتيح</string>
-    <string name="theme_skin_unreadable">هذا الملف لا يحتوي على رسومات مفاتيح يمكن لقارئ WM Keyboard قراءتها.</string>
+    <string name="theme_skin_unreadable">هذا الملف لا يحتوي على رسومات مفاتيح يمكن لقارئ Afra Keyboard قراءتها.</string>
     <string name="theme_sound_title">صوت المفاتيح</string>
     <string name="theme_strip_sheet_title">شريط الاقتراحات</string>
     <string name="theme_suggestion_bar_body">اللون خلف الأشرطة الموجودة فوق وتحت المفاتيح. هذا هو شريط الاقتراحات، وشريط الأدوات، وشريط الرموز التعبيرية، وشريط الرموز، وشريط القاموس، وشريط النصوص المزخرفة، وماكرو الاختيار. عند ضبطه على تلقائي، تظهر الأشرطة لون اللوحة، أو صورة اللوحة، أو التدرج اللوني. تحتفظ الكلمات الموجودة على الشريط بلونها من اللوحة. إذا جعلت هذا اللون مختلفاً جداً عن اللوحة، فقم أيضاً بضبط نص الاقتراحات في مجموعة اللوحات والاقتراحات.</string>
@@ -11288,7 +11288,7 @@
     <string name="todo_text_label">مهمة</string>
     <string name="todo_title">قائمة المهام</string>
     <string name="tool_shortcut_field_hint">النص الذي تكتبه الأداة ينتهي هنا</string>
-    <string name="tool_shortcut_not_current">تفتح الأداة في لوحة مفاتيح WM، والتي ليست لوحة المفاتيح قيد الاستخدام</string>
+    <string name="tool_shortcut_not_current">تفتح الأداة في Afra Keyboard، والتي ليست لوحة المفاتيح قيد الاستخدام</string>
     <string name="tool_shortcut_switch_action">تبديل لوحة المفاتيح</string>
     <string name="toolai_ai_action_append_subtitle">يضيف الاستبدال النتيجة بعد النص الخاص بك بدلاً من وضعه مكانه</string>
     <string name="toolai_ai_action_append_title">إضافة النتيجة إلى النهاية</string>
@@ -11391,7 +11391,7 @@
     <string name="toolai_ai_builtin_wikipedia_subtitle">يقرأ ملخص مقالة، بلغة ويكيبيديا التي تستخدمها أداة الموسوعة</string>
     <string name="toolai_ai_builtin_wikipedia_title">ويكيبيديا</string>
     <string name="toolai_ai_builtin_wm_docs_subtitle">يبحث في وثائق لوحة المفاتيح هذه للإجابة على الأسئلة المتعلقة بلوحة المفاتيح نفسها. يرسل كلمات البحث فقط إلى موقع الوثائق.</string>
-    <string name="toolai_ai_builtin_wm_docs_title">وثائق لوحة مفاتيح WM</string>
+    <string name="toolai_ai_builtin_wm_docs_title">وثائق Afra Keyboard</string>
     <string name="toolai_ai_chat_delete_body">سيؤدي هذا إلى حذف %1$s. لا يمكنك التراجع عن هذا الإجراء.</string>
     <string name="toolai_ai_chat_delete_many_body">سيتم حذف الدردشات التي اخترتها نهائيًا. لا يمكنك التراجع عن هذا.</string>
     <plurals name="toolai_ai_chat_delete_many_title">
@@ -11538,9 +11538,9 @@
     <string name="toolai_ai_translate_to_hint">على سبيل المثال الإنجليزية، البنغالية، اليابانية</string>
     <string name="toolai_ai_translate_to_label">اللغة المستهدفة لإجراء الترجمة</string>
     <string name="toolai_api_key_yours_hint">يستخدم التطبيق مفتاحك الخاص</string>
-    <string name="toolai_assistant_info">يسرد لوحة مفاتيح WM ضمن تطبيقات المساعد الرقمي في أندرويد. عند اختياره هناك، يؤدي الضغط مطولاً على زر الرئيسية أو الطاقة، أو السحب للأعلى من زاوية سفلية، إلى فتح قائمة قصيرة فوق التطبيق الذي تستخدمه: اسأل عن الشاشة، اشرحها، ترجمها، اسأل بصوتك، أو ابدأ دردشة. يفتح كل منها دردشة الذكاء الاصطناعي مع نماذج وأدوات أداة الذكاء الاصطناعي، ولا يتم إرسال أي شيء حتى تقوم بإرساله. يأتي نص الشاشة فقط عندما يكون خيار استخدام النص من الشاشة مفَعلاً في إعدادات المساعد في أندرويد. بينما لوحة مفاتيح WM هي المساعد، فهي أيضاً متعرف الكلام في الهاتف، باستخدام المحركات الموجودة على شاشة الكتابة الصوتية. تفعيل هذا لا يغيّر المساعد: اختر لوحة مفاتيح WM أسفل الصف أدناه.</string>
-    <string name="toolai_assistant_pick_hint">اضغط على تطبيق المساعد الرقمي في هذه الصفحة واختر لوحة مفاتيح WM</string>
-    <string name="toolai_assistant_pick_subtitle">يفتح إعدادات أندرويد، حيث يمكن اختيار لوحة مفاتيح WM</string>
+    <string name="toolai_assistant_info">يسرد Afra Keyboard ضمن تطبيقات المساعد الرقمي في أندرويد. عند اختياره هناك، يؤدي الضغط مطولاً على زر الرئيسية أو الطاقة، أو السحب للأعلى من زاوية سفلية، إلى فتح قائمة قصيرة فوق التطبيق الذي تستخدمه: اسأل عن الشاشة، اشرحها، ترجمها، اسأل بصوتك، أو ابدأ دردشة. يفتح كل منها دردشة الذكاء الاصطناعي مع نماذج وأدوات أداة الذكاء الاصطناعي، ولا يتم إرسال أي شيء حتى تقوم بإرساله. يأتي نص الشاشة فقط عندما يكون خيار استخدام النص من الشاشة مفَعلاً في إعدادات المساعد في أندرويد. بينما Afra Keyboard هي المساعد، فهي أيضاً متعرف الكلام في الهاتف، باستخدام المحركات الموجودة على شاشة الكتابة الصوتية. تفعيل هذا لا يغيّر المساعد: اختر Afra Keyboard أسفل الصف أدناه.</string>
+    <string name="toolai_assistant_pick_hint">اضغط على تطبيق المساعد الرقمي في هذه الصفحة واختر Afra Keyboard</string>
+    <string name="toolai_assistant_pick_subtitle">يفتح إعدادات أندرويد، حيث يمكن اختيار Afra Keyboard</string>
     <string name="toolai_assistant_pick_title">اختر مساعد الهاتف</string>
     <string name="toolai_assistant_subtitle">تفتح إيماءة المساعد قائمة إجراءات دردشة الذكاء الاصطناعي</string>
     <string name="toolai_assistant_title">الاستخدام كمساعد الهاتف</string>
@@ -11798,7 +11798,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">الاحتفاظ بالصورة الكاملة بنسبة 4:3 بدلاً من الجزء الموجود في معين المنظر</string>
     <string name="tooldetail_camera_fullframe_title">إرسال الصورة كاملة</string>
     <string name="tooldetail_camera_gallery_info">هذا الإعداد متوقف افتراضياً، لأن الصور التي تلتقطها هنا عادة ما تكون للإرسال لمرة واحدة وليست صوراً للحفظ. تشغيل: تنسخ لوحة المفاتيح كل صورة إلى المعرض وترسلها أيضاً.</string>
-    <string name="tooldetail_camera_gallery_subtitle">احتفظ أيضًا بالصور في Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">احتفظ أيضًا بالصور في Pictures/Afra Keyboard</string>
     <string name="tooldetail_camera_gallery_title">حفظ في المعرض</string>
     <string name="tooldetail_camera_haptics_title">اللمس</string>
     <string name="tooldetail_camera_mirror_info">تسجل مستشعرات الكاميرا صور السيلفي بدون مرآة. يظهر النص بشكل صحيح، لكن الصورة تبدو معكوسة بجانب المعاينة. تشغيل: تطابق الصورة المحفوظة ما رأيته أثناء التأطير. إيقاف: تحافظ لوحة المفاتيح على الاتجاه الحقيقي للمستشعر.</string>
@@ -11955,7 +11955,7 @@
     <string name="tooldetail_doc_scan_builtin_info">يفتح هذا ماسح المستندات الخاص بلوحة المفاتيح. فهو يعثر على الصفحة في صورة الكاميرا أو صورة فوتوغرافية، ويسمح لك بتحريك زواياها، وتسويتها، ويمكنه تنظيفها لتصبح ورقة بيضاء ملونة أو رمادية أو بالأبيض والأسود. تعود الصفحات الممسوحة ضوئيًا كصور. تضعها لوحة المفاتيح في الدردشة مثل صورة الكاميرا عند فتحها مرة أخرى. يعمل كل شيء على جهازك، بدون خدمات Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">امسح ضوئيًا باستخدام ماسح لوحة المفاتيح الخاص بدلاً من ماسح Google</string>
     <string name="tooldetail_doc_scan_builtin_title">استخدام الماسح الضوئي المدمج</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">احتفظ أيضًا بالصفحات الممسوحة ضوئيًا في Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">احتفظ أيضًا بالصفحات الممسوحة ضوئيًا في Pictures/Afra Keyboard</string>
     <string name="tooldetail_doc_scan_gallery_title">حفظ في المعرض</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">يفتح الماسح الضوئي المدمج بدلاً من المفاتيح، مثل ماسح النص. إيقاف: ملء الشاشة</string>
     <string name="tooldetail_doc_scan_in_keyboard_title">مسح ضوئي داخل لوحة المفاتيح</string>
@@ -12030,12 +12030,12 @@
     <string name="tooldetail_grammar_giella_installed">الإصدار %1$s، %2$s. يتم التحقق أولاً عندما تكون لوحة المفاتيح بهذه اللغة.</string>
     <string name="tooldetail_grammar_giella_module_info">التحقق من القواعد بـ GiellaLT هو جزء إضافي من لوحة المفاتيح. يتم جلبه مع أول مدقق نحوي تقوم بتنزيله.</string>
     <string name="tooldetail_grammar_giella_size">تنزيل %1$s، %2$s</string>
-    <string name="tooldetail_grammar_info">يعمل تدقيق القواعد على جهازك باستخدام محرك Harper، وهو نفس المحرك الذي يقف خلف harper-ls. إنه يعمل دون اتصال بالإنترنت ولا يرفع أي شيء تكتبه. افتح الأداة أثناء الكتابة لرؤية المشكلات مع إصلاحات بضغطة واحدة. تغير رقاقة اللهجة في اللوحة اللهجة أيضًا. يمكن لـ Harper أيضًا العمل كمدقق إملائي للنظام في أندرويد. تظهر الخطوط التي تحت الكلمات وقوائم التصحيح داخل التطبيقات الأخرى منه أيضًا. يفتح الزر أعلاه شاشة المدقق الإملائي للنظام. اختر WM Keyboard هناك. إنه يتبع اللهجة التي تختارها أعلاه. إذا كان جهازك يخفي تلك الشاشة، فسيفتح الزر إعدادات طريقة الإدخال بدلاً من ذلك.</string>
+    <string name="tooldetail_grammar_info">يعمل تدقيق القواعد على جهازك باستخدام محرك Harper، وهو نفس المحرك الذي يقف خلف harper-ls. إنه يعمل دون اتصال بالإنترنت ولا يرفع أي شيء تكتبه. افتح الأداة أثناء الكتابة لرؤية المشكلات مع إصلاحات بضغطة واحدة. تغير رقاقة اللهجة في اللوحة اللهجة أيضًا. يمكن لـ Harper أيضًا العمل كمدقق إملائي للنظام في أندرويد. تظهر الخطوط التي تحت الكلمات وقوائم التصحيح داخل التطبيقات الأخرى منه أيضًا. يفتح الزر أعلاه شاشة المدقق الإملائي للنظام. اختر Afra Keyboard هناك. إنه يتبع اللهجة التي تختارها أعلاه. إذا كان جهازك يخفي تلك الشاشة، فسيفتح الزر إعدادات طريقة الإدخال بدلاً من ذلك.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">تحديد الأخطاء الإملائية دون تقديم تصحيحات</string>
     <string name="tooldetail_grammar_no_suggestions_title">تسطير فقط، بدون نافذة إصلاح منبثقة</string>
     <string name="tooldetail_grammar_providers_group">أدوات التدقيق</string>
     <string name="tooldetail_grammar_system_group">على مستوى النظام</string>
-    <string name="tooldetail_grammar_system_subtitle">تعيين لوحة مفاتيح WM كمدقق إملائي لنظام أندرويد</string>
+    <string name="tooldetail_grammar_system_subtitle">تعيين Afra Keyboard كمدقق إملائي لنظام أندرويد</string>
     <string name="tooldetail_grammar_system_title">استخدم Harper في كل مكان</string>
     <string name="tooldetail_handwriting_auto_space_subtitle">ضع مسافة بين الكلمات التي تكتبها الواحدة تلو الأخرى</string>
     <string name="tooldetail_handwriting_auto_space_title">مسافة تلقائية</string>
@@ -12211,8 +12211,8 @@
     <string name="tooldetail_launcher_route_untested">لم يتم التحقق منه</string>
     <string name="tooldetail_launcher_route_vivo">نافذة vivo الصغيرة</string>
     <string name="tooldetail_launcher_route_xiaomi">نافذة شاومي الصغيرة</string>
-    <string name="tooldetail_launcher_shizuku_allow">قيد التشغيل. انقر للسماح لـ WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">تم توجيه Shizuku بعدم السؤال مرة أخرى. اسمح لـ WM Keyboard في قائمة تطبيقات Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">قيد التشغيل. انقر للسماح لـ Afra Keyboard</string>
+    <string name="tooldetail_launcher_shizuku_denied">تم توجيه Shizuku بعدم السؤال مرة أخرى. اسمح لـ Afra Keyboard في قائمة تطبيقات Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">يتيح للتطبيقات فتح نافذة عائمة أو منقسمة على الهواتف التي ترفض ذلك. اضغط للحصول على Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">مسموح. يمكن للنوافذ العائمة وشاشة التقسيم استخدامها حيث لا يعمل شيء آخر</string>
     <string name="tooldetail_launcher_shizuku_start">تم التثبيت ولكن لا يعمل. انقر لفتحه وبدء تشغيله</string>
@@ -12293,7 +12293,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">التطبيقات التي تُحتسب كموسيقى. تم اختيار %1$d</string>
     <string name="tooldetail_mediactl_apps_title">مشغلات الموسيقى</string>
     <string name="tooldetail_mediactl_group">التحكم في الوسائط</string>
-    <string name="tooldetail_mediactl_info">يسمح نظام أندرويد للتطبيقات بقراءة تشغيل الوسائط في التطبيقات الأخرى فقط من خلال مستمع الإشعارات. لا يقرأ مستمع لوحة مفاتيح WM أي إشعارات على الإطلاق. وهو موجود فقط ليتمكن أداة الوسائط من العثور على الجلسة التي تتحكم فيها.</string>
+    <string name="tooldetail_mediactl_info">يسمح نظام أندرويد للتطبيقات بقراءة تشغيل الوسائط في التطبيقات الأخرى فقط من خلال مستمع الإشعارات. لا يقرأ مستمع Afra Keyboard أي إشعارات على الإطلاق. وهو موجود فقط ليتمكن أداة الوسائط من العثور على الجلسة التي تتحكم فيها.</string>
     <string name="tooldetail_mediactl_pin_info">الدبوس مؤقت. يوضع في نهاية شريط الأدوات، ولا يحرك الأدوات التي قمت بتثبيتها بنفسك أبداً، ويختفي عند اختفاء المشغل. إذا كنت قد قمت بالفعل بتثبيت أداة الوسائط، فلن يتغير شيء.</string>
     <string name="tooldetail_mediactl_pin_subtitle">ضع أداة الوسائط على شريط الأدوات بمفردها أثناء تشغيل تطبيق موسيقى</string>
     <string name="tooldetail_mediactl_pin_title">التثبيت أثناء تشغيل الموسيقى</string>
@@ -12518,7 +12518,7 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">يصلح حوالي 7% من الرمز التالف. يحمل أكبر قدر من النص</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">يصلح حوالي 15%. جيد لرمز على شاشة</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">يصلح حوالي 25%. جيد للرموز التي تقوم بطباعتها</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">احتفظ أيضًا بالرموز التي تم إنشاؤها في Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">احتفظ أيضًا بالرموز التي تم إنشاؤها في Pictures/Afra Keyboard</string>
     <string name="tooldetail_qr_gen_gallery_title">حفظ في المعرض</string>
     <string name="tooldetail_qr_gen_send_image_desc">دائماً صورة عادية، يقبلها كل تطبيق</string>
     <string name="tooldetail_qr_gen_send_info">ترسم بعض تطبيقات الدردشة صورة واردة عادية بدون فقاعة. قد تبدو كملصق، على الرغم من إرسالها كصورة. يوفر وضع الملصق نوع ملصق واتساب بدلاً من ذلك، حيث يدعمه التطبيق.</string>
@@ -12648,7 +12648,7 @@
     <string name="tooldetail_speed_librespeed_unavailable">تعذر جلب القائمة. اكتب عنوان الخادم ضمن الإعداد بدلاً من ذلك.</string>
     <string name="tooldetail_speed_run_group">التشغيل</string>
     <string name="tooldetail_speed_run_info">يقوم التشغيل بإرسال إشارات إلى الخادم عشر مرات، ثم التنزيل للمدة المحددة هنا، ثم التحميل لنفس المدة. تستبعد أرقام العنوان الخمس الأول من كل عملية نقل، حيث لا تزال الاتصالات قيد الفتح.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">تذهب نسخة من كل بطاقة ترسلها إلى Pictures/WM Keyboard. يحفظ زر الحفظ في اللوحة نسخة سواء كان هذا الخيار مفعلاً أم لا.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">تذهب نسخة من كل بطاقة ترسلها إلى Pictures/Afra Keyboard. يحفظ زر الحفظ في اللوحة نسخة سواء كان هذا الخيار مفعلاً أم لا.</string>
     <string name="tooldetail_speed_save_gallery_title">حفظ البطاقات المرسلة إلى المعرض</string>
     <string name="tooldetail_speed_send_mode_image">صورة</string>
     <string name="tooldetail_speed_send_mode_sticker">ملصق</string>
@@ -14259,8 +14259,8 @@
     <string name="update_action_later">ليس الآن</string>
     <string name="update_action_notes">ما الجديد</string>
     <string name="update_action_update">تحديث الآن</string>
-    <string name="update_card_available_body">يتوفر إصدار أحدث من لوحة مفاتيح WM على متجر Play. يتم تنزيله في الخلفية، ويمكنك اختيار وقت تثبيته.</string>
-    <string name="update_card_available_body_versioned">لوحة مفاتيح WM %1$s موجودة على %2$s. أنت تختار متى تقوم بتنزيلها ومتى تقوم بتثبيتها.</string>
+    <string name="update_card_available_body">يتوفر إصدار أحدث من Afra Keyboard على متجر Play. يتم تنزيله في الخلفية، ويمكنك اختيار وقت تثبيته.</string>
+    <string name="update_card_available_body_versioned">Afra Keyboard %1$s موجودة على %2$s. أنت تختار متى تقوم بتنزيلها ومتى تقوم بتثبيتها.</string>
     <string name="update_card_available_title">يتوفر تحديث</string>
     <string name="update_card_downloading_title">جاري تنزيل التحديث</string>
     <string name="update_card_installing_body">ستتم إعادة تشغيل التطبيق بعد لحظة.</string>
@@ -14411,7 +14411,7 @@
     <string name="vocab_pack_translations_collapse_desc">إخفاء لغات الترجمة</string>
     <string name="vocab_pack_translations_expand_desc">إظهار لغات الترجمة</string>
     <string name="vocab_pack_translations_summary">الترجمات · %1$d من %2$d لغة</string>
-    <string name="vocab_packs_available_info">قوائم كلمات من مستودع بيانات لوحة مفاتيح WM، مع تعريفات وطريقة نطق وأمثلة من Wiktionary وWordNet.</string>
+    <string name="vocab_packs_available_info">قوائم كلمات من مستودع بيانات Afra Keyboard، مع تعريفات وطريقة نطق وأمثلة من Wiktionary وWordNet.</string>
     <string name="vocab_packs_available_title">متاحة للتنزيل</string>
     <string name="vocab_packs_import_subtitle">ملف .wmvocab.json، كما يصدر التطبيق قائمة</string>
     <string name="vocab_packs_import_title">استيراد ملف حزمة</string>
@@ -14564,8 +14564,8 @@
     <string name="voice_input_error_no_engine">لا يوجد محرك صوتي جاهز لهذه اللغات. قم بتنزيل نموذج أو إعداد خادم ضمن الكتابة الصوتية.</string>
     <string name="voice_input_error_no_speech">لم أسمع شيئاً</string>
     <string name="voice_input_error_other">تعذر التعرف على الكلمات</string>
-    <string name="voice_input_error_permission">تحتاج لوحة مفاتيح WM إلى إذن الميكروفون</string>
-    <string name="voice_input_label">الإدخال الصوتي للوحة مفاتيح WM</string>
+    <string name="voice_input_error_permission">تحتاج Afra Keyboard إلى إذن الميكروفون</string>
+    <string name="voice_input_label">الإدخال الصوتي لAfra Keyboard</string>
     <string name="voice_input_listening">جارٍ الاستماع...</string>
     <string name="voice_input_mic">الميكروفون. انقر للإنهاء</string>
     <string name="voice_input_retry">إعادة المحاولة</string>
@@ -14685,9 +14685,9 @@
     <string name="voice_suppress_symbols_subtitle">استبعاد الرموز التي يكتبها نظام التعرف، مثل @ و $ و %</string>
     <string name="voice_suppress_symbols_title">إخفاء الرموز</string>
     <string name="voice_system_info">يستخدم التعرف على الكلام أداة التعرف على الكلام في جهازك. على نظام أندرويد 12 والإصدارات الأحدث، يعمل على جهازك عند تثبيت نموذج اللغة. إذا لم يكن مثبتاً، يتم إرسال الصوت إلى خدمة التعرف أثناء التحدث. اضغط مع الاستمرار على الميكروفون للتحدث بأسلوب اللاسلكي. يتوقف عند تركه.</string>
-    <string name="voice_system_input_info">يسرد لوحة مفاتيح WM ضمن تطبيقات الإدخال الصوتي لنظام Android، بحيث يمكن للميكروفون في مربع بحث المتصفح أو تطبيق الملاحظات أو المشغل استخدام المحركات المُعدة على هذه الشاشة دون الحاجة إلى فتح لوحة المفاتيح. تستخدم كل لغة محركها الخاص، كما هو الحال هنا. يؤدي تشغيل هذا إلى عدم تغيير الإدخال الصوتي للهاتف: حدد لوحة مفاتيح WM أسفل الصف أدناه. مع أداة التعرف على الهاتف كمهندس، تذهب الطلبات إليها. أوقف تشغيل هذا وتغادر لوحة مفاتيح WM القائمة.</string>
-    <string name="voice_system_input_pick_hint">انقر على الإدخال الصوتي في هذه الصفحة واختر لوحة مفاتيح WM</string>
-    <string name="voice_system_input_pick_subtitle">يفتح إعدادات أندرويد، حيث يمكن اختيار لوحة مفاتيح WM</string>
+    <string name="voice_system_input_info">يسرد Afra Keyboard ضمن تطبيقات الإدخال الصوتي لنظام Android، بحيث يمكن للميكروفون في مربع بحث المتصفح أو تطبيق الملاحظات أو المشغل استخدام المحركات المُعدة على هذه الشاشة دون الحاجة إلى فتح لوحة المفاتيح. تستخدم كل لغة محركها الخاص، كما هو الحال هنا. يؤدي تشغيل هذا إلى عدم تغيير الإدخال الصوتي للهاتف: حدد Afra Keyboard أسفل الصف أدناه. مع أداة التعرف على الهاتف كمهندس، تذهب الطلبات إليها. أوقف تشغيل هذا وتغادر Afra Keyboard القائمة.</string>
+    <string name="voice_system_input_pick_hint">انقر على الإدخال الصوتي في هذه الصفحة واختر Afra Keyboard</string>
+    <string name="voice_system_input_pick_subtitle">يفتح إعدادات أندرويد، حيث يمكن اختيار Afra Keyboard</string>
     <string name="voice_system_input_pick_title">اختر إدخال الصوت الخاص بالهاتف</string>
     <string name="voice_system_input_subtitle">توفير محركات الصوت الخاصة بلوحة المفاتيح كإدخال صوتي للهاتف</string>
     <string name="voice_system_input_title">الإدخال الصوتي للتطبيقات الأخرى</string>
