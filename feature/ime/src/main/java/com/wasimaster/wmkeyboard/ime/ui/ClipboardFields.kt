@@ -60,6 +60,7 @@ import com.wasimaster.wmkeyboard.core.selection.ColourCodes
 import com.wasimaster.wmkeyboard.core.tools.CodeSniff
 import com.wasimaster.wmkeyboard.core.icons.symbols.automirrored.outlined.OpenInNew
 import com.wasimaster.wmkeyboard.core.icons.symbols.filled.PushPin
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Add
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.CloudUpload
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.WorkOutline
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Inventory2
@@ -1386,7 +1387,7 @@ private fun ClipboardSearchFieldCell(
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
-                    com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Add,
+                    Icons.Outlined.Add,
                     contentDescription = "Save new file",
                     modifier = Modifier.size(18.dp),
                     tint = MaterialTheme.colorScheme.onSurface,
