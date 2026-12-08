@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "953758943179",
+    "project_id": "afra-keyboard",
+    "storage_bucket": "afra-keyboard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953758943179:android:c1222983b86726e7ad184e",
+        "android_client_info": {
+          "package_name": "com.afra.keyboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "953758943179-sdl4ld8c03q08311tgksksb1gsv3bu7a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.afra.keyboard",
+            "certificate_hash": "7c69d3e133325c843c322767b8971f257926d90e"
+          }
+        },
+        {
+          "client_id": "953758943179-9f6fqe2s6akng2pf2arnlmhienvd4csk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkEVY264jOTa5mA5J1IKsBPSaN1_wxFZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "953758943179-9f6fqe2s6akng2pf2arnlmhienvd4csk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

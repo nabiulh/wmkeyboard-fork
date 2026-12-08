@@ -162,6 +162,8 @@ playFeatureDelivery = "2.1.0"
 # review-ktx is left out for the same reason as app-update-ktx.
 playReview = "2.0.2"
 playServicesAuth = "22.0.0"
+firebaseBom = "33.5.1"
+googleServices = "4.4.2"
 # Play Billing, for the Supporters screen's tips. Play-channel builds only, same
 # rule as app-update: Play's Payments policy is why the Play build needs it
 # (no SupportKori link allowed there), and F-Droid's scanner is why no other
@@ -307,6 +309,9 @@ play-billing = { group = "com.android.billingclient", name = "billing", version.
 # Only the AuthorizationClient half is used, to get an OAuth token for the
 # Drive backup destination. Behind the wmkb.enableGms seam; never on F-Droid.
 play-services-auth = { group = "com.google.android.gms", name = "play-services-auth", version.ref = "playServicesAuth" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
 kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
 androidx-tracing = { group = "androidx.tracing", name = "tracing", version.ref = "androidxTracing" }
@@ -337,3 +342,4 @@ kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }

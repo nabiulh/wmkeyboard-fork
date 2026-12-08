@@ -25,6 +25,7 @@ plugins {
     // ink recogniser sit in their splits, which apply it too.
     id("wmkeyboard.mlkit-no-telemetry")
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.google.services)
     alias(libs.plugins.detekt)
     alias(libs.plugins.licensee)
     // Applied at the root with their versions; see build.gradle.kts there.
@@ -152,6 +153,7 @@ val githubChannel = updaterSourceDir == "src/github/java"
 // :core:settings and compile everywhere.
 val gmsChannel = flag("wmkb.enableGms", "WMKB_ENABLE_GMS")
 val gmsSourceDir = if (gmsChannel) "src/gms/java" else "src/nogms/java"
+val firebaseSourceDir = if (!fdroidChannel) "src/firebase/java" else "src/nofirebase/java"
 
 // Whether Google's SDKs (ML Kit, LiteRT, LiteRT-LM) are in the build: in
 // every channel but F-Droid, whose build may carry no Google artifact. The
@@ -161,7 +163,7 @@ val gmsSourceDir = if (gmsChannel) "src/gms/java" else "src/nogms/java"
 val googleSdks = !fdroidChannel
 val googleSourceDir = "src/google/java".takeIf { googleSdks }
 
-val channelSourceDirs = listOfNotNull(playServicesSourceDir, updaterSourceDir, gmsSourceDir, googleSourceDir)
+val channelSourceDirs = listOfNotNull(playServicesSourceDir, updaterSourceDir, gmsSourceDir, googleSourceDir, firebaseSourceDir)
 
 // A build with no internet permission at all (#292): `-Pwmkb.noInternet=true`,
 // GitHub's offline build. Everything on the device keeps working; each feature
@@ -1621,6 +1623,12 @@ dependencies {
     }
     // Only for the Drive backup destination's OAuth token. The Drive calls
     // themselves are plain HTTP and need nothing from Google.
+    if (!fdroidChannel) {
+        implementation(platform(libs.firebase.bom))
+        implementation(libs.firebase.auth)
+        implementation(libs.firebase.firestore)
+        implementation(libs.play.services.auth)
+    }
     if (gmsChannel) {
         implementation(libs.play.services.auth)
     }

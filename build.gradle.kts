@@ -22,6 +22,7 @@ plugins {
     alias(libs.plugins.android.library) apply false
     alias(libs.plugins.kotlin.compose) apply false
     alias(libs.plugins.kotlin.serialization) apply false
+    alias(libs.plugins.google.services) apply false
     // Applied per-module rather than through `subprojects {}` so each project
     // configures itself — cross-project configuration is what Gradle's isolated
     // projects mode forbids, and it breaks configuration-cache reuse.
