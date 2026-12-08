@@ -28615,6 +28615,12 @@ class SettingsRepository(private val context: Context) {
         }
     }
 
+    /** Pins or unpins a named clipboard folder so pinned folders stay at the top. */
+    suspend fun togglePinNamedClipboard(id: String) = editPrefs { prefs ->
+        val list = prefs[CLIPBOARD_NAMED]?.let(::decodeNamedClipboards).orEmpty()
+        prefs[CLIPBOARD_NAMED] = encodeNamedClipboards(list.map { if (it.id == id) it.copy(pinned = !it.pinned) else it })
+    }
+
     /**
      * Deletes a named clipboard (#1542). Its id is remembered as dropped, for
      * the keyboard to delete its clips; the panel goes back to the main

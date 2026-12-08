@@ -3199,12 +3199,21 @@ data class ClipEdit(
      * to when it closes, saved or not; null when it was not opened from one.
      */
     val returnQuery: String? = null,
+    /** Non-null when creating ("") or renaming (existing id) a clipboard folder. */
+    val folderId: String? = null,
+    /** True when creating a new named clip/file in the currently open folder. */
+    val newClip: Boolean = false,
+    /** Holds the file name while typing the file's text in step 2 of [newClip]. */
+    val newClipName: String = "",
 ) {
     /** The editor is on the clip's text, which is never saved blank and takes line breaks. */
     val text: Boolean get() = !tags && !name
 
     /** Whether saving would change anything. Blank never saves a text. */
     val canSave: Boolean get() = when {
+        folderId != null -> com.wasimaster.wmkeyboard.core.settings.cleanClipboardName(draft).isNotEmpty()
+        newClip && name -> true
+        newClip -> draft.isNotBlank()
         tags -> draft.trim().trimEnd(',').trim() != original
         name -> parseClipName(draft) != original
         else -> draft.isNotBlank() && draft.trim() != original

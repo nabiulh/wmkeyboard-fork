@@ -69891,6 +69891,11 @@ open class WMKeyboardService : InputMethodService() {
         onShelfPick = ::onClipboardShelfPick,
         onMoveToShelf = ::onClipboardMoveToShelf,
         onShelfManage = { openSetting("clipboard_named_title") },
+        onNewClip = ::onClipNewStart,
+        onFolderNew = ::onClipboardFolderNew,
+        onFolderPin = ::onClipboardFolderPin,
+        onFolderRename = ::onClipboardFolderRename,
+        onFolderDelete = ::onClipboardFolderDelete,
         board = clipBoardTool.callbacks,
     )
 
@@ -69921,6 +69926,72 @@ open class WMKeyboardService : InputMethodService() {
         if (open == clip.activeClipboard) return
         vibrate()
         serviceScope.launch { settingsRepository.setActiveClipboard(open) }
+    }
+
+    /** Start creating a new named file/clip in the currently open folder. */
+    fun onClipNewStart() {
+        if (!isClipboardAccessible()) return
+        vibrate()
+        _uiState.update { state ->
+            state.copy(
+                clipboardSearchActive = false,
+                clipEdit = ClipEdit(
+                    id = 0L,
+                    original = "",
+                    draft = "",
+                    name = true,
+                    newClip = true,
+                    returnQuery = state.clipboardQuery.takeIf { state.clipboardSearchActive },
+                ),
+            )
+        }
+    }
+
+    /** Start creating a new clipboard folder. */
+    fun onClipboardFolderNew() {
+        vibrate()
+        _uiState.update { state ->
+            state.copy(
+                clipboardSearchActive = false,
+                clipEdit = ClipEdit(
+                    id = 0L,
+                    original = "",
+                    draft = "",
+                    name = true,
+                    folderId = "",
+                ),
+            )
+        }
+    }
+
+    /** Pin or unpin a clipboard folder. */
+    fun onClipboardFolderPin(id: String) {
+        vibrate()
+        serviceScope.launch { settingsRepository.togglePinNamedClipboard(id) }
+    }
+
+    /** Start renaming a clipboard folder. */
+    fun onClipboardFolderRename(id: String) {
+        val current = _uiState.value.settings.clipboard.clipboards.firstOrNull { it.id == id } ?: return
+        vibrate()
+        _uiState.update { state ->
+            state.copy(
+                clipboardSearchActive = false,
+                clipEdit = ClipEdit(
+                    id = 0L,
+                    original = current.name,
+                    draft = current.name,
+                    name = true,
+                    folderId = id,
+                ),
+            )
+        }
+    }
+
+    /** Delete a clipboard folder. */
+    fun onClipboardFolderDelete(id: String) {
+        vibrate()
+        serviceScope.launch { settingsRepository.removeNamedClipboard(id) }
     }
 
     /** Move to clipboard (#1542): [ids] into the clipboard [shelf], "" for the main one. */
@@ -70619,6 +70690,49 @@ open class WMKeyboardService : InputMethodService() {
      */
     private fun saveClipEdit(): Long? {
         val edit = _uiState.value.clipEdit ?: return null
+        if (edit.folderId != null) {
+            val clean = com.wasimaster.wmkeyboard.core.settings.cleanClipboardName(edit.draft)
+            if (clean.isEmpty()) return null
+            val targetId = edit.folderId
+            serviceScope.launch {
+                if (targetId.isEmpty()) {
+                    settingsRepository.addNamedClipboard(clean)?.let { newId ->
+                        settingsRepository.setActiveClipboard(newId)
+                    }
+                } else {
+                    settingsRepository.renameNamedClipboard(targetId, clean)
+                }
+            }
+            _uiState.update { backToClipSearch(it.copy(clipEdit = null), edit.returnQuery) }
+            return 0L
+        }
+        if (edit.newClip && edit.name) {
+            _uiState.update {
+                it.copy(
+                    clipEdit = ClipEdit(
+                        id = 0L,
+                        original = "",
+                        draft = "",
+                        name = false,
+                        newClip = true,
+                        newClipName = edit.draft.trim(),
+                        returnQuery = edit.returnQuery,
+                    ),
+                )
+            }
+            return 0L
+        }
+        if (edit.newClip) {
+            if (edit.draft.isBlank()) return null
+            if (clipTooLongToKeep(edit.draft)) return null
+            val added = clipboardStore.add(edit.draft) ?: return null
+            val shelf = openClipboardId()
+            if (shelf.isNotEmpty()) clipboardStore.moveToShelf(listOf(added.id), shelf)
+            if (edit.newClipName.isNotBlank()) clipboardStore.setName(added.id, edit.newClipName)
+            saveClipboardSoon()
+            _uiState.update { backToClipSearch(it.copy(clipEdit = null, clipboardItems = clipboardStore.items()), edit.returnQuery) }
+            return added.id
+        }
         if (!edit.text) {
             val changed = if (edit.name) {
                 clipboardStore.setName(edit.id, edit.draft)

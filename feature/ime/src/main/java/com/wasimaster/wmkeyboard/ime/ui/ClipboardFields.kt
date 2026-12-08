@@ -322,6 +322,16 @@ data class ClipboardPanelActions(
     val onMoveToShelf: (List<Long>, String) -> Unit = { _, _ -> },
     /** The switcher's Manage clipboards (#1542): the settings rows that add, rename and delete them. */
     val onShelfManage: () -> Unit = {},
+    /** Save a new named file/clip in the currently open folder. */
+    val onNewClip: () -> Unit = {},
+    /** Create a new folder directly in the clipboard panel. */
+    val onFolderNew: () -> Unit = {},
+    /** Pin or unpin a folder so pinned folders stay at the top. */
+    val onFolderPin: (String) -> Unit = {},
+    /** Rename a folder directly in the clipboard panel. */
+    val onFolderRename: (String) -> Unit = {},
+    /** Delete a folder directly in the clipboard panel. */
+    val onFolderDelete: (String) -> Unit = {},
     /** A text clip searched for (#914): on Wikipedia when true, else the web search tool. */
     val onSearch: (ClipItem, Boolean) -> Unit = { _, _ -> },
     /** A note's passage the search found (#1104), tapped: typed into the field, as the note has it. */
@@ -848,6 +858,8 @@ internal class ClipboardPanelSession(
     val shelfCounts: Map<String, Int> = emptyMap(),
     /** The ids [com.wasimaster.wmkeyboard.core.clipboard.shelfAmong] reads a clip's clipboard against. */
     val shelfIds: Set<String> = emptySet(),
+    /** Which folder ids are pinned to the top. */
+    val pinnedShelfIds: Set<String> = emptySet(),
     /** The switcher's menu is open. */
     val shelvesOpen: MutableState<Boolean> = mutableStateOf(false),
     /** The open clipboard is a named one with nothing in it yet. */
@@ -909,10 +921,9 @@ internal fun rememberClipboardPanelSession(state: KeyboardUiState): ClipboardPan
     }
     val mainShelfName = stringResource(R.string.ime_clip_shelf_main)
     val shelfChoices = remember(named, mainShelfName) { clipShelfChoices(named, mainShelfName) }
-    val shelfCounts = if (named.isEmpty()) {
-        emptyMap()
-    } else {
-        remember(state.clipboardItems, shelfIds) { state.clipboardItems.groupingBy { it.shelfAmong(shelfIds) }.eachCount() }
+    val pinnedShelfIds = remember(named) { named.filter { it.pinned }.mapTo(HashSet()) { it.id } }
+    val shelfCounts = remember(state.clipboardItems, shelfIds) {
+        state.clipboardItems.groupingBy { it.shelfAmong(shelfIds) }.eachCount()
     }
     val shelvesOpen = remember { mutableStateOf(false) }
     val shelfEmpty = named.isNotEmpty() && !everyShelf && clipItems.isEmpty()
@@ -1248,6 +1259,7 @@ internal fun rememberClipboardPanelSession(state: KeyboardUiState): ClipboardPan
             shelfChoices = shelfChoices,
             shelfCounts = shelfCounts,
             shelfIds = shelfIds,
+            pinnedShelfIds = pinnedShelfIds,
             shelvesOpen = shelvesOpen,
             shelfEmpty = shelfEmpty,
             shelfSections = shelfSections,
@@ -1320,6 +1332,7 @@ private fun ClipboardSearchFieldCell(
         onActivate = { index ->
             when (parts.getOrNull(index)) {
                 ClipSearchPart.SHELF -> session.shelvesOpen.value = !session.shelvesOpen.value
+                ClipSearchPart.ADD_CLIP -> callbacks.actions.onNewClip()
                 ClipSearchPart.PILL -> callbacks.onSearchToggle()
                 ClipSearchPart.REGEX -> callbacks.actions.onRegexToggle()
                 ClipSearchPart.PATTERNS -> session.patternsOpen.value = !session.patternsOpen.value
@@ -1351,7 +1364,34 @@ private fun ClipboardSearchFieldCell(
                 onPick = callbacks.actions.onShelfPick,
                 onManage = callbacks.actions.onShelfManage,
                 modifier = Modifier.padding(start = 4.dp),
+                pinnedIds = session.pinnedShelfIds,
+                onNewFolder = callbacks.actions.onFolderNew,
+                onPinFolder = callbacks.actions.onFolderPin,
+                onRenameFolder = callbacks.actions.onFolderRename,
+                onDeleteFolder = callbacks.actions.onFolderDelete,
             )
+        }
+        IconHint("Save new file", Modifier.padding(start = 2.dp)) {
+            Box(
+                modifier = Modifier
+                    .heightIn(max = 36.dp)
+                    .fillMaxHeight()
+                    .aspectRatio(1f)
+                    .clip(LocalKbTheme.current.cardShape())
+                    .frostGlass(LocalKbTheme.current, LocalKbTheme.current.cardShape(), FrostSurface.CHIPS)
+                    .background(LocalKbTheme.current.chip)
+                    .chipBorder(LocalKbTheme.current, LocalKbTheme.current.cardShape())
+                    .focusRing(focused == parts.indexOf(ClipSearchPart.ADD_CLIP), LocalKbTheme.current.cardShape())
+                    .clickable { callbacks.actions.onNewClip() },
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Add,
+                    contentDescription = "Save new file",
+                    modifier = Modifier.size(18.dp),
+                    tint = MaterialTheme.colorScheme.onSurface,
+                )
+            }
         }
         if (session.showSearch) {
             ClipboardSearchField(
@@ -1419,11 +1459,12 @@ internal fun clipCountWidth(count: Int): Dp =
     with(LocalDensity.current) { (count.toString().length * 8).sp.toDp() } + 8.dp
 
 /** What the search cell holds; see [clipSearchCellParts]. */
-internal enum class ClipSearchPart { SHELF, PILL, REGEX, PATTERNS, CLEAR, FRAGMENTS }
+internal enum class ClipSearchPart { SHELF, ADD_CLIP, PILL, REGEX, PATTERNS, CLEAR, FRAGMENTS }
 
 /** The search cell's parts, in the order they are drawn and the focus ring walks them. */
 internal fun clipSearchCellParts(session: ClipboardPanelSession): List<ClipSearchPart> = buildList {
     if (session.shelfChoices.isNotEmpty()) add(ClipSearchPart.SHELF)
+    add(ClipSearchPart.ADD_CLIP)
     if (session.showSearch) {
         add(ClipSearchPart.PILL)
         add(ClipSearchPart.REGEX)
@@ -4914,7 +4955,11 @@ internal fun ClipEditDialog(
     val switchable = clip != null && !edit.name && (!edit.tags || clip.clipEditable)
     // Saving an empty list takes the tags off (#612), and an empty name the
     // name; an empty clip is never saved.
-    val savable = !edit.text || edit.draft.isNotBlank()
+    val savable = when {
+        edit.folderId != null -> com.wasimaster.wmkeyboard.core.settings.cleanClipboardName(edit.draft).isNotEmpty()
+        edit.newClip && edit.name -> true
+        else -> !edit.text || edit.draft.isNotBlank()
+    }
     // Cancel, Save and that button, for a physical keyboard, whose Enter is a line break here.
     PanelFocusTarget(
         panel = PanelMode.CLIPBOARD,
@@ -4949,14 +4994,17 @@ internal fun ClipEditDialog(
                     )
                     Spacer(Modifier.width(6.dp))
                     Column(modifier = Modifier.weight(1f)) {
+                        val titleText = when {
+                            edit.folderId != null && edit.folderId.isEmpty() -> "New Folder"
+                            edit.folderId != null -> "Rename Folder"
+                            edit.newClip && edit.name -> "New File — Name"
+                            edit.newClip -> "New File — Text"
+                            edit.tags -> stringResource(R.string.ime_clip_tags_title)
+                            edit.name -> stringResource(R.string.ime_clip_name_title)
+                            else -> stringResource(R.string.ime_clip_edit_title)
+                        }
                         Text(
-                            stringResource(
-                                when {
-                                    edit.tags -> R.string.ime_clip_tags_title
-                                    edit.name -> R.string.ime_clip_name_title
-                                    else -> R.string.ime_clip_edit_title
-                                },
-                            ),
+                            titleText,
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Medium,
                             maxLines = 1,
@@ -4981,7 +5029,10 @@ internal fun ClipEditDialog(
                         onClick = actions.onEditSave,
                         enabled = savable,
                         modifier = Modifier.focusRing(focused == 1, RoundedCornerShape(18.dp)),
-                    ) { Text(stringResource(R.string.ime_clip_edit_save), fontWeight = FontWeight.SemiBold) }
+                    ) {
+                        val saveLabel = if (edit.newClip && edit.name) "Next" else stringResource(R.string.ime_clip_edit_save)
+                        Text(saveLabel, fontWeight = FontWeight.SemiBold)
+                    }
                 }
                 val fieldShape = RoundedCornerShape(8.dp)
                 Row(
@@ -5001,15 +5052,17 @@ internal fun ClipEditDialog(
                             .chipBorder(kb, fieldShape)
                             .padding(horizontal = 10.dp, vertical = 6.dp),
                     ) {
+                        val placeholderText = when {
+                            edit.folderId != null -> "Enter folder name"
+                            edit.newClip && edit.name -> "Enter file name (optional)"
+                            edit.newClip -> "Enter text to save in this folder"
+                            edit.tags -> stringResource(R.string.ime_clip_tags_placeholder)
+                            edit.name -> stringResource(R.string.ime_clip_name_placeholder)
+                            else -> stringResource(R.string.ime_clip_edit_placeholder)
+                        }
                         ClipEditText(
                             text = edit.draft,
-                            placeholder = stringResource(
-                                when {
-                                    edit.tags -> R.string.ime_clip_tags_placeholder
-                                    edit.name -> R.string.ime_clip_name_placeholder
-                                    else -> R.string.ime_clip_edit_placeholder
-                                },
-                            ),
+                            placeholder = placeholderText,
                             textColor = MaterialTheme.colorScheme.onSurface,
                             placeholderColor = MaterialTheme.colorScheme.onSurfaceVariant,
                         )

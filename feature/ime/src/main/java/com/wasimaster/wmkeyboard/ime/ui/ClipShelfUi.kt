@@ -38,8 +38,13 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Popup
+import com.wasimaster.wmkeyboard.core.icons.symbols.filled.PushPin
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Add
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Check
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Delete
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Edit
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.ExpandMore
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Folder
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Settings
 import com.wasimaster.wmkeyboard.core.clipboard.ClipItem
 import com.wasimaster.wmkeyboard.core.clipboard.shelfAmong
@@ -57,7 +62,7 @@ internal fun clipShelfChoices(
     named: List<com.wasimaster.wmkeyboard.core.settings.NamedClipboard>,
     mainName: String,
 ): List<Pair<String, String>> =
-    if (named.isEmpty()) emptyList() else listOf("" to mainName) + named.map { it.id to it.name }
+    listOf("" to mainName) + named.sortedByDescending { it.pinned }.map { it.id to it.name }
 
 /**
  * The ▾ at the head of the clipboard's header (#1542): the open clipboard's
@@ -73,6 +78,11 @@ internal fun ClipShelfButton(
     onPick: (String) -> Unit,
     onManage: () -> Unit,
     modifier: Modifier = Modifier,
+    pinnedIds: Set<String> = emptySet(),
+    onNewFolder: (() -> Unit)? = null,
+    onPinFolder: ((String) -> Unit)? = null,
+    onRenameFolder: ((String) -> Unit)? = null,
+    onDeleteFolder: ((String) -> Unit)? = null,
 ) {
     val kb = LocalKbTheme.current
     val shape = kb.cardShape()
@@ -97,6 +107,13 @@ internal fun ClipShelfButton(
                 .padding(start = 10.dp, end = 4.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            Icon(
+                Icons.Outlined.Folder,
+                contentDescription = null,
+                modifier = Modifier.size(16.dp).padding(end = 2.dp),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.width(4.dp))
             Text(
                 name,
                 fontSize = 13.sp,
@@ -127,6 +144,21 @@ internal fun ClipShelfButton(
                     onManage()
                 },
                 onDismiss = { menuOpen.value = false },
+                pinnedIds = pinnedIds,
+                onNewFolder = onNewFolder?.let { cb ->
+                    {
+                        menuOpen.value = false
+                        cb()
+                    }
+                },
+                onPinFolder = onPinFolder,
+                onRenameFolder = onRenameFolder?.let { cb ->
+                    { id ->
+                        menuOpen.value = false
+                        cb(id)
+                    }
+                },
+                onDeleteFolder = onDeleteFolder,
             )
         }
     }
@@ -147,6 +179,11 @@ internal fun ClipShelfMenu(
     onManage: (() -> Unit)?,
     onDismiss: () -> Unit,
     title: String? = null,
+    pinnedIds: Set<String> = emptySet(),
+    onNewFolder: (() -> Unit)? = null,
+    onPinFolder: ((String) -> Unit)? = null,
+    onRenameFolder: ((String) -> Unit)? = null,
+    onDeleteFolder: ((String) -> Unit)? = null,
 ) {
     val kb = LocalKbTheme.current
     ClipPopupRegistration(onDismiss)
@@ -207,15 +244,83 @@ internal fun ClipShelfMenu(
                                     Icons.Outlined.Check,
                                     contentDescription = null,
                                     tint = kb.accent,
-                                    modifier = Modifier.padding(start = 8.dp).size(18.dp),
+                                    modifier = Modifier.padding(start = 6.dp).size(16.dp),
                                 )
-                            } else {
-                                Spacer(Modifier.width(26.dp))
+                            }
+                            if (id.isNotEmpty() && onPinFolder != null) {
+                                val isPinned = id in pinnedIds
+                                Box(
+                                    modifier = Modifier
+                                        .padding(start = 4.dp)
+                                        .size(28.dp)
+                                        .clickable { onPinFolder(id) },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Filled.PushPin,
+                                        contentDescription = if (isPinned) "Unpin folder" else "Pin folder",
+                                        tint = if (isPinned) kb.accent else kb.popupText.copy(alpha = 0.4f),
+                                        modifier = Modifier.size(16.dp),
+                                    )
+                                }
+                            }
+                            if (id.isNotEmpty() && onRenameFolder != null) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(28.dp)
+                                        .clickable { onRenameFolder(id) },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Outlined.Edit,
+                                        contentDescription = "Rename folder",
+                                        tint = kb.popupText.copy(alpha = 0.65f),
+                                        modifier = Modifier.size(16.dp),
+                                    )
+                                }
+                            }
+                            if (id.isNotEmpty() && onDeleteFolder != null) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(28.dp)
+                                        .clickable { onDeleteFolder(id) },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Outlined.Delete,
+                                        contentDescription = "Delete folder",
+                                        tint = kb.popupText.copy(alpha = 0.65f),
+                                        modifier = Modifier.size(16.dp),
+                                    )
+                                }
                             }
                         }
                     }
                 }
-                if (onManage != null) {
+                if (onNewFolder != null) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable(onClick = onNewFolder)
+                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Icon(
+                            Icons.Outlined.Add,
+                            contentDescription = null,
+                            tint = kb.accent,
+                            modifier = Modifier.size(18.dp),
+                        )
+                        Text(
+                            "New Folder",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.Medium,
+                            color = kb.accent,
+                            modifier = Modifier.padding(start = 10.dp),
+                        )
+                    }
+                }
+                if (onManage != null && onNewFolder == null) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
