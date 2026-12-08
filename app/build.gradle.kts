@@ -422,6 +422,15 @@ android {
             ndk {
                 if (!splitApks) abiFilters += setOf("arm64-v8a")
             }
+            isMinifyEnabled = true
+            isShrinkResources = true
+            optimization {
+                enable = true
+            }
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
         }
         release {
             ndk {
@@ -540,9 +549,23 @@ android {
             // Uncompressed and page-aligned in the APK, which is both what the
             // 16 KB page-size requirement wants and what lets the loader mmap
             // the library straight out of the APK, in every channel.
-            useLegacyPackaging = false
-            // In :feature:webrtc on Play; native delivery leaves it out elsewhere.
-            if (playStoreChannel) excludes += "**/libjingle_peerconnection_so.so"
+            useLegacyPackaging = true
+            excludes += listOf(
+                "**/libwmrime.so",
+                "**/libwmdivvun.so",
+                "**/libwmdivvungrammar.so",
+                "**/libwmlouis.so",
+                "**/libwmchewing.so",
+                "**/libwmmozc.so",
+                "**/libKiwiJava.so",
+                "**/libwmvoikko.so",
+                "**/libwmzinnia.so",
+                "**/libwmnikud.so",
+                "**/libwmskottie.so",
+                "**/libwm_python_jni.so",
+                "**/libwmnumbat.so",
+                "**/libjingle_peerconnection_so.so",
+            )
             // No keepDebugSymbols override: AGP strips as usual. Every .so we
             // package — ours and the prebuilt ML Kit/LiteRT ones — already
             // ships stripped (measured: 48 bytes of symbol table across every
@@ -1192,7 +1215,7 @@ androidComponents {
         // The APK grows to ~175 MB; the install shrinks by ~53 MB. Packaging
         // gets faster, since nothing deflates 156 MB any more. Release keeps
         // the default (compressed below minSdk 28) for its download size.
-        variant.packaging.dex.useLegacyPackaging.set(false)
+        variant.packaging.dex.useLegacyPackaging.set(true)
         val name = variant.name.replaceFirstChar { it.uppercase() }
         tasks.register<CheckDexMethodsTask>("checkDexMethods$name") {
             group = "verification"
