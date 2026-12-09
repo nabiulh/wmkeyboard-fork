@@ -35,4 +35,5 @@
     <cache-path name="diagnostics" path="diagnostics/" />
     <!-- The screen a feedback report is about, shared to Telegram (#1242). -->
     <cache-path name="feedback" path="feedback/" />
+    <cache-path name="app_updates" path="updates/" />
 </paths>

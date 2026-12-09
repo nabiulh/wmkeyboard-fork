@@ -22,6 +22,7 @@
          Nothing breaks without it (#292): build with -Pwmkb.noInternet=true,
          which also strips the copy ML Kit's manifest brings in. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <!-- Read by the model downloaders to ask "is this connection metered?"
          before pulling hundreds of megabytes. Declared here rather than
          inherited from a dependency: most builds pick it up transitively

@@ -3,6 +3,8 @@ package com.wasimaster.wmkeyboard.app
 import com.wasimaster.wmkeyboard.core.netlog.OfflineBuild
 import com.wasimaster.wmkeyboard.app.share.ShareSheetSettingsScreen
 import com.wasimaster.wmkeyboard.app.share.ShareSheetRoute
+import com.wasimaster.wmkeyboard.app.update.AfraAutoUpdateHost
+import com.wasimaster.wmkeyboard.app.update.AfraCheckUpdateRow
 import android.app.AppOpsManager
 import android.content.Context
 import android.content.Intent
@@ -3582,6 +3584,8 @@ private fun HomeScreen(
     // Once there is nothing to set up, the card saying so would be a whole
     // card spent on good news — it becomes a line under the heading instead.
     val shortName = remember(context, LauncherName.changes) { LauncherName.isShort(context) }
+    var checkUpdateSignal by remember { mutableStateOf(0) }
+    var checkingUpdate by remember { mutableStateOf(false) }
     Box {
         WmScreen(
             title = stringResource(if (shortName) R.string.app_name_short else R.string.app_name),
@@ -3686,7 +3690,19 @@ private fun HomeScreen(
                     }
                 }
             }
+            SettingsGroup("App Updates") {
+                item {
+                    AfraCheckUpdateRow(
+                        checking = checkingUpdate,
+                        onClick = { checkUpdateSignal++ },
+                    )
+                }
+            }
         }
+        AfraAutoUpdateHost(
+            checkSignal = checkUpdateSignal,
+            onCheckingChange = { checkingUpdate = it },
+        )
         if (confetti) {
             ConfettiOverlay(Modifier.matchParentSize(), onFinished = { confetti = false })
         }
