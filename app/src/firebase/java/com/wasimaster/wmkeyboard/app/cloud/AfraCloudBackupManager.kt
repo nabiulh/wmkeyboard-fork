@@ -30,6 +30,7 @@ internal data class CloudBackupMeta(
     val deviceModel: String,
     val appVersionName: String,
     val chunkCount: Int,
+    val sizeBytes: Long = 0L,
 )
 
 internal object AfraCloudBackupManager {
@@ -94,11 +95,16 @@ internal object AfraCloudBackupManager {
                 .get()
                 .awaitResult()
             if (!snap.exists()) return@runCatching null
+            val chunkCount = (snap.getLong("chunkCount") ?: 1L).toInt()
+            val storedSize = snap.getLong("sizeBytes")
+                ?: snap.getString("payload")?.length?.toLong()
+                ?: 0L
             CloudBackupMeta(
                 timestamp = snap.getLong("timestamp") ?: 0L,
                 deviceModel = snap.getString("deviceModel").orEmpty(),
                 appVersionName = snap.getString("appVersionName").orEmpty(),
-                chunkCount = (snap.getLong("chunkCount") ?: 1L).toInt(),
+                chunkCount = chunkCount,
+                sizeBytes = storedSize,
             )
         }.getOrNull()
     }
@@ -113,6 +119,7 @@ internal object AfraCloudBackupManager {
             appVersionName = BuildConfig.VERSION_NAME,
         )
         val compressed = withContext(Dispatchers.Default) { gzipBase64(json) }
+        val sizeBytes = compressed.toByteArray(Charsets.UTF_8).size.toLong()
         val chunks = compressed.chunked(CHUNK_SIZE).ifEmpty { listOf("") }
         val now = System.currentTimeMillis()
         val device = "${Build.MANUFACTURER} ${Build.MODEL}".trim()
@@ -130,6 +137,7 @@ internal object AfraCloudBackupManager {
             "appVersionName" to versionName,
             "email" to (user.email ?: ""),
             "chunkCount" to chunks.size,
+            "sizeBytes" to sizeBytes,
         )
         if (chunks.size == 1) {
             metaMap["payload"] = chunks[0]
@@ -148,6 +156,7 @@ internal object AfraCloudBackupManager {
             deviceModel = device,
             appVersionName = versionName,
             chunkCount = chunks.size,
+            sizeBytes = sizeBytes,
         )
     }
 

@@ -9,6 +9,7 @@ internal data class CloudBackupMeta(
     val deviceModel: String,
     val appVersionName: String,
     val chunkCount: Int,
+    val sizeBytes: Long = 0L,
 )
 
 @Suppress("UNUSED_PARAMETER")

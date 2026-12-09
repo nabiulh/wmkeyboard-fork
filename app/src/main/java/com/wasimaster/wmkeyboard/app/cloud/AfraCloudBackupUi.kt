@@ -41,6 +41,14 @@ import androidx.compose.ui.unit.dp
 import com.wasimaster.wmkeyboard.core.settings.SettingsRepository
 import kotlinx.coroutines.launch
 import java.util.Date
+import java.util.Locale
+
+private fun formatCloudSize(bytes: Long): String = when {
+    bytes <= 0L -> "0 B"
+    bytes < 1024L -> "$bytes B"
+    bytes < 1024L * 1024L -> String.format(Locale.US, "%.1f KB", bytes / 1024.0)
+    else -> String.format(Locale.US, "%.2f MB", bytes / (1024.0 * 1024.0))
+}
 
 @Composable
 internal fun AfraCloudBackupCard(
@@ -166,6 +174,14 @@ internal fun AfraCloudBackupCard(
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                 )
+                if (info != null && info.timestamp > 0L) {
+                    Text(
+                        text = "Cloud storage used: ${formatCloudSize(info.sizeBytes)}",
+                        style = MaterialTheme.typography.bodySmall,
+                        fontWeight = FontWeight.Medium,
+                        color = colors.primary,
+                    )
+                }
 
                 Spacer(Modifier.height(12.dp))
 
